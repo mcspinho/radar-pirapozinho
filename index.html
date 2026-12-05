@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radar Pirapozinho — Câmara Municipal de Pirapozinho-SP</title>
+<meta name="description" content="Presença, propostas e projetos de lei dos vereadores de Pirapozinho-SP, a partir dos dados oficiais do site da Câmara Municipal.">
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#fff;color:#222;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55;font-size:16px}
+  header{background:#14532d;color:#fff;padding:28px 16px 22px}
+  header h1{margin:0;font-size:26px;line-height:1.2}
+  header p{margin:8px 0 0;opacity:.92}
+  main{max-width:860px;margin:0 auto;padding:0 16px 48px}
+  section{margin-top:32px}
+  h2{font-size:21px;border-bottom:2px solid #14532d;padding-bottom:6px;margin:0 0 12px}
+  h3{font-size:17px;margin:22px 0 8px}
+  a{color:#14532d}
+  .resumo{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-top:14px}
+  .caixa{border:1px solid #ddd;border-radius:10px;padding:12px;text-align:center}
+  .caixa b{display:block;font-size:26px;line-height:1.1}
+  .caixa span{font-size:13px;color:#555}
+  .card{border:1px solid #ddd;border-radius:10px;padding:14px;margin-bottom:12px}
+  .card h3{margin:0 0 4px;font-size:17px}
+  .card .sub{color:#555;font-size:14px;margin:0 0 8px}
+  .nums{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:15px}
+  .nums b{font-size:17px}
+  .selo{display:inline-block;background:#e8f5e9;color:#14532d;border:1px solid #a5d6a7;border-radius:20px;padding:1px 10px;font-size:13px;margin-left:6px}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  th,td{border-bottom:1px solid #ddd;padding:7px 6px;text-align:left}
+  th{background:#f6f6f6}
+  td.num,th.num{text-align:center}
+  .aviso{background:#fff8e1;border:1px solid #ffe082;border-radius:10px;padding:14px;margin-top:12px}
+  .aviso b{color:#7a5c00}
+  .filtro{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+  .filtro button{border:1px solid #14532d;background:#fff;color:#14532d;border-radius:20px;padding:7px 14px;font-size:15px;cursor:pointer}
+  .filtro button.ativo{background:#14532d;color:#fff}
+  input[type=search]{width:100%;padding:11px 12px;font-size:16px;border:1px solid #999;border-radius:8px}
+  details{border:1px solid #ddd;border-radius:10px;padding:10px 12px;margin-bottom:10px}
+  details summary{cursor:pointer;font-weight:600}
+  details p{margin:8px 0 0;font-size:15px}
+  .meta{color:#666;font-size:13px}
+  .item{border-bottom:1px solid #eee;padding:10px 0}
+  .item b{font-size:15px}
+  .item p{margin:4px 0 0;font-size:14px;color:#444}
+  footer{border-top:1px solid #ddd;margin-top:40px;padding-top:16px;color:#555;font-size:14px}
+  .carregando{padding:40px 0;text-align:center;color:#666}
+  @media (max-width:560px){header h1{font-size:22px}table{font-size:13px}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Radar Pirapozinho</h1>
+  <p>Câmara Municipal de Pirapozinho-SP — presença, propostas e projetos de lei dos vereadores, só com dados oficiais do site da Câmara.</p>
+  <p id="atualizado" class="meta" style="color:#d7ecd7"></p>
+</header>
+<main id="conteudo">
+  <p class="carregando">Carregando os dados oficiais…</p>
+</main>
+<script>
+const CAT = {
+  melhoria: "Pedidos de melhoria nos bairros",
+  cobranca: "Perguntas e cobranças",
+  homenagem: "Homenagens",
+  lei: "Propostas de lei",
+  outros: "Outros"
+};
+let D = null, anoSel = "2026", catSel = "melhoria";
+
+function esc(s){return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")}
+function link(url, texto){return '<a href="'+esc(url)+'" target="_blank" rel="noopener">'+esc(texto)+'</a>'}
+
+function resumoHTML(){
+  const L = D.listas_gerais;
+  return '<section><h2>Resumo — 2026</h2><div class="resumo">'
+    + '<div class="caixa"><b>'+D.vereadores.filter(v=>!v.titular_2025).length+'</b><span>vereadores em exercício</span></div>'
+    + '<div class="caixa"><b>'+D.sessoes_2026+'</b><span>sessões em 2026</span></div>'
+    + '<div class="caixa"><b>'+L.indicacoes_2026+'</b><span>indicações em 2026</span></div>'
+    + '<div class="caixa"><b>'+L.requerimentos_2026+'</b><span>requerimentos em 2026</span></div>'
+    + '<div class="caixa"><b>'+D.projetos.lei_tramitados_2026+'</b><span>projetos de lei tramitados em 2026</span></div>'
+    + '<div class="caixa"><b>'+D.projetos.decreto_tramitados_2026+'</b><span>projeto de decreto tramitado em 2026</span></div>'
+    + '</div><p class="meta">Fonte: '+link(D.fonte_url, "site oficial da Câmara")+' — dados coletados em '+esc(D.gerado_em)+' e atualizados automaticamente todo dia. Cada número desta página tem link para a fonte oficial.</p></section>';
+}
+
+function vereadoresHTML(){
+  let h = '<section><h2>Os vereadores — 19ª Legislatura (2025–2028)</h2>';
+  h += '<p>Nome de urna e votos são da eleição de 2024 (TSE). Presença e propostas são do site da Câmara.</p>';
+  for (const v of D.vereadores){
+    const t = v.totais_2026, f = v.frequencia_2026;
+    h += '<div class="card"><h3>'+esc(v.nome)
+      + (v.suplente ? '<span class="selo">suplente</span>' : '')
+      + (v.titular_2025 ? '<span class="selo">titular em 2025</span>' : '') + '</h3>'
+      + '<p class="sub">'+esc(v.nome_urna||"")+' · '+esc(v.partido)
+      + (v.votos_2024!=null ? ' · '+v.votos_2024+' votos em 2024' : '') + '</p>'
+      + '<div class="nums"><span>Presença em 2026: <b>'+f.presente+'/'+f.sessoes+'</b> sessões</span>'
+      + (f.falta_justificada?'<span>Faltas justificadas: <b>'+f.falta_justificada+'</b></span>':'')
+      + (f.ausente?'<span>Ausente: <b>'+f.ausente+'</b></span>':'')
+      + '<span>Indicações em 2026: <b>'+t.indicacoes+'</b></span>'
+      + '<span>Requerimentos em 2026: <b>'+t.requerimentos+'</b></span>'
+      + '<span>Leis em 2026: <b>'+t.leis+'</b></span></div>'
+      + (v.perfil ? '<p style="margin:8px 0 0">'+link(v.perfil, "Ver a ficha oficial deste vereador na Câmara")+'</p>' : '')
+      + '</div>';
+  }
+  h += '<p class="meta">Regina Alves da Silva Caetano é suplente e assumiu a cadeira de Severino Julio da Silva em 2026. Severino foi titular em 2025 e só aparece na sessão de 23/02/2026 (1 presença).</p></section>';
+  return h;
+}
+
+function presencaHTML(){
+  let h = '<section><h2>Presença nas sessões</h2><p>Fonte: '+link(D.fontes.frequencia_2026, "Frequência dos Vereadores — site da Câmara")+'.</p>'
+    + '<table><tr><th>Vereador</th><th class="num">Presente 2026</th><th class="num">Falta justificada</th><th class="num">Ausente</th><th class="num">Sessões</th></tr>';
+  for (const v of D.vereadores){
+    const f = v.frequencia_2026;
+    h += '<tr><td>'+esc(v.nome)+'</td><td class="num">'+f.presente+'</td><td class="num">'+f.falta_justificada+'</td><td class="num">'+f.ausente+'</td><td class="num">'+f.sessoes+'</td></tr>';
+  }
+  h += '</table><p class="meta">Falta justificada não é falta: o site da Câmara distingue “Falta Justificada” de “Ausente”. Em 2025 foram 19 sessões; em 2026, 18 sessões.</p></section>';
+  return h;
+}
+
+function propostasHTML(){
+  const cats = Object.keys(CAT);
+  let h = '<section><h2>Propostas por tipo</h2><p>Classificação feita pela ementa (o texto oficial da proposta), com a mesma regra para todos os vereadores. Clique num grupo para ver proposta por proposta.</p>'
+    + '<div class="filtro" id="filtro-ano">'
+    + '<button data-ano="2026" class="'+(anoSel==="2026"?"ativo":"")+'">2026</button>'
+    + '<button data-ano="2025" class="'+(anoSel==="2025"?"ativo":"")+'">2025</button></div>'
+    + '<div class="filtro" id="filtro-cat">';
+  for (const c of cats){
+    const n = (D.categorias_por_ano[anoSel]||{})[c]||0;
+    h += '<button data-cat="'+c+'" class="'+(catSel===c?"ativo":"")+'">'+CAT[c]+' ('+n+')</button>';
+  }
+  h += '</div><div id="lista-propostas">';
+  const lista = D.itens.filter(i=>i.ano===anoSel && i.categoria===catSel);
+  h += '<p class="meta">'+lista.length+' propostas em '+anoSel+' — '+CAT[catSel]+'.</p>';
+  for (const i of lista){
+    h += '<div class="item"><b>'+esc(i.titulo)+'</b> <span class="meta">· '+esc(i.data)+' · '+esc(i.autor)+'</span><p>'+esc(i.ementa)+'</p></div>';
+  }
+  return h + '</div></section>';
+}
+
+function bairrosHTML(){
+  let h = '<section><h2>Busca por bairro ou rua</h2>'
+    + '<p>Digite o nome de um bairro, rua, avenida ou distrito. A busca usa os locais citados nas ementas das propostas.</p>'
+    + '<input type="search" id="busca" placeholder="Ex.: Vila Santa Rosa, Rua Tiradentes, Itororó…" aria-label="Buscar por bairro ou rua">'
+    + '<div id="resultados-busca" style="margin-top:14px"></div></section>';
+  return h;
+}
+
+function repetidosHTML(){
+  let h = '<section><h2>Pedidos repetidos para o mesmo lugar</h2>'
+    + '<div class="aviso"><b>Atenção:</b> um pedido repetido não prova que a Prefeitura ignorou o pedido. Ele só mostra que o assunto voltou várias vezes à Câmara.</div>';
+  for (const g of D.pedidos_repetidos){
+    h += '<details><summary>'+esc(g.local)+' — '+g.quantidade+' pedidos ('+g.datas.join(", ")+')</summary>'
+      + '<p>Autores: '+esc(g.autores.join(", "))+'</p>';
+    for (const i of g.itens){
+      h += '<div class="item"><b>'+esc(i.titulo)+'</b> <span class="meta">· '+esc(i.data)+' · '+esc(i.autor)+'</span><p>'+esc(i.ementa)+'</p></div>';
+    }
+    h += '</details>';
+  }
+  return h + '</section>';
+}
+
+function projetosHTML(){
+  const P = D.projetos;
+  return '<section><h2>Projetos de lei</h2>'
+    + '<div class="resumo">'
+    + '<div class="caixa"><b>'+P.lei_tramitados_2025+'</b><span>projetos de lei tramitados em 2025</span></div>'
+    + '<div class="caixa"><b>'+P.lei_tramitados_2026+'</b><span>projetos de lei tramitados em 2026</span></div>'
+    + '<div class="caixa"><b>'+P.lei_em_tramitacao+'</b><span>projetos de lei ainda em tramitação (todos de 2014–2025)</span></div>'
+    + '<div class="caixa"><b>'+P.decreto_tramitados_2026+'</b><span>projeto de decreto tramitado em 2026</span></div>'
+    + '</div>'
+    + '<p>Em 2026 o site da Câmara não registra nenhum projeto de lei — nem tramitado, nem em tramitação. A lista de anos “em tramitação” no site vai de 2014 a 2025, sem 2026. O único projeto tramitado em 2026 é um Projeto de Decreto Legislativo (PDL 001-2026, de Antonio Aparecido Escola junior — título de cidadão ao Pastor Samuel Padilha).</p>'
+    + '<p>Fonte: '+link(D.fontes.projetos_tramitados, "Projetos Tramitados — site da Câmara")+'.</p></section>';
+}
+
+function votoHTML(){
+  return '<section><h2>Como votou cada vereador?</h2>'
+    + '<div class="aviso"><b>Este Radar não mostra o voto de cada vereador.</b> O site da Câmara não publica o voto nominal por vereador: o relatório de votação por projeto veio vazio nos testes e a página “Votações Nominais” só tem 1 arquivo em 2026. Enquanto a Câmara não publicar esses dados, não há como mostrar “como votou” sem inventar.</div></section>';
+}
+
+function regraHTML(){
+  return '<section><h2>Como as propostas foram classificadas</h2>'
+    + '<p>'+esc(D.regra_classificacao)+'</p>'
+    + '<p>9 propostas ficaram em “outros” porque a ementa publicada no site veio vazia ou cortada, sem texto suficiente para classificar. A classificação completa, proposta por proposta, está no arquivo de dados do projeto.</p></section>';
+}
+
+function fontesHTML(){
+  let h = '<section><h2>Fontes e avisos</h2><ul>';
+  for (const a of D.avisos){ h += '<li>'+esc(a)+'</li>'; }
+  h += '</ul><p>Fontes oficiais (site da Câmara Municipal de Pirapozinho-SP):</p><ul>'
+    + '<li>'+link(D.fontes.vereadores, "Lista de vereadores")+'</li>'
+    + '<li>'+link(D.fontes.indicacoes, "Indicações")+' · '+link(D.fontes.requerimentos, "Requerimentos")+' · '+link(D.fontes.mocoes, "Moções")+'</li>'
+    + '<li>'+link(D.fontes.frequencia_2026, "Frequência dos Vereadores 2026")+'</li>'
+    + '<li>'+link(D.fontes.projetos_tramitados, "Projetos Tramitados")+'</li></ul>'
+    + '<p>Nomes de urna e votos da eleição de 2024: TSE. Este Radar não dá nota nem opinião — só mostra o dado.</p></section>';
+  return h;
+}
+
+function montar(){
+  document.getElementById("atualizado").textContent = "Dados coletados em " + D.gerado_em + " · " + D.legislatura;
+  document.getElementById("conteudo").innerHTML =
+    resumoHTML() + vereadoresHTML() + presencaHTML() + propostasHTML() + bairrosHTML() + repetidosHTML() + projetosHTML() + votoHTML() + regraHTML() + fontesHTML()
+    + '<footer> Radar Pirapozinho — feito com dados públicos do site da Câmara Municipal de Pirapozinho-SP. '
+    + 'Código e dados: <a href="https://github.com/mcspinho/radar-pirapozinho" target="_blank" rel="noopener">github.com/mcspinho/radar-pirapozinho</a>. '
+    + 'Encontrou um número errado? Abra um problema no repositório ou confira na fonte oficial ligada a cada número.</footer>';
+  document.querySelectorAll("#filtro-ano button").forEach(b=>b.onclick=()=>{anoSel=b.dataset.ano; document.getElementById("conteudo").innerHTML=renderAll();});
+  document.querySelectorAll("#filtro-cat button").forEach(b=>b.onclick=()=>{catSel=b.dataset.cat; document.getElementById("conteudo").innerHTML=renderAll();});
+  const busca = document.getElementById("busca");
+  if (busca) busca.addEventListener("input", ()=>mostrarBusca(busca.value));
+}
+
+function renderAll(){
+  montar();
+  return document.getElementById("conteudo").innerHTML;
+}
+
+function mostrarBusca(q){
+  q = (q||"").trim().toLowerCase();
+  const alvo = document.getElementById("resultados-busca");
+  if (!alvo) return;
+  if (q.length < 3){ alvo.innerHTML = '<p class="meta">Digite ao menos 3 letras.</p>'; return; }
+  const norm = s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+  const achados = D.busca_bairros.filter(b=>norm(b.local).includes(norm(q)));
+  if (!achados.length){ alvo.innerHTML = '<p>Nenhuma proposta encontrada para “'+esc(q)+'”.</p>'; return; }
+  let h = "";
+  for (const b of achados.slice(0, 20)){
+    h += '<details><summary>'+esc(b.local)+' — '+b.quantidade+' '+(b.quantidade===1?"proposta":"propostas")+'</summary>';
+    for (const i of b.itens){
+      h += '<div class="item"><b>'+esc(i.titulo)+'</b> <span class="meta">· '+esc(i.data)+' · '+esc(i.autor)+'</span></div>';
+    }
+    h += '</details>';
+  }
+  alvo.innerHTML = h;
+}
+
+fetch("dados/site_data.json")
+  .then(r=>{ if(!r.ok) throw new Error("HTTP "+r.status); return r.json(); })
+  .then(j=>{ D = j; montar(); })
+  .catch(e=>{ document.getElementById("conteudo").innerHTML = '<p class="carregando">Não foi possível carregar os dados ('+esc(e.message)+'). Tente recarregar a página.</p>'; });
+</script>
+</body>
+</html>

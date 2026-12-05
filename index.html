@@ -201,15 +201,10 @@ function montar(){
     + '<footer> Radar Pirapozinho — feito com dados públicos do site da Câmara Municipal de Pirapozinho-SP. '
     + 'Código e dados: <a href="https://github.com/mcspinho/radar-pirapozinho" target="_blank" rel="noopener">github.com/mcspinho/radar-pirapozinho</a>. '
     + 'Encontrou um número errado? Abra um problema no repositório ou confira na fonte oficial ligada a cada número.</footer>';
-  document.querySelectorAll("#filtro-ano button").forEach(b=>b.onclick=()=>{anoSel=b.dataset.ano; document.getElementById("conteudo").innerHTML=renderAll();});
-  document.querySelectorAll("#filtro-cat button").forEach(b=>b.onclick=()=>{catSel=b.dataset.cat; document.getElementById("conteudo").innerHTML=renderAll();});
+  document.querySelectorAll("#filtro-ano button").forEach(b=>b.onclick=()=>{anoSel=b.dataset.ano; montar();});
+  document.querySelectorAll("#filtro-cat button").forEach(b=>b.onclick=()=>{catSel=b.dataset.cat; montar();});
   const busca = document.getElementById("busca");
   if (busca) busca.addEventListener("input", ()=>mostrarBusca(busca.value));
-}
-
-function renderAll(){
-  montar();
-  return document.getElementById("conteudo").innerHTML;
 }
 
 function mostrarBusca(q){

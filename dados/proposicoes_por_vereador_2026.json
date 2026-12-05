@@ -1,5 +1,14 @@
 {
   "Antonio Aparecido Escola junior": {
+    "leis": [
+      {
+        "titulo": "Decreto Legislativo Nº 003/26",
+        "data": "06/03/2026",
+        "situacao": "",
+        "autor": "",
+        "ementa": "CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO REVERENDÃ�SSIMO PASTOR SAMUEL PADILHA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      }
+    ],
     "requerimento": [
       {
         "titulo": "Requerimento Nº 106-2026",
@@ -28,15 +37,6 @@
         "situacao": "APROVADO",
         "autor": "Antonio Aparecido Escola junior",
         "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regim tais, após ouvido o Douto Plenário, que se oficie ao Chefe do Poder Exec tivo Municipal, solicitando informações acerca da data prevista para a conc são das obras de reforma do Ginásio de Esportes do Município."
-      }
-    ],
-    "leis": [
-      {
-        "titulo": "Decreto Legislativo Nº 003/26",
-        "data": "06/03/2026",
-        "situacao": "",
-        "autor": "",
-        "ementa": "CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO REVERENDÃ�SSIMO PASTOR SAMUEL PADILHA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
       }
     ],
     "indicacao": [
@@ -323,37 +323,6 @@
     ]
   },
   "Cristiano Oikawa Gregório dos Santos": {
-    "requerimento": [
-      {
-        "titulo": "Requerimento Nº 099-2026",
-        "data": "24/08/2026",
-        "situacao": "APROVADO",
-        "autor": "Cristiano Oikawa Gregório dos Santos",
-        "ementa": "REQUEREMOS Ã Mesa, após ouvido 0 Plenário, observadas as formalidades regimentais e em caráter de urgênciaj que se promova a constituição de Comissão Especial, nos termos do artigo 70 do Regimento Interno deste Legislativo, com a finalidade de acompanhar o andamento da construção do Hospital Municipal de Pirapozinho, bem como o planejamento para sua futura implantação e funcionamento."
-      },
-      {
-        "titulo": "Requerimento Nº 086-2026",
-        "data": "03/08/2026",
-        "situacao": "APROVADO",
-        "autor": "Cristiano Oikawa Gregório dos Santos",
-        "ementa": "REQUEREMOS Ã Mesa, na forma regimental, após ouvido o Plenário, que seja encaminhado expediente ao Senhor Prefeito Municipal, por meio da Secretaria competente, para que sejam prestadas as seguintes informações: 1. Qual é o procedimento oficial para o agendamento dos Centros Comunitários do município? 2. Existe norma que determine que a reserva deva ser realizada com antecedência mínima de três meses? Em caso positivo, encaminhar cópia da regulamentação. 3. Quais Centros Comunitários estavam disponíveis para utilização no período em torno do dia 19 de julho de 2026? 4. Existe servidor responsável pelo atendimento e agendamento desses espaços? Quais são os dias e horários de atendimento? 5. Quais medidas estão sendo adotadas para garantir que os Centros Comunitários estejam efetivamente disponíveis Ã população quando não houver eventos agendados?"
-      },
-      {
-        "titulo": "Requerimento Nº 074-2026",
-        "data": "01/06/2026",
-        "situacao": "APROVADO",
-        "autor": "Cristiano Oikawa Gregório dos Santos",
-        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, após ouvido o Douto Plenário, seja oficiado ao Senhor Prefeito Municipal, para que informe a esta Casa de Leis os motivos da ausência de monitor no ônibus que realiza o transporte dos estudantes da Vila Santa Rosa, bem como se existe previsão para a regularização da referida situação."
-      },
-      {
-        "titulo": "Requerimento Nº 021-2026",
-        "data": "23/03/2026",
-        "situacao": "APROVADO",
-        "autor": "Cristiano Oikawa Gregório dos Santos",
-        "ementa": "REQUEREMOS A MESA, SATISFEITAS AS FORMALIDADES REGIMENTAIS, QUE SEJA OFICIADO Ã� EMPRESA TECBAN- TECNOLOGIA BANCÃ�RIA S.A, RESPONSÃ�VEL PELA REDE BANCO 24HORAS, SOLICITANDO ESTUDOS DE VIABILIDADE PARA A INSTALAÃ‡ÃƒO DE TERMINAL AUTO ATENDIMENTO BANCO 24 HORAS NO MUNICÃ�PIO DE PIRAPOZINHO/SP, SUGERINDO COMO LOCAL ESTRATÃ‰GICO E SHOPPING PLAZA REAL."
-      }
-    ],
-    "leis": [],
     "indicacao": [
       {
         "titulo": "Indicação Nº 131-2026",
@@ -509,55 +478,40 @@
         "autor": "Cristiano Oikawa Gregório dos Santos",
         "ementa": "Indico Ã mesa, que se oficie ao Prefeito Municipal, solicitando que determine ao setor responsável pelo Transporte Escolar, que seja avaliada a inclusão no itinerário dos ônibus de estudantes dos bairros próximos Ã Igreja Dom Bosco, Vantini II, Vantini III e Vale dos Lagos, atendendo solicitação expressa dos morados dessas localidades."
       }
-    ]
-  },
-  "Dulcemara Lúcio": {
+    ],
     "requerimento": [
       {
-        "titulo": "Requerimento Nº 88-2026",
+        "titulo": "Requerimento Nº 099-2026",
+        "data": "24/08/2026",
+        "situacao": "APROVADO",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "ementa": "REQUEREMOS Ã Mesa, após ouvido 0 Plenário, observadas as formalidades regimentais e em caráter de urgênciaj que se promova a constituição de Comissão Especial, nos termos do artigo 70 do Regimento Interno deste Legislativo, com a finalidade de acompanhar o andamento da construção do Hospital Municipal de Pirapozinho, bem como o planejamento para sua futura implantação e funcionamento."
+      },
+      {
+        "titulo": "Requerimento Nº 086-2026",
         "data": "03/08/2026",
         "situacao": "APROVADO",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades gime ais, em caráter de urgência, que se oficie ao Prefeito Municipal, solicitando que se informe a este Legislativo, se existe a possibilidade do Poder Executivo disponibilizar espaço público adequado ou da celebração de convênios com clínicas e instituições particulares para a oferta de sessões de hidroterapia destinadas Ã s pessoas com Transtorno do Espectro Autista (TEA)."
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "ementa": "REQUEREMOS Ã Mesa, na forma regimental, após ouvido o Plenário, que seja encaminhado expediente ao Senhor Prefeito Municipal, por meio da Secretaria competente, para que sejam prestadas as seguintes informações: 1. Qual é o procedimento oficial para o agendamento dos Centros Comunitários do município? 2. Existe norma que determine que a reserva deva ser realizada com antecedência mínima de três meses? Em caso positivo, encaminhar cópia da regulamentação. 3. Quais Centros Comunitários estavam disponíveis para utilização no período em torno do dia 19 de julho de 2026? 4. Existe servidor responsável pelo atendimento e agendamento desses espaços? Quais são os dias e horários de atendimento? 5. Quais medidas estão sendo adotadas para garantir que os Centros Comunitários estejam efetivamente disponíveis Ã população quando não houver eventos agendados?"
       },
       {
-        "titulo": "Requerimento Nº 087-2026",
-        "data": "03/08/2026",
+        "titulo": "Requerimento Nº 074-2026",
+        "data": "01/06/2026",
         "situacao": "APROVADO",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades caráter de urgência, que seja oficiado ao Escritório Regional do Departamento de Estradas de Rodagem (DER), em Presidente Prudente, solicitando informações sobre a possibilidade de promover melhorias e reforço no sistema de iluminação pública do trevo de acesso Ã zona urbana do Município, localizado nas proximidades da antiga Braswey."
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, após ouvido o Douto Plenário, seja oficiado ao Senhor Prefeito Municipal, para que informe a esta Casa de Leis os motivos da ausência de monitor no ônibus que realiza o transporte dos estudantes da Vila Santa Rosa, bem como se existe previsão para a regularização da referida situação."
       },
       {
-        "titulo": "Requerimento Nº 069-2026",
-        "data": "18/05/2026",
-        "situacao": "APROVADO",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regiment s, em caráter de urgência, seja consignado em Ata, VOTO DE CONG AT ULA ÃƒO a todos os profissionais da área da Enfermagem, pelo transcurso do Dia do Enfermeiro, comemorado em 12 de maio."
-      },
-      {
-        "titulo": "Requerimento Nº 042-2026",
+        "titulo": "Requerimento Nº 021-2026",
         "data": "23/03/2026",
         "situacao": "APROVADO",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, ouvido o Douto Plenário, em caráter de urgência, que seja o Ã empresa TecBan â€” Tecnologia Bancária SIA, responsável pela rede Banc024Horas, solicitando que informe a esta Casa de Leis acerca da viabilidade de reativação do terminal de autoatendimento Banc024Horas, anteriormente instalado no recinto do estacionamento do Supermercado Avenida, no município de Pirapozinho/SP."
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "ementa": "REQUEREMOS A MESA, SATISFEITAS AS FORMALIDADES REGIMENTAIS, QUE SEJA OFICIADO Ã� EMPRESA TECBAN- TECNOLOGIA BANCÃ�RIA S.A, RESPONSÃ�VEL PELA REDE BANCO 24HORAS, SOLICITANDO ESTUDOS DE VIABILIDADE PARA A INSTALAÃ‡ÃƒO DE TERMINAL AUTO ATENDIMENTO BANCO 24 HORAS NO MUNICÃ�PIO DE PIRAPOZINHO/SP, SUGERINDO COMO LOCAL ESTRATÃ‰GICO E SHOPPING PLAZA REAL."
       }
     ],
-    "leis": [
-      {
-        "titulo": "Decreto Legislativo Nº 002/26",
-        "data": "30/03/2026",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: CONCEDE HONRARIA MUNICIPAL NA FORMA QUE ESPECIFICA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 001/26",
-        "data": "26/02/2026",
-        "situacao": "",
-        "autor": "",
-        "ementa": "CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO EXCELENTÃ�SSIMO SENHOR GUILHERME PIAI SILVA FILIZZOLA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      }
-    ],
+    "leis": []
+  },
+  "Dulcemara Lúcio": {
     "indicacao": [
       {
         "titulo": "Indicação Nº 137-2026",
@@ -629,10 +583,55 @@
         "autor": "Dulcemara Lúcio",
         "ementa": "Indico Ã mesa, que se oficie ao Prefeito Municipal, que avalie a possibilidade de adequação da legislação municipal referente ás faltas abonadas do servidor público municipal, de modo a equiparar o direito atualmente conferido aos servidores municipais aquele assegurado aos servidores públicos do Estado de São Paulo."
       }
+    ],
+    "requerimento": [
+      {
+        "titulo": "Requerimento Nº 88-2026",
+        "data": "03/08/2026",
+        "situacao": "APROVADO",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades gime ais, em caráter de urgência, que se oficie ao Prefeito Municipal, solicitando que se informe a este Legislativo, se existe a possibilidade do Poder Executivo disponibilizar espaço público adequado ou da celebração de convênios com clínicas e instituições particulares para a oferta de sessões de hidroterapia destinadas Ã s pessoas com Transtorno do Espectro Autista (TEA)."
+      },
+      {
+        "titulo": "Requerimento Nº 087-2026",
+        "data": "03/08/2026",
+        "situacao": "APROVADO",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades caráter de urgência, que seja oficiado ao Escritório Regional do Departamento de Estradas de Rodagem (DER), em Presidente Prudente, solicitando informações sobre a possibilidade de promover melhorias e reforço no sistema de iluminação pública do trevo de acesso Ã zona urbana do Município, localizado nas proximidades da antiga Braswey."
+      },
+      {
+        "titulo": "Requerimento Nº 069-2026",
+        "data": "18/05/2026",
+        "situacao": "APROVADO",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regiment s, em caráter de urgência, seja consignado em Ata, VOTO DE CONG AT ULA ÃƒO a todos os profissionais da área da Enfermagem, pelo transcurso do Dia do Enfermeiro, comemorado em 12 de maio."
+      },
+      {
+        "titulo": "Requerimento Nº 042-2026",
+        "data": "23/03/2026",
+        "situacao": "APROVADO",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, ouvido o Douto Plenário, em caráter de urgência, que seja o Ã empresa TecBan â€” Tecnologia Bancária SIA, responsável pela rede Banc024Horas, solicitando que informe a esta Casa de Leis acerca da viabilidade de reativação do terminal de autoatendimento Banc024Horas, anteriormente instalado no recinto do estacionamento do Supermercado Avenida, no município de Pirapozinho/SP."
+      }
+    ],
+    "leis": [
+      {
+        "titulo": "Decreto Legislativo Nº 002/26",
+        "data": "30/03/2026",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: CONCEDE HONRARIA MUNICIPAL NA FORMA QUE ESPECIFICA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 001/26",
+        "data": "26/02/2026",
+        "situacao": "",
+        "autor": "",
+        "ementa": "CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO EXCELENTÃ�SSIMO SENHOR GUILHERME PIAI SILVA FILIZZOLA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      }
     ]
   },
   "Erika Carolina Dias": {
-    "leis": [],
     "requerimento": [
       {
         "titulo": "Requerimento Nº 034-2026",
@@ -656,6 +655,7 @@
         "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que seja oficiado ao Prefeito Municipal, para que, por meio do setor competente, preste as seguintes informações acerca da área correspondente ao antigo leito da via férrea localizada no território do Município:"
       }
     ],
+    "leis": [],
     "indicacao": [
       {
         "titulo": "Indicação Nº 086-2026",
@@ -716,29 +716,6 @@
     ]
   },
   "Fábio Del Monte Sobrinho": {
-    "leis": [
-      {
-        "titulo": "Lei Ordinária Nº 4824",
-        "data": "20/07/2026",
-        "situacao": "",
-        "autor": "",
-        "ementa": "INSTITUI DIRETRIZES PARA A IMPLEMENTAÃ‡ÃƒO DE AÃ‡Ã•ES VOLTADAS AO ATENDIMENTO DE ALUNOS COM ALTAS HABILIDADES/SUPERDOTAÃ‡ÃƒO NO MUNICÃ�PIO DE PIRAPOZINHO/SP, E DÃ� OUTRAS PROVIDÃŠNCIAS.â€�"
-      },
-      {
-        "titulo": "Lei Ordinária Nº 4803",
-        "data": "26/03/2026",
-        "situacao": "",
-        "autor": "",
-        "ementa": "O ATENDIMENTO PRIORITÃ�RIO Ã€S PESSOAS DIAGNOSTICADAS COM FIBROMIALGIA NO Ã‚MBITO DA REDE MUNICIPAL DE SAÃšDE DO MUNICÃ�PIO DE PIRAPOZINHO, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Lei Complementar Nº 004/26",
-        "data": "23/04/2026",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: RECONHECE A CULTURA GOSPEL COMO PATRIMÃ”NIO CULTURAL IMATERIAL DO MUNICÃ�PIO DE PIRAPOZINHO, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      }
-    ],
     "indicacao": [
       {
         "titulo": "Indicação Nº 127-2026",
@@ -893,6 +870,29 @@
         "situacao": "APROVADO",
         "autor": "Fábio Del Monte Sobrinho",
         "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, a urgente necessidade de que seja promovida a Contratação Urgente de Motoristas que estão na lista de espera do concurso público vigente. justificar sua necessidade para melhorias dos serviços"
+      }
+    ],
+    "leis": [
+      {
+        "titulo": "Lei Ordinária Nº 4824",
+        "data": "20/07/2026",
+        "situacao": "",
+        "autor": "",
+        "ementa": "INSTITUI DIRETRIZES PARA A IMPLEMENTAÃ‡ÃƒO DE AÃ‡Ã•ES VOLTADAS AO ATENDIMENTO DE ALUNOS COM ALTAS HABILIDADES/SUPERDOTAÃ‡ÃƒO NO MUNICÃ�PIO DE PIRAPOZINHO/SP, E DÃ� OUTRAS PROVIDÃŠNCIAS.â€�"
+      },
+      {
+        "titulo": "Lei Ordinária Nº 4803",
+        "data": "26/03/2026",
+        "situacao": "",
+        "autor": "",
+        "ementa": "O ATENDIMENTO PRIORITÃ�RIO Ã€S PESSOAS DIAGNOSTICADAS COM FIBROMIALGIA NO Ã‚MBITO DA REDE MUNICIPAL DE SAÃšDE DO MUNICÃ�PIO DE PIRAPOZINHO, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Lei Complementar Nº 004/26",
+        "data": "23/04/2026",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: RECONHECE A CULTURA GOSPEL COMO PATRIMÃ”NIO CULTURAL IMATERIAL DO MUNICÃ�PIO DE PIRAPOZINHO, E DÃ� OUTRAS PROVIDÃŠNCIAS."
       }
     ],
     "requerimento": [
@@ -1166,7 +1166,6 @@
   },
   "Lucas Fernando Vitale": {
     "indicacao": [],
-    "requerimento": [],
     "leis": [
       {
         "titulo": "Decreto Legislativo Nº 004/26",
@@ -1175,7 +1174,8 @@
         "autor": "",
         "ementa": "DISPÃ•E SOBRE: CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO ILUSTRÃ�SSIMO SENHOR â€œJORGE BEZERRA GUEDESâ€�, E DÃ� OUTRAS PROVIDÃŠNCIAS."
       }
-    ]
+    ],
+    "requerimento": []
   },
   "Marlon Campos De Souza": {
     "requerimento": [
@@ -1192,6 +1192,15 @@
         "situacao": "APROVADO",
         "autor": "Marlon Campos De Souza",
         "ementa": "REQUEREMOS A MESA, NOS TERMOS REGIMENTAIS, QUE SEJA ENCAMINHADO EXPEDIENTE AO EXECUTIVO MUNICIPAL E Ã� SECRETARIA MUNICIPAL DE SAÃšDE, SOLICITANDO INFORMAÃ‡Ã•ES E ESTUDOS PARA A AMPLIAÃ‡ÃƒO DO ATENDIMENTO MÃ‰DICO ESPECIALIZADO NAS Ã�REAS DE ORTOPEDIA E OFTALMOLOGIA NO MUNICÃ�PIO DE PIRAPOZINHO-SP."
+      }
+    ],
+    "leis": [
+      {
+        "titulo": "Lei Ordinária Nº 4827",
+        "data": "08/07/2026",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: A CRIAÃ‡ÃƒO DA CARTEIRA DE IDENTIFICAÃ‡ÃƒO DA PESSOA COM FIBROMIALGIA NO MUNICÃ�PIO DE PIRAPOZINHO/SP, E DÃ� OUTRAS PROVIDÃŠNCIAS."
       }
     ],
     "indicacao": [
@@ -1244,23 +1253,30 @@
         "autor": "Marlon Campos De Souza",
         "ementa": "INDICO ao Senhor Prefeito Municipal, na forma r gimental, que determine ao setor competente a realização de estudos para Implantação URGENTE de faixa de pedestres em frente ao imóvel localizado na Avenida Bertasso, no 2241."
       }
-    ],
-    "leis": [
-      {
-        "titulo": "Lei Ordinária Nº 4827",
-        "data": "08/07/2026",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: A CRIAÃ‡ÃƒO DA CARTEIRA DE IDENTIFICAÃ‡ÃƒO DA PESSOA COM FIBROMIALGIA NO MUNICÃ�PIO DE PIRAPOZINHO/SP, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      }
     ]
   },
   "Odilo Antônio Da Silva": {
+    "requerimento": [],
     "indicacao": [],
-    "leis": [],
-    "requerimento": []
+    "leis": []
   },
   "Regina Alves da Silva Caetano": {
+    "requerimento": [
+      {
+        "titulo": "Requerimento Nº 109-2026",
+        "data": "08/09/2026",
+        "situacao": "APROVADO",
+        "autor": "Regina Alves da Silva Caetano",
+        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, que se oficie ao Escritório Regional do Departamento de Estradas de Rodagem â€” DER, em Presidente Prudente, solicitando que seja viabilizada a implantação de um redutor de velocidade na alça do dispositivo Luiz Carlos Brambilla, de acesso Ã zona urbana de nossa cidade, localizado na altura do km-474/Sul, da rodovia Assis Chateaubriand-SP-425 (trevo da Charqueada/Conjunto Habitacional Jorge Assef), conforme imagem anexa."
+      },
+      {
+        "titulo": "Requerimento Nº 030-2026",
+        "data": "23/03/2026",
+        "situacao": "APROVADO",
+        "autor": "Regina Alves da Silva Caetano",
+        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que seja oficiado ao Senhor Prefeito Municipal para que determine Ã Secretaria Municipal de Educação (SEDUC) o encaminhamento das seguintes informações:"
+      }
+    ],
     "indicacao": [
       {
         "titulo": "Indicação Nº 125-2026",
@@ -1375,22 +1391,6 @@
         "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que sejam envidados esforços administrativos e técnicos para a implantação de sistema de avaliação em tempo real dos serviços públicos municipais, permitindo o acompanhamento das demandas pelas Secretarias e pelos setores responsáveis, bem como a avaliação do atendimento pelos munícipes."
       }
     ],
-    "requerimento": [
-      {
-        "titulo": "Requerimento Nº 109-2026",
-        "data": "08/09/2026",
-        "situacao": "APROVADO",
-        "autor": "Regina Alves da Silva Caetano",
-        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, que se oficie ao Escritório Regional do Departamento de Estradas de Rodagem â€” DER, em Presidente Prudente, solicitando que seja viabilizada a implantação de um redutor de velocidade na alça do dispositivo Luiz Carlos Brambilla, de acesso Ã zona urbana de nossa cidade, localizado na altura do km-474/Sul, da rodovia Assis Chateaubriand-SP-425 (trevo da Charqueada/Conjunto Habitacional Jorge Assef), conforme imagem anexa."
-      },
-      {
-        "titulo": "Requerimento Nº 030-2026",
-        "data": "23/03/2026",
-        "situacao": "APROVADO",
-        "autor": "Regina Alves da Silva Caetano",
-        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que seja oficiado ao Senhor Prefeito Municipal para que determine Ã Secretaria Municipal de Educação (SEDUC) o encaminhamento das seguintes informações:"
-      }
-    ],
     "leis": [
       {
         "titulo": "Lei Ordinária Nº 4826",
@@ -1409,6 +1409,7 @@
     ]
   },
   "Tatiana Rosa Bernardo": {
+    "leis": [],
     "indicacao": [
       {
         "titulo": "Indicação Nº 133-2026",
@@ -1523,7 +1524,6 @@
         "ementa": "INDICO Ã Mesa, que se oficie ao Senhor Prefeito Municipal, que determine ao setor competente a implantação de uma Praça Sensorial no Município, destinada Ã estimulação dos cinco sentidos â€” visão, audição, tato, olfato e paladar â€” com foco na inclusão social, acessibilidade universal e promoção do bem-estar da população."
       }
     ],
-    "leis": [],
     "requerimento": [
       {
         "titulo": "Requerimento Nº 111-2026",

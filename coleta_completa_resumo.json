@@ -3,8 +3,8 @@
   "vereadores": 11,
   "proposicoes_por_vereador": {
     "Antonio Aparecido Escola junior": {
-      "requerimento": 12,
       "leis": 6,
+      "requerimento": 12,
       "indicacao": 45
     },
     "Claudinei Dinello": {
@@ -13,48 +13,48 @@
       "requerimento": 448
     },
     "Cristiano Oikawa Gregório dos Santos": {
+      "indicacao": 43,
       "requerimento": 13,
-      "leis": 2,
-      "indicacao": 43
+      "leis": 2
     },
     "Dulcemara Lúcio": {
+      "indicacao": 93,
       "requerimento": 115,
-      "leis": 22,
-      "indicacao": 93
+      "leis": 22
     },
     "Erika Carolina Dias": {
-      "leis": 12,
       "requerimento": 41,
+      "leis": 12,
       "indicacao": 98
     },
     "Fábio Del Monte Sobrinho": {
-      "leis": 19,
       "indicacao": 42,
+      "leis": 19,
       "requerimento": 119
     },
     "Lucas Fernando Vitale": {
       "indicacao": 15,
-      "requerimento": 13,
-      "leis": 5
+      "leis": 5,
+      "requerimento": 13
     },
     "Marlon Campos De Souza": {
       "requerimento": 13,
-      "indicacao": 103,
-      "leis": 15
+      "leis": 15,
+      "indicacao": 103
     },
     "Odilo Antônio Da Silva": {
+      "requerimento": 16,
       "indicacao": 21,
-      "leis": 6,
-      "requerimento": 16
+      "leis": 6
     },
     "Regina Alves da Silva Caetano": {
-      "indicacao": 16,
       "requerimento": 2,
+      "indicacao": 16,
       "leis": 2
     },
     "Tatiana Rosa Bernardo": {
-      "indicacao": 32,
       "leis": 9,
+      "indicacao": 32,
       "requerimento": 50
     }
   },
@@ -128,8 +128,8 @@
   },
   "projetos_tramitados": {
     "projetos_lei_tramitados_2026": 0,
-    "projetos_decreto_tramitados_2026": 1,
     "projetos_lei_tramitados_2025": 16,
+    "projetos_decreto_tramitados_2026": 1,
     "projetos_decreto_tramitados_2025": 11
   },
   "frequencia": {
@@ -304,5 +304,9 @@
         }
       }
     }
+  },
+  "projetos_em_tramitacao": {
+    "projetos_em_tramitacao_pl": 29,
+    "projetos_em_tramitacao_pdl": 1
   }
 }

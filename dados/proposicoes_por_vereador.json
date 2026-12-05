@@ -1,5 +1,49 @@
 {
   "Antonio Aparecido Escola junior": {
+    "leis": [
+      {
+        "titulo": "Decreto Legislativo Nº 003/26",
+        "data": "06/03/2026",
+        "situacao": "",
+        "autor": "",
+        "ementa": "CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO REVERENDÃ�SSIMO PASTOR SAMUEL PADILHA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Resolução Nº 348",
+        "data": "10/11/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: FIXA SUBSÃ�DIOS PARA OS EXERCENTES DE CARGOS ELETIVOS DO LEGISLATIVO DO MUNICÃ�PIO DE PIRAPOZINHO, PARA O QUADRIÃŠNIO DE 2.029/2.032, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VEREADORES ANTONIO AP. ESCOLA JÃšNIOR, CLAUDINEI DINELLO, ERIKA CAROLINA DIAS, FÃ�BIO DEL MONTE SOBRINHO, SEVERINO JÃšLIO DA SILVA E TATIANA ROSA BERNARDO."
+      },
+      {
+        "titulo": "Resolução Nº 344",
+        "data": "30/06/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: INSTITUI A CARTEIRA DE IDENTIDADE FUNCIONAL DOS VEREADORES E SERVIDORES DA CÃ‚MARA MUNICIPAL DE PIRAPOZINHO, E DÃ� OUTRAS PROVIDÃŠNCIAS. AUTORIA: ANTONIO AP. ESCOLA JÃšNIOR E OUTROS."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 014/25",
+        "data": "25/11/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO ILUSTRÃ�SSIMO SENHOR ANDREWS MARKUS BRATIFISCH, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. ANTONIO AP. ESCOLA JÃšNIOR)."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 15 -2018",
+        "data": "02/10/2018",
+        "situacao": "",
+        "autor": "",
+        "ementa": "CONCEDE O TÃ�TULO DE HONRA AO MÃ‰RITO A ILUSTRÃ�SSIMA SENHORA MARIA DE LOURDES DA GRAÃ‡A, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 14 -2018",
+        "data": "04/09/2018",
+        "situacao": "",
+        "autor": "",
+        "ementa": "CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO ILUSTRÃ�SSIMO SENHOR CIRILO CÃ‰SAR DA SILVA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      }
+    ],
     "requerimento": [
       {
         "titulo": "Requerimento Nº 106-2026",
@@ -84,50 +128,6 @@
         "situacao": "APROVADO",
         "autor": "Antonio Aparecido Escola junior",
         "ementa": "Diretor da Divisão Municipal de Trânsito, solicitando que sejam promovidos estudos objetivando viabilizar a implantação de rotatória na confluência das ruas José Geraldo Bomediano com Anésio Bistafa, no Residencial Vale dos Lagos."
-      }
-    ],
-    "leis": [
-      {
-        "titulo": "Decreto Legislativo Nº 003/26",
-        "data": "06/03/2026",
-        "situacao": "",
-        "autor": "",
-        "ementa": "CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO REVERENDÃ�SSIMO PASTOR SAMUEL PADILHA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Resolução Nº 348",
-        "data": "10/11/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: FIXA SUBSÃ�DIOS PARA OS EXERCENTES DE CARGOS ELETIVOS DO LEGISLATIVO DO MUNICÃ�PIO DE PIRAPOZINHO, PARA O QUADRIÃŠNIO DE 2.029/2.032, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VEREADORES ANTONIO AP. ESCOLA JÃšNIOR, CLAUDINEI DINELLO, ERIKA CAROLINA DIAS, FÃ�BIO DEL MONTE SOBRINHO, SEVERINO JÃšLIO DA SILVA E TATIANA ROSA BERNARDO."
-      },
-      {
-        "titulo": "Resolução Nº 344",
-        "data": "30/06/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: INSTITUI A CARTEIRA DE IDENTIDADE FUNCIONAL DOS VEREADORES E SERVIDORES DA CÃ‚MARA MUNICIPAL DE PIRAPOZINHO, E DÃ� OUTRAS PROVIDÃŠNCIAS. AUTORIA: ANTONIO AP. ESCOLA JÃšNIOR E OUTROS."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 014/25",
-        "data": "25/11/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO ILUSTRÃ�SSIMO SENHOR ANDREWS MARKUS BRATIFISCH, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. ANTONIO AP. ESCOLA JÃšNIOR)."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 15 -2018",
-        "data": "02/10/2018",
-        "situacao": "",
-        "autor": "",
-        "ementa": "CONCEDE O TÃ�TULO DE HONRA AO MÃ‰RITO A ILUSTRÃ�SSIMA SENHORA MARIA DE LOURDES DA GRAÃ‡A, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 14 -2018",
-        "data": "04/09/2018",
-        "situacao": "",
-        "autor": "",
-        "ementa": "CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO ILUSTRÃ�SSIMO SENHOR CIRILO CÃ‰SAR DA SILVA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
       }
     ],
     "indicacao": [
@@ -5476,115 +5476,6 @@
     ]
   },
   "Cristiano Oikawa Gregório dos Santos": {
-    "requerimento": [
-      {
-        "titulo": "Requerimento Nº 099-2026",
-        "data": "24/08/2026",
-        "situacao": "APROVADO",
-        "autor": "Cristiano Oikawa Gregório dos Santos",
-        "ementa": "REQUEREMOS Ã Mesa, após ouvido 0 Plenário, observadas as formalidades regimentais e em caráter de urgênciaj que se promova a constituição de Comissão Especial, nos termos do artigo 70 do Regimento Interno deste Legislativo, com a finalidade de acompanhar o andamento da construção do Hospital Municipal de Pirapozinho, bem como o planejamento para sua futura implantação e funcionamento."
-      },
-      {
-        "titulo": "Requerimento Nº 086-2026",
-        "data": "03/08/2026",
-        "situacao": "APROVADO",
-        "autor": "Cristiano Oikawa Gregório dos Santos",
-        "ementa": "REQUEREMOS Ã Mesa, na forma regimental, após ouvido o Plenário, que seja encaminhado expediente ao Senhor Prefeito Municipal, por meio da Secretaria competente, para que sejam prestadas as seguintes informações: 1. Qual é o procedimento oficial para o agendamento dos Centros Comunitários do município? 2. Existe norma que determine que a reserva deva ser realizada com antecedência mínima de três meses? Em caso positivo, encaminhar cópia da regulamentação. 3. Quais Centros Comunitários estavam disponíveis para utilização no período em torno do dia 19 de julho de 2026? 4. Existe servidor responsável pelo atendimento e agendamento desses espaços? Quais são os dias e horários de atendimento? 5. Quais medidas estão sendo adotadas para garantir que os Centros Comunitários estejam efetivamente disponíveis Ã população quando não houver eventos agendados?"
-      },
-      {
-        "titulo": "Requerimento Nº 074-2026",
-        "data": "01/06/2026",
-        "situacao": "APROVADO",
-        "autor": "Cristiano Oikawa Gregório dos Santos",
-        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, após ouvido o Douto Plenário, seja oficiado ao Senhor Prefeito Municipal, para que informe a esta Casa de Leis os motivos da ausência de monitor no ônibus que realiza o transporte dos estudantes da Vila Santa Rosa, bem como se existe previsão para a regularização da referida situação."
-      },
-      {
-        "titulo": "Requerimento Nº 021-2026",
-        "data": "23/03/2026",
-        "situacao": "APROVADO",
-        "autor": "Cristiano Oikawa Gregório dos Santos",
-        "ementa": "REQUEREMOS A MESA, SATISFEITAS AS FORMALIDADES REGIMENTAIS, QUE SEJA OFICIADO Ã� EMPRESA TECBAN- TECNOLOGIA BANCÃ�RIA S.A, RESPONSÃ�VEL PELA REDE BANCO 24HORAS, SOLICITANDO ESTUDOS DE VIABILIDADE PARA A INSTALAÃ‡ÃƒO DE TERMINAL AUTO ATENDIMENTO BANCO 24 HORAS NO MUNICÃ�PIO DE PIRAPOZINHO/SP, SUGERINDO COMO LOCAL ESTRATÃ‰GICO E SHOPPING PLAZA REAL."
-      },
-      {
-        "titulo": "Requerimento Nº 206-2025",
-        "data": "01/12/2025",
-        "situacao": "APROVADO",
-        "autor": "Cristiano Oikawa Gregório dos Santos",
-        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, que seja oficiado ao Deputado Estadual MAURO BRAGATO, solicitando que interceda junto ao Governo do Estado de São Paulo para a melhoria do atendimento de saúde aos servidores públicos estaduais conveniados ao IAMSPE."
-      },
-      {
-        "titulo": "Requerimento Nº 137-2025",
-        "data": "18/08/2025",
-        "situacao": "APROVADO",
-        "autor": "Cristiano Oikawa Gregório dos Santos",
-        "ementa": "Solicita que, por meio do setor competente, sejamos informados sobre a viabilidade da implementação de medidas, objetivando as seguintes alterações no sentido de tráfego das vias públicas abaixo relacionadas:"
-      },
-      {
-        "titulo": "Requerimento Nº 100-2025",
-        "data": "02/06/2025",
-        "situacao": "APROVADO",
-        "autor": "Cristiano Oikawa Gregório dos Santos",
-        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie ao Prefeito Municipal, solicitando que se informe a este Legislativo, sobre a possibilidade da criação de um departamento específico para atender exclusivamente a rede de iluminação pública do município."
-      },
-      {
-        "titulo": "Requerimento Nº 078-2025",
-        "data": "05/05/2025",
-        "situacao": "APROVADO",
-        "autor": "Cristiano Oikawa Gregório dos Santos",
-        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades imentais em caráter de urgência, que se oficie ao Prefeito Municipal, solicitando que seja editado Ato Administrativo, tendo por objeto a imediata suspensão dos recebimentos, por parte do erário público, de pagamentos referentes ao IPT U, relativo ao presente exercício."
-      },
-      {
-        "titulo": "Requerimento Nº 073-2025",
-        "data": "05/05/2025",
-        "situacao": "APROVADO",
-        "autor": "Cristiano Oikawa Gregório dos Santos",
-        "ementa": "CONSIDERANDO que, diante da reação popular, em face do abrupto aumento dos valores tributários insertos nos carnês encaminhados aos contribuintes, necessário se faz a reavaliação dos critérios que embasaram os cálculos ora vergastados, por nossa população:"
-      },
-      {
-        "titulo": "Requerimento Nº 21-2025",
-        "data": "05/03/2025",
-        "situacao": "APROVADO",
-        "autor": "Cristiano Oikawa Gregório dos Santos",
-        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie ao Prefeito Municipal, solicitando que sejamos informados sobre a possibilidade de reajuste na bolsa dos estagiários que atuam nas escolas municipais de Pirapozinho, atualmente fixada em R$ 750,00."
-      },
-      {
-        "titulo": "Requerimento Nº 008-2025",
-        "data": "03/03/2025",
-        "situacao": "APROVADO",
-        "autor": "Cristiano Oikawa Gregório dos Santos",
-        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie ao Prefeito Municipal, solicitando que se informe a este Legislativo, sobre a possibilidade deste Município, promover Festival de Bandas e Fanfarras."
-      },
-      {
-        "titulo": "Requerimento Nº 008-2025",
-        "data": "04/02/2025",
-        "situacao": "APROVADO",
-        "autor": "Cristiano Oikawa Gregório dos Santos",
-        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie ao Prefeito Municipal, solicitando que se informe a este Legislativo, sobre a possibilidade deste Município, promover Festival de Bandas e Fanfarras."
-      },
-      {
-        "titulo": "Requerimento Nº 007-2025",
-        "data": "03/02/2025",
-        "situacao": "APROVADO",
-        "autor": "Cristiano Oikawa Gregório dos Santos",
-        "ementa": "REQUEREMOS, Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie ao Prefeito Municipal, solicitando que se informe a este Legislativo, sobre a possibilidade da criação de um grupo de batucada voltado para crianças e adolescentes com idades entre 10 e 16 anos, incluindo crianças com Transtorno do Espectro Autista (TEA), com o objetivo de promover o desenvolvimento motor, social e emocional dos participantes, através da prática da música, mais especificamente, no aprendizado e performance com instrumentos de percussão."
-      }
-    ],
-    "leis": [
-      {
-        "titulo": "Decreto Legislativo Nº 010/25",
-        "data": "05/09/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: CONCEDE HONRARIA MUNICIPAL, NA FORMA QUE ESPECIFICA, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. CRISTIANO OIKAWA G. DOS SANTOS)."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 10 - 2018",
-        "data": "07/08/2018",
-        "situacao": "",
-        "autor": "",
-        "ementa": "CONCEDE HONRARIA MUNICIPAL CONFORME ESPECIFICA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      }
-    ],
     "indicacao": [
       {
         "titulo": "Indicação Nº 131-2026",
@@ -5887,9 +5778,771 @@
         "autor": "Cristiano Oikawa Gregório dos Santos",
         "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que seja elaborado um amplo programa de recuperação, alcançando todas as bocas de lobo, existentes em nossa zona urbana."
       }
+    ],
+    "requerimento": [
+      {
+        "titulo": "Requerimento Nº 099-2026",
+        "data": "24/08/2026",
+        "situacao": "APROVADO",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "ementa": "REQUEREMOS Ã Mesa, após ouvido 0 Plenário, observadas as formalidades regimentais e em caráter de urgênciaj que se promova a constituição de Comissão Especial, nos termos do artigo 70 do Regimento Interno deste Legislativo, com a finalidade de acompanhar o andamento da construção do Hospital Municipal de Pirapozinho, bem como o planejamento para sua futura implantação e funcionamento."
+      },
+      {
+        "titulo": "Requerimento Nº 086-2026",
+        "data": "03/08/2026",
+        "situacao": "APROVADO",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "ementa": "REQUEREMOS Ã Mesa, na forma regimental, após ouvido o Plenário, que seja encaminhado expediente ao Senhor Prefeito Municipal, por meio da Secretaria competente, para que sejam prestadas as seguintes informações: 1. Qual é o procedimento oficial para o agendamento dos Centros Comunitários do município? 2. Existe norma que determine que a reserva deva ser realizada com antecedência mínima de três meses? Em caso positivo, encaminhar cópia da regulamentação. 3. Quais Centros Comunitários estavam disponíveis para utilização no período em torno do dia 19 de julho de 2026? 4. Existe servidor responsável pelo atendimento e agendamento desses espaços? Quais são os dias e horários de atendimento? 5. Quais medidas estão sendo adotadas para garantir que os Centros Comunitários estejam efetivamente disponíveis Ã população quando não houver eventos agendados?"
+      },
+      {
+        "titulo": "Requerimento Nº 074-2026",
+        "data": "01/06/2026",
+        "situacao": "APROVADO",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, após ouvido o Douto Plenário, seja oficiado ao Senhor Prefeito Municipal, para que informe a esta Casa de Leis os motivos da ausência de monitor no ônibus que realiza o transporte dos estudantes da Vila Santa Rosa, bem como se existe previsão para a regularização da referida situação."
+      },
+      {
+        "titulo": "Requerimento Nº 021-2026",
+        "data": "23/03/2026",
+        "situacao": "APROVADO",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "ementa": "REQUEREMOS A MESA, SATISFEITAS AS FORMALIDADES REGIMENTAIS, QUE SEJA OFICIADO Ã� EMPRESA TECBAN- TECNOLOGIA BANCÃ�RIA S.A, RESPONSÃ�VEL PELA REDE BANCO 24HORAS, SOLICITANDO ESTUDOS DE VIABILIDADE PARA A INSTALAÃ‡ÃƒO DE TERMINAL AUTO ATENDIMENTO BANCO 24 HORAS NO MUNICÃ�PIO DE PIRAPOZINHO/SP, SUGERINDO COMO LOCAL ESTRATÃ‰GICO E SHOPPING PLAZA REAL."
+      },
+      {
+        "titulo": "Requerimento Nº 206-2025",
+        "data": "01/12/2025",
+        "situacao": "APROVADO",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, que seja oficiado ao Deputado Estadual MAURO BRAGATO, solicitando que interceda junto ao Governo do Estado de São Paulo para a melhoria do atendimento de saúde aos servidores públicos estaduais conveniados ao IAMSPE."
+      },
+      {
+        "titulo": "Requerimento Nº 137-2025",
+        "data": "18/08/2025",
+        "situacao": "APROVADO",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "ementa": "Solicita que, por meio do setor competente, sejamos informados sobre a viabilidade da implementação de medidas, objetivando as seguintes alterações no sentido de tráfego das vias públicas abaixo relacionadas:"
+      },
+      {
+        "titulo": "Requerimento Nº 100-2025",
+        "data": "02/06/2025",
+        "situacao": "APROVADO",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie ao Prefeito Municipal, solicitando que se informe a este Legislativo, sobre a possibilidade da criação de um departamento específico para atender exclusivamente a rede de iluminação pública do município."
+      },
+      {
+        "titulo": "Requerimento Nº 078-2025",
+        "data": "05/05/2025",
+        "situacao": "APROVADO",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades imentais em caráter de urgência, que se oficie ao Prefeito Municipal, solicitando que seja editado Ato Administrativo, tendo por objeto a imediata suspensão dos recebimentos, por parte do erário público, de pagamentos referentes ao IPT U, relativo ao presente exercício."
+      },
+      {
+        "titulo": "Requerimento Nº 073-2025",
+        "data": "05/05/2025",
+        "situacao": "APROVADO",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "ementa": "CONSIDERANDO que, diante da reação popular, em face do abrupto aumento dos valores tributários insertos nos carnês encaminhados aos contribuintes, necessário se faz a reavaliação dos critérios que embasaram os cálculos ora vergastados, por nossa população:"
+      },
+      {
+        "titulo": "Requerimento Nº 21-2025",
+        "data": "05/03/2025",
+        "situacao": "APROVADO",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie ao Prefeito Municipal, solicitando que sejamos informados sobre a possibilidade de reajuste na bolsa dos estagiários que atuam nas escolas municipais de Pirapozinho, atualmente fixada em R$ 750,00."
+      },
+      {
+        "titulo": "Requerimento Nº 008-2025",
+        "data": "03/03/2025",
+        "situacao": "APROVADO",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie ao Prefeito Municipal, solicitando que se informe a este Legislativo, sobre a possibilidade deste Município, promover Festival de Bandas e Fanfarras."
+      },
+      {
+        "titulo": "Requerimento Nº 008-2025",
+        "data": "04/02/2025",
+        "situacao": "APROVADO",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie ao Prefeito Municipal, solicitando que se informe a este Legislativo, sobre a possibilidade deste Município, promover Festival de Bandas e Fanfarras."
+      },
+      {
+        "titulo": "Requerimento Nº 007-2025",
+        "data": "03/02/2025",
+        "situacao": "APROVADO",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "ementa": "REQUEREMOS, Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie ao Prefeito Municipal, solicitando que se informe a este Legislativo, sobre a possibilidade da criação de um grupo de batucada voltado para crianças e adolescentes com idades entre 10 e 16 anos, incluindo crianças com Transtorno do Espectro Autista (TEA), com o objetivo de promover o desenvolvimento motor, social e emocional dos participantes, através da prática da música, mais especificamente, no aprendizado e performance com instrumentos de percussão."
+      }
+    ],
+    "leis": [
+      {
+        "titulo": "Decreto Legislativo Nº 010/25",
+        "data": "05/09/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: CONCEDE HONRARIA MUNICIPAL, NA FORMA QUE ESPECIFICA, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. CRISTIANO OIKAWA G. DOS SANTOS)."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 10 - 2018",
+        "data": "07/08/2018",
+        "situacao": "",
+        "autor": "",
+        "ementa": "CONCEDE HONRARIA MUNICIPAL CONFORME ESPECIFICA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      }
     ]
   },
   "Dulcemara Lúcio": {
+    "indicacao": [
+      {
+        "titulo": "Indicação Nº 137-2026",
+        "data": "23/11/2026",
+        "situacao": "APROVADO",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, satisfeitas as formalidades regim entais, que se oficie ao Prefeito Municipal, solicitando que sejam realizados serviços de reforma e manutenção na Academia do Idoso, localizada no Conjunto Habitacional Adélia Jorge de Oliveira, visando melhorar as condições de uso, segurança e conservação do espaço."
+      },
+      {
+        "titulo": "Indicação Nº 084-2026",
+        "data": "01/06/2026",
+        "situacao": "APROVADO",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, satisfeitas as formalidades regimentais, que se oficie ao Senhor Prefeito Municipal, solicitando a criação de uma frente de trabalho destinada Ã realização de limpeza das calçadas em nosso Município, especialmente mediante a utilização de produtos apropriados para eliminação de matos e ervas daninhas, procedimento este anteriormente adotado pela Administração Municipal."
+      },
+      {
+        "titulo": "Indicação Nº 058-2026",
+        "data": "22/04/2026",
+        "situacao": "APROVADO",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, satisfeitas as formalidades egimentais, que se oficie ao Prefeito Municipal, solicitando que seja determinado ao setor competente desta Prefeitura a adoção das providências necessárias para proceder Ã notificação dos proprietários elou responsáveis pela área correspondente Ã antiga Braswey/Sina, para que promovam a poda dos galhos das árvores que margeiam o referido imóvel, ao longo da Avenida José Gomes Mendes, popularmente conhecida como Via Danisco."
+      },
+      {
+        "titulo": "Indicação Nº 040-2026",
+        "data": "02/03/2026",
+        "situacao": "APROVADO",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, na forma regimental, que seja oficiado ao Excelentíssimo Senhor Prefeito Municipal, solicitando que determine ao setor competente da Administração Municipal a realização de ações urgentes de fiscalização, com vistas Ã notificação dos proprietários de imóveis urbanos para que procedam Ã devida manutenção, conservação e regularização dos passeios públicos situados em frente aos seus respectivos imóveis."
+      },
+      {
+        "titulo": "Indicação Nº 033-2026",
+        "data": "02/03/2026",
+        "situacao": "APROVADO",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã� MESA, NOS TERMOS REGIMENTAIS, QUE SE OFICIE AO EXCELENTÃ�SSIMO SENHOR PREFEITO MUNICIPAL, SOLICITANDO QUE, POR INTERMÃ‰DIO DA SECRETÃ�RIA MUNICIPAL DE AGRICULTURA, SEJAM ENVIADOS ESTUDOS TÃ‰CNICOS E ADMINISTRATIVOS OBJETIVANDO A CRIAÃ‡ÃƒO E IMPLEMENTAÃ‡ÃƒO DA \"FEIRA DA LUA\" EM NOSSO MUNICÃ�PIO, NOS MOLDES DA REALIZADA EM DIVERSAS LOCOLIDADES DA REGIÃƒO, DENTRE AS QUAIS O MUNICÃ�PIO DE SANTO ANASTÃ�CIO."
+      },
+      {
+        "titulo": "Indicação Nº 024-2026",
+        "data": "23/02/2026",
+        "situacao": "APROVADO",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, que seja oficiado ao Senhor Prefeito Municipal, solicitando que determine ao setor competente a viabilização da aquisição de um COLPOSCÃ“PIO para atendimento no setor de saúde do Município."
+      },
+      {
+        "titulo": "Indicação Nº 023-2026",
+        "data": "23/02/2026",
+        "situacao": "APROVADO",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Senhor PrefeitoMunicipal, solicitando que seja elaborado e encaminhado a esta Casa de Leis Projeto de Lei dispondo sobre alteração na legislação municipal, a fim de assegurar ao servidor público municipal o direito de usufruir da folga referente ao aniversário no primeiro dia útil subsequente, quando a data natalícia recair em sábado, domingo ou feriado."
+      },
+      {
+        "titulo": "Indicação Nº 008-2026",
+        "data": "02/02/2026",
+        "situacao": "APROVADO",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "Indico Ã mesa, que se oficie ao Chefe do Poder Executivo Municipal, solicitando a realização de amplos serviços de poda de árvores e limpeza em geral na Avenida José Gomes Mendes, popularmente conhecida como Via Danisco, com o objetivo de melhorar as condições urbanísticas daquela importante artéria do sistema viário do Muncípio."
+      },
+      {
+        "titulo": "Indicação Nº 007-2026",
+        "data": "02/02/2026",
+        "situacao": "APROVADO",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "Indico Ã mesa, satisfeitas as formalidades regimentais, que seja oficiado ao chefe do Poder Executivo Municipal, solicitando a realização da limpeza do mato no cemitério municipal, bem como a recuperação da calçada defronte ao mesmo, no trecho compreendido a partir do Centro de Geração de Renda até a entrada principal, haja vista que as irregularidades existentes no piso ensejam riscos de acidentes aos pedestres."
+      },
+      {
+        "titulo": "Indicação Nº 006-2026",
+        "data": "02/02/2026",
+        "situacao": "APROVADO",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "Indico Ã mesa, que se oficie ao Prefeito Municipal, que avalie a possibilidade de adequação da legislação municipal referente ás faltas abonadas do servidor público municipal, de modo a equiparar o direito atualmente conferido aos servidores municipais aquele assegurado aos servidores públicos do Estado de São Paulo."
+      },
+      {
+        "titulo": "Indicação Nº 149-2025",
+        "data": "06/10/2025",
+        "situacao": "APROVADO",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, na forma regimental, que se oficie ao Excelentíssimo Senhor Prefeito Municipal de Pirapozinho, para que determine ao setor competente a fiscalização quanto ao abuso do volume dos carros de som no município, bem como informe se as normas vigentes estão sendo devidamente cumpridas."
+      },
+      {
+        "titulo": "Indicação Nº 148-2025",
+        "data": "06/10/2025",
+        "situacao": "APROVADO",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, na forma regimental, que se oficie ao Excelentíssimo Senhor Prefeito Municipal de Pirapozinho, solicitando a criação de um equipamento público especializado para acolhimento, tratamento e acompanhamento de crianças com transtornos do desenvolvimento, a exemplo do Transtorno do Espectro Autista (TEA)."
+      },
+      {
+        "titulo": "Indicação Nº 147-2025",
+        "data": "06/10/2025",
+        "situacao": "APROVADO",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, na forma regimental, que se oficie a Excelentíssimo Senhor Prefeito Municipal de Pirapozinho, para que d termine ao setor competente o fornecimento de uniformes a todos os servidores da área da saúde."
+      },
+      {
+        "titulo": "Indicação Nº 146-2025",
+        "data": "06/10/2025",
+        "situacao": "APROVADO",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, na forma regimental, que se oficie a Excelentíssimo Senhor Prefeito Municipal de Pirapozinho, para que seja estudada a possibilidade de ampliação do setor de Odontologia, com a construção de uma sala destinada Ã recepção dos pacientes."
+      },
+      {
+        "titulo": "Indicação Nº 136-2025",
+        "data": "01/09/2025",
+        "situacao": "APROVADO",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Poder Executivo, olicitando que se determine ao setor competente dessa municipalidade, que se promova a pintura da grade da rampa de acesso Ã recepção do Pronto Atendimento Municipal, garantindo acabamento adequado, boa cobertura e contraste visual que favoreça a identificação por pessoas com baixa visão, observadas as normas técnicas de acessibilidade."
+      },
+      {
+        "titulo": "Indicação Nº 132-2025",
+        "data": "01/09/2025",
+        "situacao": "APROVADO",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que seja viabilizada a contratação, de uma nutricionista para atuar de forma efetiva em nosso município."
+      },
+      {
+        "titulo": "Indicação Nº 108-2025",
+        "data": "02/06/2025",
+        "situacao": "APROVADO",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que sejam procedidos os estudos pertinentes, tendo como objeto a elaboração de projeto de lei, para apreciação nesta Casa, dispondo sobre a Readequação das Assistentes Sociais, que cumprem horário de trabalho de 6/dia e no entanto, percebendo seus vencimentos salariais de conformidade com o previsto no Padrão 13, acrescido de Prólabore, enquanto grande parte destes profissionais, em iguais condições, encontram-se enquadradas no Padrão 14, ferindo assim o princípio da isonomia salarial, garantido em nossa legislação."
+      },
+      {
+        "titulo": "Indicação Nº 107-2025",
+        "data": "02/06/2025",
+        "situacao": "APROVADO",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Executivo Municipal, solicitando que seja determinado ao setor responsável dessa municipalidade, que se promova, por ocasião da elaboração do holerite dos médicos plantonistas, a discriminação dos valores pagos a título de adicional de insalubridade, que compõem seus vencimentos salariais."
+      },
+      {
+        "titulo": "Indicação Nº 067-2025",
+        "data": "05/03/2025",
+        "situacao": "APROVADO",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "Tendo em vista as elevadas temperaturas que ocorrem em nossa região e a necessidade de propiciar o necessário conforto térmico aos frequentadores do Centro Multidisciplinar de Apoio e Atendimento a Crianças e Adolescentes \"Terezinha Aparecida Martins de Souza\" â€” CENTRINHO:"
+      },
+      {
+        "titulo": "Indicação Nº 041-2025",
+        "data": "17/02/2025",
+        "situacao": "APROVADO",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "CONSIDERANDO que na Legislatura anterior, o Plenário desta Casa aprovou projeto de Lei de minha autoria, que ensejou a edição da Lei Municipal, n0.4.552, que instituiu o Programa Creche para Idoso, no âmbito do Município de Pirapozinho"
+      },
+      {
+        "titulo": "Indicação Nº 040-2025",
+        "data": "17/02/2025",
+        "situacao": "APROVADO",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Executivo Municipal, que seja viabilizada Agenda na Secretaria de Estado da Saúde, tendo por objeto viabilizar a extensão dos serviços prestados pelo Hospital Regional-HR, para o nosso Município."
+      },
+      {
+        "titulo": "Indicação Nº 040-2025",
+        "data": "03/02/2025",
+        "situacao": "APROVADO",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, no sentido de que se disponibilize para a população feminina que necessite, o benefício da Hidroterapia para mulheres mastectomizadas."
+      },
+      {
+        "titulo": "Indicação Nº 014-2025",
+        "data": "03/02/2025",
+        "situacao": "APROVADO",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "CONSIDERANDO que, 0 140 . Salário, já foi realidade em outra Administração, sendo muito bem recepcionada pelos servidores municipais, sendo interrompida em razão de dúvidas quanto a sua legalidade, questão hoje superada."
+      },
+      {
+        "titulo": "Indicação Nº 013-2025",
+        "data": "03/02/2025",
+        "situacao": "APROVADO",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Muicipal, solicitando que seja viabilizada a extensão do horário de funcionamento da Farmácia Municipal, diariamente, até as 20h."
+      },
+      {
+        "titulo": "Indicação Nº 012-2025",
+        "data": "03/02/2025",
+        "situacao": "APROVADO",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando, que se determine ao setor competente dessa Prefeitura, que sejam promovidos estudos visando proporcionar Vale alimentação em dobro, para os servidores municipais, a ser concedido, anualmente, no mês de dezembro."
+      },
+      {
+        "titulo": "Indicação Nº 011-2025",
+        "data": "03/02/2025",
+        "situacao": "APROVADO",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que sejam procedidos os estudos pertinentes, objetivando a criação implantação de Centro de acompanhamento/tratamento de doenças do transtorno do desenvolvimento."
+      },
+      {
+        "titulo": "Indicação Nº 010-2025",
+        "data": "03/02/2025",
+        "situacao": "APROVADO",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "CONSIDERANDO que a grande maioria das mortes causadas por descargas atmosféricas no Brasil, ocorrem em áreas abertas, como por exemplos, parques, praças, campos de futebol, etc., exigindo-se assim especial proteção para estes locais:"
+      },
+      {
+        "titulo": "Indicação Nº 009-2025",
+        "data": "03/03/2025",
+        "situacao": "APROVADO",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que seja elaborado e encaminhado nesta Casa de Leis, projeto de lei, alterando o Estatuto do Servidor Municipal, de forma que todos os servidores municipais, possam usufruir do benefício do abono de falta, decorrente do aniversário."
+      },
+      {
+        "titulo": "Indicação Nº 0545-2023",
+        "data": "21/11/2023",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, no sentido de que seja incluído no cronograma de recapeamento do Município, a rua Manoel Simões, localizada na Vila Santa Rosa."
+      },
+      {
+        "titulo": "Indicação Nº 0534-2023",
+        "data": "23/10/2023",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, que determine ao setor de Fiscalização, competente, para que promova, com a maior celeridade, a notificação de proprietários de imóveis, não edificados, em geral, para que no prazo estatuído em lei, realizem os serviços de capina e limpeza dos referido lotes, sob pena de multa e outras sanções previstas em nossa legislação, promovendo ainda, a Administração, se necessário, os serviços de limpeza que se fizerem pertinentes, com cobrança posterior, dos seus responsáveis, pela realização dos mesmos."
+      },
+      {
+        "titulo": "Indicação Nº 0533-2023",
+        "data": "23/10/2023",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que seja determinado ao setor competente dessa Prefeitura, que seja promovida uma ampla Operação tapa buracos, alcançando ruas de todos os bairros da cidade, cujas vias ainda não foram contempladas com os serviços de recapeamento, tendo em vista, as condições precárias em se encontram, constatando-se o surgimento de crateras, decorrentes das chuvas, ensejando problemas para a circulação de veículos em geral."
+      },
+      {
+        "titulo": "Indicação Nº 0504-2023",
+        "data": "07/08/2023",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal solicitando que sejam procedidos serviços de recuperação da calçada situada ao lado da Academia do Idoso, implantada no recinto do Estádio Municipal â€œMário da Costa Cruzâ€�."
+      },
+      {
+        "titulo": "Indicação Nº 0490-2023",
+        "data": "22/05/2023",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que seja determinado aos setores pertinentes da Administração Municipal, a urgente realização dos serviços de limpeza, remoção de tubos e outros que se fizerem necessários a organização de todo o trecho daquela via, executando assim a sua parte no tocante a sua total recuperação."
+      },
+      {
+        "titulo": "Indicação Nº 0477-2023",
+        "data": "08/05/2023",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que, através da Divisão Municipal de Trânsito e Divisão Municipal de Obras e Serviços, sejam realizados estudos técnicos, que viabilizem a construção de rotatória na confluência das ruas Moacir Escola com Geraldo José Bomediano, no Vale dos Lagos"
+      },
+      {
+        "titulo": "Indicação Nº 0476-2023",
+        "data": "08/05/2023",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que se procedam urgentes gestões junto a Elektro, tendo por objetivo a implantação de novo sistema de iluminação na Praça 9 de Abril, localizada na confluência das rua Nicola Marra, José Bonifácio Mori e o Parque do Povo."
+      },
+      {
+        "titulo": "Indicação Nº 0465-2023",
+        "data": "17/04/2023",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que sejam envidadas as devidas gestões, junto ao Escritório local da Elektro, tendo por objetivo solucionar o grave problema de iluminação que constatamos no âmbito do Distrito do Itororó do Paranapanema."
+      },
+      {
+        "titulo": "Indicação Nº 0442-2023",
+        "data": "03/04/2023",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, que seja determinado a Divisão Municipal de Trânsito, a promoção de ações, campanhas educativas, com vistas a melhorias em todo nosso sistema viário."
+      },
+      {
+        "titulo": "Indicação Nº 0441-2023",
+        "data": "03/04/2023",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que seja determinada a realização de estudos, com vistas a implantação de uma FAIXA ELEVADA DE TRAVESSIA DE PEDESTRES, na Avenida Pedro Casseze, defronte a EE â€œProfº. Ted Teixeiraâ€�, no Residencial Natal Marafon."
+      },
+      {
+        "titulo": "Indicação Nº 0418-2023",
+        "data": "22/02/2023",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, que se oficie o Prefeito Municipal, solicitando que seja viabilizada a AMPLIAÃ‡ÃƒO DO QUADRO DE SERVIDORES no Pronto Atendimento Municipal, visando atender a demanda, promovendo, com a maior urgência possível, a contratação dos profissionais pertinentes, de forma a minimizar este grave problema de saúde pública."
+      },
+      {
+        "titulo": "Indicação Nº 0417-2023",
+        "data": "22/02/2023",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, que se oficie o Prefeito Municipal, solicitando que sejam viabilizados recursos com vista a promover melhorias e adequações no recinto da PISTA DE MOTOCROSS, localizada nas adjacências do trevo (Mirante)."
+      },
+      {
+        "titulo": "Indicação Nº 0358-2022",
+        "data": "03/10/2022",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando a realização de urgentes serviços de recapeamento, alcançando o trecho final da rua Frederico Jorge Horle."
+      },
+      {
+        "titulo": "Indicação Nº 0348-2022",
+        "data": "19/09/2022",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que seja determinado ao setor competente, que sejam adotadas providências, tendo em vista problema constatado no final da Rua Porfírio Soave (rua sem saída), localizada no Jardim Panorama, paralela ao leito da Rodovia Assis Chateaubriand."
+      },
+      {
+        "titulo": "Indicação Nº 0335-2022",
+        "data": "05/09/2022",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO a Mesa, que se oficie ao Prefeito Municipal, solicitando que seja viabilizada a liberação de sinal wi-fi para os pacientes internados no Pronto Atendimento Municipal."
+      },
+      {
+        "titulo": "Indicação Nº 0334-2022",
+        "data": "05/09/2022",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO a Mesa, que se oficie ao Prefeito Municipal, solicitando que sejam realizados estudos com vistas viabilizar a concessão de bonificação aos servidores públicos por ocasião do dia do aniversário."
+      },
+      {
+        "titulo": "Indicação Nº 0312-2022",
+        "data": "22/08/2022",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que, com a máxima urgência, seja deflagrada, no âmbito de toda nossa cidade uma grande operação de limpeza, abrangendo toda a zona urbana."
+      },
+      {
+        "titulo": "Indicação Nº 0297-2022",
+        "data": "01/08/2022",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que proceda, com a maior urgência possível, a contratação de uma empresa especializada na prestação de serviços em Segurança e Medicina do Trabalho, tendo por objeto, a adequação do adicional de insalubridade, aos servidores que exercem funções no Pronto Socorro, que ao nosso entendimento deve ser 40%, haja vista, poderem ser enquadradas no grau máximo, considerando que algumas funções ficam extremamente expostas, impondo-se criteriosa, inspeção no local de trabalho."
+      },
+      {
+        "titulo": "Indicação Nº 0296-2022",
+        "data": "01/08/2022",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, que sejam determinados os estudos pertinentes, objetivando viabilizar a adequação salarial dos profissionais da categoria do quadro de servidores da Prefeitura Municipal, ressaltando a importância dos mesmos, que hoje representam 60% da força de trabalho nos sistemas públicos, filantrópicos e privados de saúde, sendo merecedores, portanto, de especial atenção de nossos administradores."
+      },
+      {
+        "titulo": "Indicação Nº 0225-2022",
+        "data": "04/04/2022",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que se determine ao setor competente dessa municipalidade, que seja viabilizada com a máxima urgência a implantação de um redutor de velocidades na rua Luzanira do Nascimento Pereira, altura do nº. 276."
+      },
+      {
+        "titulo": "Indicação Nº 0211-2022",
+        "data": "21/03/2022",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que seja realizada operação tapa buracos alcançando as ruas que integram o Residencial Natal Marafon."
+      },
+      {
+        "titulo": "Indicação Nº 0210-2022",
+        "data": "21/03/2022",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que seja deflagrada uma ampla operação, com a realização de serviços de recuperação de vias, manutenção de bocas de lobo, alcançando toda a vila Santa Rosa."
+      },
+      {
+        "titulo": "Indicação Nº 0182-2022",
+        "data": "21/02/2022",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que sejam determinados amplos e urgentes serviços de limpeza e conservação do recinto do Estádio Municipal Mário da Costa Cruz, de nossa cidade."
+      },
+      {
+        "titulo": "Indicação Nº 0181-2022",
+        "data": "21/02/2022",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que seja determinado ao setor de fiscalização para que em parceria com a área de engenharia do Município, seja deflagrado programa de fiscalização das marquises dos prédios de nossa cidade, com o objetivo de levantar as reais condições de conservação dessas estruturas físicas."
+      },
+      {
+        "titulo": "Indicação Nº 0185-2021",
+        "data": "04/10/2021",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO a Mesa, que se oficie ao Prefeito Municipal, solicitando que seja determinado ao setor competente dessa municipalidade, que sejam elaborados os estudos jurídicos pertinentes, tendo por objeto a elaboração de Projeto, dispondo sobre alteração do artigo 83 da Lei Municipal 2.438/95, que dispõe sobre o Estatuto do Servidor Municipal, ampliando de 04 (quatro) para 06 (seis) o direito de abono de falta dos servidores, bem como do direito do gozo de folga no dia do aniversário, em dia útil, na eventualidade deste evento ocorrer no sábado, domingo ou feriados, encaminhando referidas matérias para apreciação deste Legislativo, haja vista que a iniciativa para tanto, é exclusiva do Executivo Municipal."
+      },
+      {
+        "titulo": "Indicação Nº 0171-2021",
+        "data": "20/09/2021",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Reforma e adequação dos prédios das unidades das ESFs, assim como do Pronto Socorro Municipal."
+      },
+      {
+        "titulo": "Indicação Nº 0170-2021",
+        "data": "20/09/2021",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que sejam promovidos estudos com vistas a aumentar a oferta de especialidades médicas no âmbito de nosso sistema de saúde."
+      },
+      {
+        "titulo": "Indicação Nº 0169-2021",
+        "data": "20/09/2021",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que sejam realizados os estudos pertinentes, tendo por objetivo rever medida administrativa que determinou a mudança da data do pagamento da folha dos servidores da Prefeitura Municipal."
+      },
+      {
+        "titulo": "Indicação Nº 0143-2021",
+        "data": "23/08/2021",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã s Mesa, que se oficie ao Prefeito Municipal, que sejam elaborados os estudos pertinentes, objetivando implementar cursos de prevenção de acidentes e primeiros socorros nas Escolas e creches para os profissionais da educação"
+      },
+      {
+        "titulo": "Indicação Nº 0142-2021",
+        "data": "23/08/2021",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã€ Mesa, que se oficie ao Prefeito Municipal, no sentido de que sejam procedidos os estudos necessários que viabilizem o estendimento do horário de atendimento nas Unidades da Estratégia da Família -ESFs, pelo menos em um dia da semana, objetivando o atendimento dos trabalhadores em geral, haja vista que, em decorrência do horário de respectivas atividades laborais, em muitos casos, não reúnem condições para comparecerem as unidades, no horário padrão de expediente, restando os mesmos prejudicados."
+      },
+      {
+        "titulo": "Indicação Nº 0133-2021",
+        "data": "02/08/2021",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que sejam realizados os estudos técnicos e financeiros, com vistas a implantação DE LÃ‚MAPADAS DE LED, alcançando todo o setor central da cidade."
+      },
+      {
+        "titulo": "Indicação Nº 0097-2021",
+        "data": "03/05/2021",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando a implementação de amplos serviços de limpeza, em toda a extensão da Avenida Pedro Casseze, principal via do Residencial Natal Marafon."
+      },
+      {
+        "titulo": "Indicação Nº 0086-2021",
+        "data": "19/04/2021",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que seja iniciada uma ampla operação, visando a implantação de grades em todos os bueiros existentes em nossa cidade, que se encontram desprovidos de referida providência, promovendo ainda, a limpeza periódica destes dispositivos, atuando assim, de forma preventiva, no sentido de evitar prejuízos a população, decorrentes de eventuais alagamentos"
+      },
+      {
+        "titulo": "Indicação Nº 0078-2021",
+        "data": "05/04/2021",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, que seja oficiado ao Chefe do Executivo Municipal, solicitando a atenção da Administração, no que tange a Avenida João Gomes, popularmente conhecida como via Danisco"
+      },
+      {
+        "titulo": "Indicação Nº 0077-2021",
+        "data": "05/04/2021",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que seja determinado ao setor de obras e serviços, que se proceda a recuperação do piso carroçável da rua João de Abreu, defronte a Empresa Dupont, na Vila Santa Rosa."
+      },
+      {
+        "titulo": "Indicação Nº 0068-2021",
+        "data": "22/03/2021",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, que seja deflagrada urgente operação de limpeza em toda a extensão da Avenida José Gomes Mendes, popularmente conhecida como via da Danisco."
+      },
+      {
+        "titulo": "Indicação Nº 0055-2021",
+        "data": "01/03/2021",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que sejam realizados urgentes estudos com vistas a viabilizar o pagamento de adicional de insalubridade de 40% a todos os servidores que exercem funções no Pronto Atendimento Municipal, bem como para aqueles que atuam, diretamente no enfrentamento da COVID-19."
+      },
+      {
+        "titulo": "Indicação Nº 0435-2020",
+        "data": "17/02/2020",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que se determine ao setor de trânsito de nosso Município, que se proceda intervenção em nossa malha viária, promovendo alterações no sistema de circulação de veículos nas ruas Joaquim Divino Pantarotto e Florisvaldo Ribeiro de Bessa."
+      },
+      {
+        "titulo": "Indicação Nº 0429-2020",
+        "data": "03/02/2020",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando a urgente inclusão da rua Antônio Teófilo da silva, localizada no Jardim das Flores, no cronograma de recapeamento desta Administração."
+      },
+      {
+        "titulo": "Indicação Nº 0428-2020",
+        "data": "03/02/2020",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã mesa, que se oficie ao Prefeito Municipal, solicitando que o mesmo determine ao setor responsável da administração, que se promovam serviços de recuperação da viela localizada na rua Machado de Assis, nas proximidades do Residencial Vale dos Lagos."
+      },
+      {
+        "titulo": "Indicação Nº 0427-2020",
+        "data": "03/02/2020",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que sejam realizados urgentes serviços de limpeza, manutenção e execução de serviços no recinto do Estádio Municipal Mário da Costa Cruz, na área externa ao campo de futebol."
+      },
+      {
+        "titulo": "Indicação Nº 0415-2019",
+        "data": "02/12/2019",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando urgentes serviços de limpeza e manutenção em toda a extensão da Avenida Pedro Casseze, principal artéria do populoso bairro do Residencial Natal Marafon."
+      },
+      {
+        "titulo": "Indicação Nº 0414-2019",
+        "data": "02/12/2019",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que se promovam providências no sentido da urgente aquisição de pelo menos dois micro-ônibus para realização dos serviços de transporte na área da saúde."
+      },
+      {
+        "titulo": "Indicação Nº 0397-2019",
+        "data": "04/11/2019",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, sobre a urgente necessidade de que sejam viabilizados recursos financeiros com vistas a construção de um Velório Municipal, no Distrito do Itororó do Paranapanema."
+      },
+      {
+        "titulo": "Indicação Nº 0389-2019",
+        "data": "21/10/2019",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que seja determinado a Divisão Municipal de Trânsito, a realização de estudos que viabilizem a implantação de uma faixa elevada de pedestres, na rua José de Alencar altura do nº. 1113, defronte as dependências do Centro de Atenção Psicossocial-CAPS de nossa cidade."
+      },
+      {
+        "titulo": "Indicação Nº 0383-2019",
+        "data": "23/09/2019",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que o mesmo determine ao setor competente, a realização de urgentes serviços de limpeza na rua Assumpta Francine"
+      },
+      {
+        "titulo": "Indicação Nº 0368-2019",
+        "data": "19/08/2019",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que recursos financeiros referentes ao Programa Nacional de Melhoria do Acesso e da Qualidade da Atenção Básica (PMAQ), sejam revertidos em forma de bônus para a equipe de saúde da família."
+      },
+      {
+        "titulo": "Indicação Nº 0358-2019",
+        "data": "05/08/2019",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, que oficiado seja ao Chefe do Executivo, que sejam envidados os procedimentos administrativos pertinentes, objetivando a aquisição de equipamentos (computadores, móveis, veículos), bem como a urgente viabilização para contratação de pessoal para as unidades da Estratégia da Saúde da Família-ESFs, em funcionamento em nossa base territorial."
+      },
+      {
+        "titulo": "Indicação Nº 0357-2019",
+        "data": "05/08/2019",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Executivo Municipal, solicitando os mais urgentes serviços de Recapeamento da rua Pedro de Toledo."
+      },
+      {
+        "titulo": "Indicação Nº 0356-2019",
+        "data": "05/08/2019",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, a realização de urgentes serviços de recuperação da via Municipal (via Danisco)."
+      },
+      {
+        "titulo": "Indicação Nº 0337-2019",
+        "data": "20/05/2019",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que o mesmo determine ao responsável pelos serviços de trânsito de nossa cidade, a realização de estudos objetivando viabilizar a implantação de um redutor de velocidade, na via que dá acesso as ruas Maria das Dores Gonçalves Silveira e Idalvino Galli e por consequência a nossa zona urbana, defronte ao Frigorífico."
+      },
+      {
+        "titulo": "Indicação Nº 0335-2019",
+        "data": "20/05/2019",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que com a maior urgência possível sejam viabilizados recursos para aquisição de pelo menos 02 veículos, disponibilizando-os para prestar serviços junto ao Centro de Referência Especializado de Assistência Social-CREAS e Centro de Convivência do Idoso-CCI."
+      },
+      {
+        "titulo": "Indicação Nº 0306-2019",
+        "data": "06/03/2019",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que, com a maior urgência possível, sejam envidados serviços de recuperação da rua Desiderio Pereira da Fonseca, no conjunto habitacional Dalva Cristóvan de Almeida."
+      },
+      {
+        "titulo": "Indicação Nº 0289-2019",
+        "data": "04/02/2019",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICAMOS Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que se determine ao setor competente dessa Prefeitura que se dê efetiva execução a legislação municipal que autoriza a Prefeitura a proceder a limpeza de terrenos baldios, bem como solicita ainda, uma ampla força tarefa com vistas a limpeza das vias públicas, com especial atenção Ã s vielas localizadas no jardim Novo Horizonte e rua Elizeu Evangelista de Souza, situada no Jardim Morada do Sol."
+      },
+      {
+        "titulo": "Indicação Nº 0246-2018",
+        "data": "06/08/2018",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICAMOS, Ã Mesa que se oficie ao Executivo Municipal, solicitando que com a maior urgência possível, a aquisição de um ventilador pulmonar mecânico com automatismo pneumático, para uso em emergência, resgate, transportes intra-hospitalar (CTIs e prontos-socorros), extra- hospitalar (em ambulâncias) e salas de recuperação e estabilização."
+      },
+      {
+        "titulo": "Indicação Nº 0207-2018",
+        "data": "23/04/2018",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICAMOS Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que se procedam urgentes serviços de limpeza abrangendo a área urbanizada do Distrito do Itororó do Paranapanema"
+      },
+      {
+        "titulo": "Indicação Nº 0206-2018",
+        "data": "23/04/2018",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICAMOS Ã Mesa, que se oficie ao Chefe do Executivo Municipal, no sentido de que seja determinado ao setor competente dessa Prefeitura a realização dos serviços de limpeza da Rua José Domingos, procedendo ainda aimplantação de sistema de iluminação da Praça ali localizada e sua respectiva manutenção."
+      },
+      {
+        "titulo": "Indicação Nº 0189-2018",
+        "data": "19/03/2018",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICAMOS Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que se viabilize a instalação de um bebedouro de água (semelhante ao instalado no Estádio Municipal), no recinto do PARQUE DO POVO."
+      },
+      {
+        "titulo": "Indicação Nº 0179-2018",
+        "data": "19/02/2018",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICAMOS Ã Mesa, que se oficie ao Prefeito Municipal, sobre a urgente necessidade da implantação de um REDUTOR DE VELOCIDADE, na Rua João Martins Filho, altura do nº 38."
+      },
+      {
+        "titulo": "Indicação Nº 0118-2017",
+        "data": "19/06/2017",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICAMOS Ã Mesa, que oficie ao Executivo Municipal, solicitando a urgente inclusão no cronograma de obras desta municipalidade, a realização dos serviços de pavimentação asfáltica da Rua Miguel Omar Barreto."
+      },
+      {
+        "titulo": "Indicação Nº 0117-2017",
+        "data": "19/06/2017",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICAMOS Ã Mesa, que seja oficiado ao Executivo Municipal, solicitando que seja constituída uma equipe de servidores com a específica finalidade de proceder o levantamento de todos os pontos escuros existentes em nossa cidade, com elaboração de relatório para subsidiar pleito a ser encaminhado a empresa concessionária dos serviços de energia elétrica no âmbito deste Município, exigindo da mesma, urgente solução deste grave problema."
+      },
+      {
+        "titulo": "Indicação Nº 0076-2017",
+        "data": "02/05/2017",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICAMOS Ã Mesa, que se oficie ao Prefeito Municipal, que sejam viabilizados com a maior urgência possível, a distribuição diária de lanches, no período matutino, bem como disponibilização de equipamentos de proteção individual (EPIs), aos servidores municipais, que exercem funções na coleta diária de lixo em nossa cidade."
+      },
+      {
+        "titulo": "Indicação Nº 0039-2017",
+        "data": "06/03/2017",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICAMOS Ã Mesa, que oficie-se o Prefeito Municipal, no sentido que seja determinado ao setor responsável dessa Administração, que sejam procedidos serviços de implantação de REDUTORES DE VELOCIDADE na Rua Jessica Marcela Roma Mignacca."
+      },
+      {
+        "titulo": "Indicação Nº 0012-2017",
+        "data": "06/02/2017",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICAMOS Ã Mesa, que se oficie o Chefe do Executivo Municipal, alertando-o quanto a urgente necessidade de se promover serviços de recuperação e manutenção da Rua Antônio dos Santos, principalmente no trecho defronte ao Centro de Convivência do Idoso â€“ CCI."
+      },
+      {
+        "titulo": "Indicação Nº 0011-2017",
+        "data": "06/02/2017",
+        "situacao": "-",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "INDICAMOS Ã Mesa, que seja oficiado ao Executivo Municipal, solicitando, que se proceda a substituição do bebedouro instalado no recinto do Ginásio de Esportes, haja vista o mesmo não apresenta as indispensáveis condições de salubridade, expondo a riscos a saúde dos usuários daquela praça esportiva, ensejando assim, que com a maior celeridade possível, seja disponibilizado um novo equipamento para o local."
+      }
+    ],
     "requerimento": [
       {
         "titulo": "Requerimento Nº 88-2026",
@@ -6852,748 +7505,9 @@
         "autor": "",
         "ementa": "CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO REVERENÃ�SSIMO PADRE, BENJAMIM MONTEIRO DE ASSIS JÃšNIOR, E DÃ� OUTRAS PROVIDÃŠNCIAS."
       }
-    ],
-    "indicacao": [
-      {
-        "titulo": "Indicação Nº 137-2026",
-        "data": "23/11/2026",
-        "situacao": "APROVADO",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, satisfeitas as formalidades regim entais, que se oficie ao Prefeito Municipal, solicitando que sejam realizados serviços de reforma e manutenção na Academia do Idoso, localizada no Conjunto Habitacional Adélia Jorge de Oliveira, visando melhorar as condições de uso, segurança e conservação do espaço."
-      },
-      {
-        "titulo": "Indicação Nº 084-2026",
-        "data": "01/06/2026",
-        "situacao": "APROVADO",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, satisfeitas as formalidades regimentais, que se oficie ao Senhor Prefeito Municipal, solicitando a criação de uma frente de trabalho destinada Ã realização de limpeza das calçadas em nosso Município, especialmente mediante a utilização de produtos apropriados para eliminação de matos e ervas daninhas, procedimento este anteriormente adotado pela Administração Municipal."
-      },
-      {
-        "titulo": "Indicação Nº 058-2026",
-        "data": "22/04/2026",
-        "situacao": "APROVADO",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, satisfeitas as formalidades egimentais, que se oficie ao Prefeito Municipal, solicitando que seja determinado ao setor competente desta Prefeitura a adoção das providências necessárias para proceder Ã notificação dos proprietários elou responsáveis pela área correspondente Ã antiga Braswey/Sina, para que promovam a poda dos galhos das árvores que margeiam o referido imóvel, ao longo da Avenida José Gomes Mendes, popularmente conhecida como Via Danisco."
-      },
-      {
-        "titulo": "Indicação Nº 040-2026",
-        "data": "02/03/2026",
-        "situacao": "APROVADO",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, na forma regimental, que seja oficiado ao Excelentíssimo Senhor Prefeito Municipal, solicitando que determine ao setor competente da Administração Municipal a realização de ações urgentes de fiscalização, com vistas Ã notificação dos proprietários de imóveis urbanos para que procedam Ã devida manutenção, conservação e regularização dos passeios públicos situados em frente aos seus respectivos imóveis."
-      },
-      {
-        "titulo": "Indicação Nº 033-2026",
-        "data": "02/03/2026",
-        "situacao": "APROVADO",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã� MESA, NOS TERMOS REGIMENTAIS, QUE SE OFICIE AO EXCELENTÃ�SSIMO SENHOR PREFEITO MUNICIPAL, SOLICITANDO QUE, POR INTERMÃ‰DIO DA SECRETÃ�RIA MUNICIPAL DE AGRICULTURA, SEJAM ENVIADOS ESTUDOS TÃ‰CNICOS E ADMINISTRATIVOS OBJETIVANDO A CRIAÃ‡ÃƒO E IMPLEMENTAÃ‡ÃƒO DA \"FEIRA DA LUA\" EM NOSSO MUNICÃ�PIO, NOS MOLDES DA REALIZADA EM DIVERSAS LOCOLIDADES DA REGIÃƒO, DENTRE AS QUAIS O MUNICÃ�PIO DE SANTO ANASTÃ�CIO."
-      },
-      {
-        "titulo": "Indicação Nº 024-2026",
-        "data": "23/02/2026",
-        "situacao": "APROVADO",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, que seja oficiado ao Senhor Prefeito Municipal, solicitando que determine ao setor competente a viabilização da aquisição de um COLPOSCÃ“PIO para atendimento no setor de saúde do Município."
-      },
-      {
-        "titulo": "Indicação Nº 023-2026",
-        "data": "23/02/2026",
-        "situacao": "APROVADO",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Senhor PrefeitoMunicipal, solicitando que seja elaborado e encaminhado a esta Casa de Leis Projeto de Lei dispondo sobre alteração na legislação municipal, a fim de assegurar ao servidor público municipal o direito de usufruir da folga referente ao aniversário no primeiro dia útil subsequente, quando a data natalícia recair em sábado, domingo ou feriado."
-      },
-      {
-        "titulo": "Indicação Nº 008-2026",
-        "data": "02/02/2026",
-        "situacao": "APROVADO",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "Indico Ã mesa, que se oficie ao Chefe do Poder Executivo Municipal, solicitando a realização de amplos serviços de poda de árvores e limpeza em geral na Avenida José Gomes Mendes, popularmente conhecida como Via Danisco, com o objetivo de melhorar as condições urbanísticas daquela importante artéria do sistema viário do Muncípio."
-      },
-      {
-        "titulo": "Indicação Nº 007-2026",
-        "data": "02/02/2026",
-        "situacao": "APROVADO",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "Indico Ã mesa, satisfeitas as formalidades regimentais, que seja oficiado ao chefe do Poder Executivo Municipal, solicitando a realização da limpeza do mato no cemitério municipal, bem como a recuperação da calçada defronte ao mesmo, no trecho compreendido a partir do Centro de Geração de Renda até a entrada principal, haja vista que as irregularidades existentes no piso ensejam riscos de acidentes aos pedestres."
-      },
-      {
-        "titulo": "Indicação Nº 006-2026",
-        "data": "02/02/2026",
-        "situacao": "APROVADO",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "Indico Ã mesa, que se oficie ao Prefeito Municipal, que avalie a possibilidade de adequação da legislação municipal referente ás faltas abonadas do servidor público municipal, de modo a equiparar o direito atualmente conferido aos servidores municipais aquele assegurado aos servidores públicos do Estado de São Paulo."
-      },
-      {
-        "titulo": "Indicação Nº 149-2025",
-        "data": "06/10/2025",
-        "situacao": "APROVADO",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, na forma regimental, que se oficie ao Excelentíssimo Senhor Prefeito Municipal de Pirapozinho, para que determine ao setor competente a fiscalização quanto ao abuso do volume dos carros de som no município, bem como informe se as normas vigentes estão sendo devidamente cumpridas."
-      },
-      {
-        "titulo": "Indicação Nº 148-2025",
-        "data": "06/10/2025",
-        "situacao": "APROVADO",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, na forma regimental, que se oficie ao Excelentíssimo Senhor Prefeito Municipal de Pirapozinho, solicitando a criação de um equipamento público especializado para acolhimento, tratamento e acompanhamento de crianças com transtornos do desenvolvimento, a exemplo do Transtorno do Espectro Autista (TEA)."
-      },
-      {
-        "titulo": "Indicação Nº 147-2025",
-        "data": "06/10/2025",
-        "situacao": "APROVADO",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, na forma regimental, que se oficie a Excelentíssimo Senhor Prefeito Municipal de Pirapozinho, para que d termine ao setor competente o fornecimento de uniformes a todos os servidores da área da saúde."
-      },
-      {
-        "titulo": "Indicação Nº 146-2025",
-        "data": "06/10/2025",
-        "situacao": "APROVADO",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, na forma regimental, que se oficie a Excelentíssimo Senhor Prefeito Municipal de Pirapozinho, para que seja estudada a possibilidade de ampliação do setor de Odontologia, com a construção de uma sala destinada Ã recepção dos pacientes."
-      },
-      {
-        "titulo": "Indicação Nº 136-2025",
-        "data": "01/09/2025",
-        "situacao": "APROVADO",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Poder Executivo, olicitando que se determine ao setor competente dessa municipalidade, que se promova a pintura da grade da rampa de acesso Ã recepção do Pronto Atendimento Municipal, garantindo acabamento adequado, boa cobertura e contraste visual que favoreça a identificação por pessoas com baixa visão, observadas as normas técnicas de acessibilidade."
-      },
-      {
-        "titulo": "Indicação Nº 132-2025",
-        "data": "01/09/2025",
-        "situacao": "APROVADO",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que seja viabilizada a contratação, de uma nutricionista para atuar de forma efetiva em nosso município."
-      },
-      {
-        "titulo": "Indicação Nº 108-2025",
-        "data": "02/06/2025",
-        "situacao": "APROVADO",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que sejam procedidos os estudos pertinentes, tendo como objeto a elaboração de projeto de lei, para apreciação nesta Casa, dispondo sobre a Readequação das Assistentes Sociais, que cumprem horário de trabalho de 6/dia e no entanto, percebendo seus vencimentos salariais de conformidade com o previsto no Padrão 13, acrescido de Prólabore, enquanto grande parte destes profissionais, em iguais condições, encontram-se enquadradas no Padrão 14, ferindo assim o princípio da isonomia salarial, garantido em nossa legislação."
-      },
-      {
-        "titulo": "Indicação Nº 107-2025",
-        "data": "02/06/2025",
-        "situacao": "APROVADO",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Executivo Municipal, solicitando que seja determinado ao setor responsável dessa municipalidade, que se promova, por ocasião da elaboração do holerite dos médicos plantonistas, a discriminação dos valores pagos a título de adicional de insalubridade, que compõem seus vencimentos salariais."
-      },
-      {
-        "titulo": "Indicação Nº 067-2025",
-        "data": "05/03/2025",
-        "situacao": "APROVADO",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "Tendo em vista as elevadas temperaturas que ocorrem em nossa região e a necessidade de propiciar o necessário conforto térmico aos frequentadores do Centro Multidisciplinar de Apoio e Atendimento a Crianças e Adolescentes \"Terezinha Aparecida Martins de Souza\" â€” CENTRINHO:"
-      },
-      {
-        "titulo": "Indicação Nº 041-2025",
-        "data": "17/02/2025",
-        "situacao": "APROVADO",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "CONSIDERANDO que na Legislatura anterior, o Plenário desta Casa aprovou projeto de Lei de minha autoria, que ensejou a edição da Lei Municipal, n0.4.552, que instituiu o Programa Creche para Idoso, no âmbito do Município de Pirapozinho"
-      },
-      {
-        "titulo": "Indicação Nº 040-2025",
-        "data": "17/02/2025",
-        "situacao": "APROVADO",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Executivo Municipal, que seja viabilizada Agenda na Secretaria de Estado da Saúde, tendo por objeto viabilizar a extensão dos serviços prestados pelo Hospital Regional-HR, para o nosso Município."
-      },
-      {
-        "titulo": "Indicação Nº 040-2025",
-        "data": "03/02/2025",
-        "situacao": "APROVADO",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, no sentido de que se disponibilize para a população feminina que necessite, o benefício da Hidroterapia para mulheres mastectomizadas."
-      },
-      {
-        "titulo": "Indicação Nº 014-2025",
-        "data": "03/02/2025",
-        "situacao": "APROVADO",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "CONSIDERANDO que, 0 140 . Salário, já foi realidade em outra Administração, sendo muito bem recepcionada pelos servidores municipais, sendo interrompida em razão de dúvidas quanto a sua legalidade, questão hoje superada."
-      },
-      {
-        "titulo": "Indicação Nº 013-2025",
-        "data": "03/02/2025",
-        "situacao": "APROVADO",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Muicipal, solicitando que seja viabilizada a extensão do horário de funcionamento da Farmácia Municipal, diariamente, até as 20h."
-      },
-      {
-        "titulo": "Indicação Nº 012-2025",
-        "data": "03/02/2025",
-        "situacao": "APROVADO",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando, que se determine ao setor competente dessa Prefeitura, que sejam promovidos estudos visando proporcionar Vale alimentação em dobro, para os servidores municipais, a ser concedido, anualmente, no mês de dezembro."
-      },
-      {
-        "titulo": "Indicação Nº 011-2025",
-        "data": "03/02/2025",
-        "situacao": "APROVADO",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que sejam procedidos os estudos pertinentes, objetivando a criação implantação de Centro de acompanhamento/tratamento de doenças do transtorno do desenvolvimento."
-      },
-      {
-        "titulo": "Indicação Nº 010-2025",
-        "data": "03/02/2025",
-        "situacao": "APROVADO",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "CONSIDERANDO que a grande maioria das mortes causadas por descargas atmosféricas no Brasil, ocorrem em áreas abertas, como por exemplos, parques, praças, campos de futebol, etc., exigindo-se assim especial proteção para estes locais:"
-      },
-      {
-        "titulo": "Indicação Nº 009-2025",
-        "data": "03/03/2025",
-        "situacao": "APROVADO",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que seja elaborado e encaminhado nesta Casa de Leis, projeto de lei, alterando o Estatuto do Servidor Municipal, de forma que todos os servidores municipais, possam usufruir do benefício do abono de falta, decorrente do aniversário."
-      },
-      {
-        "titulo": "Indicação Nº 0545-2023",
-        "data": "21/11/2023",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, no sentido de que seja incluído no cronograma de recapeamento do Município, a rua Manoel Simões, localizada na Vila Santa Rosa."
-      },
-      {
-        "titulo": "Indicação Nº 0534-2023",
-        "data": "23/10/2023",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, que determine ao setor de Fiscalização, competente, para que promova, com a maior celeridade, a notificação de proprietários de imóveis, não edificados, em geral, para que no prazo estatuído em lei, realizem os serviços de capina e limpeza dos referido lotes, sob pena de multa e outras sanções previstas em nossa legislação, promovendo ainda, a Administração, se necessário, os serviços de limpeza que se fizerem pertinentes, com cobrança posterior, dos seus responsáveis, pela realização dos mesmos."
-      },
-      {
-        "titulo": "Indicação Nº 0533-2023",
-        "data": "23/10/2023",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que seja determinado ao setor competente dessa Prefeitura, que seja promovida uma ampla Operação tapa buracos, alcançando ruas de todos os bairros da cidade, cujas vias ainda não foram contempladas com os serviços de recapeamento, tendo em vista, as condições precárias em se encontram, constatando-se o surgimento de crateras, decorrentes das chuvas, ensejando problemas para a circulação de veículos em geral."
-      },
-      {
-        "titulo": "Indicação Nº 0504-2023",
-        "data": "07/08/2023",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal solicitando que sejam procedidos serviços de recuperação da calçada situada ao lado da Academia do Idoso, implantada no recinto do Estádio Municipal â€œMário da Costa Cruzâ€�."
-      },
-      {
-        "titulo": "Indicação Nº 0490-2023",
-        "data": "22/05/2023",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que seja determinado aos setores pertinentes da Administração Municipal, a urgente realização dos serviços de limpeza, remoção de tubos e outros que se fizerem necessários a organização de todo o trecho daquela via, executando assim a sua parte no tocante a sua total recuperação."
-      },
-      {
-        "titulo": "Indicação Nº 0477-2023",
-        "data": "08/05/2023",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que, através da Divisão Municipal de Trânsito e Divisão Municipal de Obras e Serviços, sejam realizados estudos técnicos, que viabilizem a construção de rotatória na confluência das ruas Moacir Escola com Geraldo José Bomediano, no Vale dos Lagos"
-      },
-      {
-        "titulo": "Indicação Nº 0476-2023",
-        "data": "08/05/2023",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que se procedam urgentes gestões junto a Elektro, tendo por objetivo a implantação de novo sistema de iluminação na Praça 9 de Abril, localizada na confluência das rua Nicola Marra, José Bonifácio Mori e o Parque do Povo."
-      },
-      {
-        "titulo": "Indicação Nº 0465-2023",
-        "data": "17/04/2023",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que sejam envidadas as devidas gestões, junto ao Escritório local da Elektro, tendo por objetivo solucionar o grave problema de iluminação que constatamos no âmbito do Distrito do Itororó do Paranapanema."
-      },
-      {
-        "titulo": "Indicação Nº 0442-2023",
-        "data": "03/04/2023",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, que seja determinado a Divisão Municipal de Trânsito, a promoção de ações, campanhas educativas, com vistas a melhorias em todo nosso sistema viário."
-      },
-      {
-        "titulo": "Indicação Nº 0441-2023",
-        "data": "03/04/2023",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que seja determinada a realização de estudos, com vistas a implantação de uma FAIXA ELEVADA DE TRAVESSIA DE PEDESTRES, na Avenida Pedro Casseze, defronte a EE â€œProfº. Ted Teixeiraâ€�, no Residencial Natal Marafon."
-      },
-      {
-        "titulo": "Indicação Nº 0418-2023",
-        "data": "22/02/2023",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, que se oficie o Prefeito Municipal, solicitando que seja viabilizada a AMPLIAÃ‡ÃƒO DO QUADRO DE SERVIDORES no Pronto Atendimento Municipal, visando atender a demanda, promovendo, com a maior urgência possível, a contratação dos profissionais pertinentes, de forma a minimizar este grave problema de saúde pública."
-      },
-      {
-        "titulo": "Indicação Nº 0417-2023",
-        "data": "22/02/2023",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, que se oficie o Prefeito Municipal, solicitando que sejam viabilizados recursos com vista a promover melhorias e adequações no recinto da PISTA DE MOTOCROSS, localizada nas adjacências do trevo (Mirante)."
-      },
-      {
-        "titulo": "Indicação Nº 0358-2022",
-        "data": "03/10/2022",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando a realização de urgentes serviços de recapeamento, alcançando o trecho final da rua Frederico Jorge Horle."
-      },
-      {
-        "titulo": "Indicação Nº 0348-2022",
-        "data": "19/09/2022",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que seja determinado ao setor competente, que sejam adotadas providências, tendo em vista problema constatado no final da Rua Porfírio Soave (rua sem saída), localizada no Jardim Panorama, paralela ao leito da Rodovia Assis Chateaubriand."
-      },
-      {
-        "titulo": "Indicação Nº 0335-2022",
-        "data": "05/09/2022",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO a Mesa, que se oficie ao Prefeito Municipal, solicitando que seja viabilizada a liberação de sinal wi-fi para os pacientes internados no Pronto Atendimento Municipal."
-      },
-      {
-        "titulo": "Indicação Nº 0334-2022",
-        "data": "05/09/2022",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO a Mesa, que se oficie ao Prefeito Municipal, solicitando que sejam realizados estudos com vistas viabilizar a concessão de bonificação aos servidores públicos por ocasião do dia do aniversário."
-      },
-      {
-        "titulo": "Indicação Nº 0312-2022",
-        "data": "22/08/2022",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que, com a máxima urgência, seja deflagrada, no âmbito de toda nossa cidade uma grande operação de limpeza, abrangendo toda a zona urbana."
-      },
-      {
-        "titulo": "Indicação Nº 0297-2022",
-        "data": "01/08/2022",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que proceda, com a maior urgência possível, a contratação de uma empresa especializada na prestação de serviços em Segurança e Medicina do Trabalho, tendo por objeto, a adequação do adicional de insalubridade, aos servidores que exercem funções no Pronto Socorro, que ao nosso entendimento deve ser 40%, haja vista, poderem ser enquadradas no grau máximo, considerando que algumas funções ficam extremamente expostas, impondo-se criteriosa, inspeção no local de trabalho."
-      },
-      {
-        "titulo": "Indicação Nº 0296-2022",
-        "data": "01/08/2022",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, que sejam determinados os estudos pertinentes, objetivando viabilizar a adequação salarial dos profissionais da categoria do quadro de servidores da Prefeitura Municipal, ressaltando a importância dos mesmos, que hoje representam 60% da força de trabalho nos sistemas públicos, filantrópicos e privados de saúde, sendo merecedores, portanto, de especial atenção de nossos administradores."
-      },
-      {
-        "titulo": "Indicação Nº 0225-2022",
-        "data": "04/04/2022",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que se determine ao setor competente dessa municipalidade, que seja viabilizada com a máxima urgência a implantação de um redutor de velocidades na rua Luzanira do Nascimento Pereira, altura do nº. 276."
-      },
-      {
-        "titulo": "Indicação Nº 0211-2022",
-        "data": "21/03/2022",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que seja realizada operação tapa buracos alcançando as ruas que integram o Residencial Natal Marafon."
-      },
-      {
-        "titulo": "Indicação Nº 0210-2022",
-        "data": "21/03/2022",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que seja deflagrada uma ampla operação, com a realização de serviços de recuperação de vias, manutenção de bocas de lobo, alcançando toda a vila Santa Rosa."
-      },
-      {
-        "titulo": "Indicação Nº 0182-2022",
-        "data": "21/02/2022",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que sejam determinados amplos e urgentes serviços de limpeza e conservação do recinto do Estádio Municipal Mário da Costa Cruz, de nossa cidade."
-      },
-      {
-        "titulo": "Indicação Nº 0181-2022",
-        "data": "21/02/2022",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que seja determinado ao setor de fiscalização para que em parceria com a área de engenharia do Município, seja deflagrado programa de fiscalização das marquises dos prédios de nossa cidade, com o objetivo de levantar as reais condições de conservação dessas estruturas físicas."
-      },
-      {
-        "titulo": "Indicação Nº 0185-2021",
-        "data": "04/10/2021",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO a Mesa, que se oficie ao Prefeito Municipal, solicitando que seja determinado ao setor competente dessa municipalidade, que sejam elaborados os estudos jurídicos pertinentes, tendo por objeto a elaboração de Projeto, dispondo sobre alteração do artigo 83 da Lei Municipal 2.438/95, que dispõe sobre o Estatuto do Servidor Municipal, ampliando de 04 (quatro) para 06 (seis) o direito de abono de falta dos servidores, bem como do direito do gozo de folga no dia do aniversário, em dia útil, na eventualidade deste evento ocorrer no sábado, domingo ou feriados, encaminhando referidas matérias para apreciação deste Legislativo, haja vista que a iniciativa para tanto, é exclusiva do Executivo Municipal."
-      },
-      {
-        "titulo": "Indicação Nº 0171-2021",
-        "data": "20/09/2021",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Reforma e adequação dos prédios das unidades das ESFs, assim como do Pronto Socorro Municipal."
-      },
-      {
-        "titulo": "Indicação Nº 0170-2021",
-        "data": "20/09/2021",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que sejam promovidos estudos com vistas a aumentar a oferta de especialidades médicas no âmbito de nosso sistema de saúde."
-      },
-      {
-        "titulo": "Indicação Nº 0169-2021",
-        "data": "20/09/2021",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que sejam realizados os estudos pertinentes, tendo por objetivo rever medida administrativa que determinou a mudança da data do pagamento da folha dos servidores da Prefeitura Municipal."
-      },
-      {
-        "titulo": "Indicação Nº 0143-2021",
-        "data": "23/08/2021",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã s Mesa, que se oficie ao Prefeito Municipal, que sejam elaborados os estudos pertinentes, objetivando implementar cursos de prevenção de acidentes e primeiros socorros nas Escolas e creches para os profissionais da educação"
-      },
-      {
-        "titulo": "Indicação Nº 0142-2021",
-        "data": "23/08/2021",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã€ Mesa, que se oficie ao Prefeito Municipal, no sentido de que sejam procedidos os estudos necessários que viabilizem o estendimento do horário de atendimento nas Unidades da Estratégia da Família -ESFs, pelo menos em um dia da semana, objetivando o atendimento dos trabalhadores em geral, haja vista que, em decorrência do horário de respectivas atividades laborais, em muitos casos, não reúnem condições para comparecerem as unidades, no horário padrão de expediente, restando os mesmos prejudicados."
-      },
-      {
-        "titulo": "Indicação Nº 0133-2021",
-        "data": "02/08/2021",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que sejam realizados os estudos técnicos e financeiros, com vistas a implantação DE LÃ‚MAPADAS DE LED, alcançando todo o setor central da cidade."
-      },
-      {
-        "titulo": "Indicação Nº 0097-2021",
-        "data": "03/05/2021",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando a implementação de amplos serviços de limpeza, em toda a extensão da Avenida Pedro Casseze, principal via do Residencial Natal Marafon."
-      },
-      {
-        "titulo": "Indicação Nº 0086-2021",
-        "data": "19/04/2021",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que seja iniciada uma ampla operação, visando a implantação de grades em todos os bueiros existentes em nossa cidade, que se encontram desprovidos de referida providência, promovendo ainda, a limpeza periódica destes dispositivos, atuando assim, de forma preventiva, no sentido de evitar prejuízos a população, decorrentes de eventuais alagamentos"
-      },
-      {
-        "titulo": "Indicação Nº 0078-2021",
-        "data": "05/04/2021",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, que seja oficiado ao Chefe do Executivo Municipal, solicitando a atenção da Administração, no que tange a Avenida João Gomes, popularmente conhecida como via Danisco"
-      },
-      {
-        "titulo": "Indicação Nº 0077-2021",
-        "data": "05/04/2021",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que seja determinado ao setor de obras e serviços, que se proceda a recuperação do piso carroçável da rua João de Abreu, defronte a Empresa Dupont, na Vila Santa Rosa."
-      },
-      {
-        "titulo": "Indicação Nº 0068-2021",
-        "data": "22/03/2021",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, que seja deflagrada urgente operação de limpeza em toda a extensão da Avenida José Gomes Mendes, popularmente conhecida como via da Danisco."
-      },
-      {
-        "titulo": "Indicação Nº 0055-2021",
-        "data": "01/03/2021",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que sejam realizados urgentes estudos com vistas a viabilizar o pagamento de adicional de insalubridade de 40% a todos os servidores que exercem funções no Pronto Atendimento Municipal, bem como para aqueles que atuam, diretamente no enfrentamento da COVID-19."
-      },
-      {
-        "titulo": "Indicação Nº 0435-2020",
-        "data": "17/02/2020",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que se determine ao setor de trânsito de nosso Município, que se proceda intervenção em nossa malha viária, promovendo alterações no sistema de circulação de veículos nas ruas Joaquim Divino Pantarotto e Florisvaldo Ribeiro de Bessa."
-      },
-      {
-        "titulo": "Indicação Nº 0429-2020",
-        "data": "03/02/2020",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando a urgente inclusão da rua Antônio Teófilo da silva, localizada no Jardim das Flores, no cronograma de recapeamento desta Administração."
-      },
-      {
-        "titulo": "Indicação Nº 0428-2020",
-        "data": "03/02/2020",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã mesa, que se oficie ao Prefeito Municipal, solicitando que o mesmo determine ao setor responsável da administração, que se promovam serviços de recuperação da viela localizada na rua Machado de Assis, nas proximidades do Residencial Vale dos Lagos."
-      },
-      {
-        "titulo": "Indicação Nº 0427-2020",
-        "data": "03/02/2020",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que sejam realizados urgentes serviços de limpeza, manutenção e execução de serviços no recinto do Estádio Municipal Mário da Costa Cruz, na área externa ao campo de futebol."
-      },
-      {
-        "titulo": "Indicação Nº 0415-2019",
-        "data": "02/12/2019",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando urgentes serviços de limpeza e manutenção em toda a extensão da Avenida Pedro Casseze, principal artéria do populoso bairro do Residencial Natal Marafon."
-      },
-      {
-        "titulo": "Indicação Nº 0414-2019",
-        "data": "02/12/2019",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que se promovam providências no sentido da urgente aquisição de pelo menos dois micro-ônibus para realização dos serviços de transporte na área da saúde."
-      },
-      {
-        "titulo": "Indicação Nº 0397-2019",
-        "data": "04/11/2019",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, sobre a urgente necessidade de que sejam viabilizados recursos financeiros com vistas a construção de um Velório Municipal, no Distrito do Itororó do Paranapanema."
-      },
-      {
-        "titulo": "Indicação Nº 0389-2019",
-        "data": "21/10/2019",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que seja determinado a Divisão Municipal de Trânsito, a realização de estudos que viabilizem a implantação de uma faixa elevada de pedestres, na rua José de Alencar altura do nº. 1113, defronte as dependências do Centro de Atenção Psicossocial-CAPS de nossa cidade."
-      },
-      {
-        "titulo": "Indicação Nº 0383-2019",
-        "data": "23/09/2019",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que o mesmo determine ao setor competente, a realização de urgentes serviços de limpeza na rua Assumpta Francine"
-      },
-      {
-        "titulo": "Indicação Nº 0368-2019",
-        "data": "19/08/2019",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que recursos financeiros referentes ao Programa Nacional de Melhoria do Acesso e da Qualidade da Atenção Básica (PMAQ), sejam revertidos em forma de bônus para a equipe de saúde da família."
-      },
-      {
-        "titulo": "Indicação Nº 0358-2019",
-        "data": "05/08/2019",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, que oficiado seja ao Chefe do Executivo, que sejam envidados os procedimentos administrativos pertinentes, objetivando a aquisição de equipamentos (computadores, móveis, veículos), bem como a urgente viabilização para contratação de pessoal para as unidades da Estratégia da Saúde da Família-ESFs, em funcionamento em nossa base territorial."
-      },
-      {
-        "titulo": "Indicação Nº 0357-2019",
-        "data": "05/08/2019",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Executivo Municipal, solicitando os mais urgentes serviços de Recapeamento da rua Pedro de Toledo."
-      },
-      {
-        "titulo": "Indicação Nº 0356-2019",
-        "data": "05/08/2019",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, a realização de urgentes serviços de recuperação da via Municipal (via Danisco)."
-      },
-      {
-        "titulo": "Indicação Nº 0337-2019",
-        "data": "20/05/2019",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que o mesmo determine ao responsável pelos serviços de trânsito de nossa cidade, a realização de estudos objetivando viabilizar a implantação de um redutor de velocidade, na via que dá acesso as ruas Maria das Dores Gonçalves Silveira e Idalvino Galli e por consequência a nossa zona urbana, defronte ao Frigorífico."
-      },
-      {
-        "titulo": "Indicação Nº 0335-2019",
-        "data": "20/05/2019",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que com a maior urgência possível sejam viabilizados recursos para aquisição de pelo menos 02 veículos, disponibilizando-os para prestar serviços junto ao Centro de Referência Especializado de Assistência Social-CREAS e Centro de Convivência do Idoso-CCI."
-      },
-      {
-        "titulo": "Indicação Nº 0306-2019",
-        "data": "06/03/2019",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que, com a maior urgência possível, sejam envidados serviços de recuperação da rua Desiderio Pereira da Fonseca, no conjunto habitacional Dalva Cristóvan de Almeida."
-      },
-      {
-        "titulo": "Indicação Nº 0289-2019",
-        "data": "04/02/2019",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICAMOS Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que se determine ao setor competente dessa Prefeitura que se dê efetiva execução a legislação municipal que autoriza a Prefeitura a proceder a limpeza de terrenos baldios, bem como solicita ainda, uma ampla força tarefa com vistas a limpeza das vias públicas, com especial atenção Ã s vielas localizadas no jardim Novo Horizonte e rua Elizeu Evangelista de Souza, situada no Jardim Morada do Sol."
-      },
-      {
-        "titulo": "Indicação Nº 0246-2018",
-        "data": "06/08/2018",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICAMOS, Ã Mesa que se oficie ao Executivo Municipal, solicitando que com a maior urgência possível, a aquisição de um ventilador pulmonar mecânico com automatismo pneumático, para uso em emergência, resgate, transportes intra-hospitalar (CTIs e prontos-socorros), extra- hospitalar (em ambulâncias) e salas de recuperação e estabilização."
-      },
-      {
-        "titulo": "Indicação Nº 0207-2018",
-        "data": "23/04/2018",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICAMOS Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que se procedam urgentes serviços de limpeza abrangendo a área urbanizada do Distrito do Itororó do Paranapanema"
-      },
-      {
-        "titulo": "Indicação Nº 0206-2018",
-        "data": "23/04/2018",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICAMOS Ã Mesa, que se oficie ao Chefe do Executivo Municipal, no sentido de que seja determinado ao setor competente dessa Prefeitura a realização dos serviços de limpeza da Rua José Domingos, procedendo ainda aimplantação de sistema de iluminação da Praça ali localizada e sua respectiva manutenção."
-      },
-      {
-        "titulo": "Indicação Nº 0189-2018",
-        "data": "19/03/2018",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICAMOS Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que se viabilize a instalação de um bebedouro de água (semelhante ao instalado no Estádio Municipal), no recinto do PARQUE DO POVO."
-      },
-      {
-        "titulo": "Indicação Nº 0179-2018",
-        "data": "19/02/2018",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICAMOS Ã Mesa, que se oficie ao Prefeito Municipal, sobre a urgente necessidade da implantação de um REDUTOR DE VELOCIDADE, na Rua João Martins Filho, altura do nº 38."
-      },
-      {
-        "titulo": "Indicação Nº 0118-2017",
-        "data": "19/06/2017",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICAMOS Ã Mesa, que oficie ao Executivo Municipal, solicitando a urgente inclusão no cronograma de obras desta municipalidade, a realização dos serviços de pavimentação asfáltica da Rua Miguel Omar Barreto."
-      },
-      {
-        "titulo": "Indicação Nº 0117-2017",
-        "data": "19/06/2017",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICAMOS Ã Mesa, que seja oficiado ao Executivo Municipal, solicitando que seja constituída uma equipe de servidores com a específica finalidade de proceder o levantamento de todos os pontos escuros existentes em nossa cidade, com elaboração de relatório para subsidiar pleito a ser encaminhado a empresa concessionária dos serviços de energia elétrica no âmbito deste Município, exigindo da mesma, urgente solução deste grave problema."
-      },
-      {
-        "titulo": "Indicação Nº 0076-2017",
-        "data": "02/05/2017",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICAMOS Ã Mesa, que se oficie ao Prefeito Municipal, que sejam viabilizados com a maior urgência possível, a distribuição diária de lanches, no período matutino, bem como disponibilização de equipamentos de proteção individual (EPIs), aos servidores municipais, que exercem funções na coleta diária de lixo em nossa cidade."
-      },
-      {
-        "titulo": "Indicação Nº 0039-2017",
-        "data": "06/03/2017",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICAMOS Ã Mesa, que oficie-se o Prefeito Municipal, no sentido que seja determinado ao setor responsável dessa Administração, que sejam procedidos serviços de implantação de REDUTORES DE VELOCIDADE na Rua Jessica Marcela Roma Mignacca."
-      },
-      {
-        "titulo": "Indicação Nº 0012-2017",
-        "data": "06/02/2017",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICAMOS Ã Mesa, que se oficie o Chefe do Executivo Municipal, alertando-o quanto a urgente necessidade de se promover serviços de recuperação e manutenção da Rua Antônio dos Santos, principalmente no trecho defronte ao Centro de Convivência do Idoso â€“ CCI."
-      },
-      {
-        "titulo": "Indicação Nº 0011-2017",
-        "data": "06/02/2017",
-        "situacao": "-",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "INDICAMOS Ã Mesa, que seja oficiado ao Executivo Municipal, solicitando, que se proceda a substituição do bebedouro instalado no recinto do Ginásio de Esportes, haja vista o mesmo não apresenta as indispensáveis condições de salubridade, expondo a riscos a saúde dos usuários daquela praça esportiva, ensejando assim, que com a maior celeridade possível, seja disponibilizado um novo equipamento para o local."
-      }
     ]
   },
   "Erika Carolina Dias": {
-    "leis": [
-      {
-        "titulo": "Lei Ordinária Nº 4741",
-        "data": "08/05/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: INSTITUÃ� O DIA MUNICIPAL DE CONSCIENTIZAÃ‡ÃƒO DA APRAXIA DE FALA NA INFÃ‚NCIA (AFI), NO CALENDÃ�RIO OFICIAL, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Resolução Nº 348",
-        "data": "10/11/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: FIXA SUBSÃ�DIOS PARA OS EXERCENTES DE CARGOS ELETIVOS DO LEGISLATIVO DO MUNICÃ�PIO DE PIRAPOZINHO, PARA O QUADRIÃŠNIO DE 2.029/2.032, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VEREADORES ANTONIO AP. ESCOLA JÃšNIOR, CLAUDINEI DINELLO, ERIKA CAROLINA DIAS, FÃ�BIO DEL MONTE SOBRINHO, SEVERINO JÃšLIO DA SILVA E TATIANA ROSA BERNARDO."
-      },
-      {
-        "titulo": "Lei Ordinária Nº 4712",
-        "data": "22/10/2024",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: ALTERA DENOMINAÃ‡ÃƒO DA EMEIF LOCALIZADA NO DISTRITO DE ITORORÃ“ DO PARANAPANEMA."
-      },
-      {
-        "titulo": "Lei Ordinária Nº 4662",
-        "data": "17/11/2023",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DENOMINA PARQUE INFANTIL, LOCALIZADO NO CONJUNTO HABITACIONAL ADÃ‰LIA JORGE DE OLIVEIRA, NO MUNICÃ�PIO DE PIRAPOZINHO, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 8 - 2023",
-        "data": "20/06/2023",
-        "situacao": "",
-        "autor": "",
-        "ementa": "CONCEDE O TÃ�TULO DE HONRA AO MÃ‰RITO AO ILUSTRÃ�SSIMO SENHOR MÃ�RIO MARTINS DOS SANTOS, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Lei Ordinária Nº 4563",
-        "data": "23/05/2022",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DENOMINA ESPAÃ‡O ESPORTIVO LOCALIZADO NO JARDIM DO SOL, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 1 - 2022",
-        "data": "24/02/2022",
-        "situacao": "",
-        "autor": "",
-        "ementa": "CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO EXCELENTÃ�SSIMO SENHOR AILDO RODRIGUES FERREIRA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Lei Ordinária Nº 4493",
-        "data": "01/07/2021",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DENOMINA O PRÃ‰DIO DO ESCRITÃ“RIO DISTRITAL DO ITORORÃ“ DO PARANAPANEMA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 21 -2021",
-        "data": "23/11/2021",
-        "situacao": "",
-        "autor": "",
-        "ementa": "CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO EXCELENTÃ�SSIMO DEPUTADO FEDERAL MARCOS ANTÃ”NIO PEREIRA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 19 -2021",
-        "data": "10/09/2021",
-        "situacao": "",
-        "autor": "",
-        "ementa": "CONCEDE HONRARIA MUNICIPAL CONFORME ESPECIFICA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 15 -2021",
-        "data": "03/08/2021",
-        "situacao": "",
-        "autor": "",
-        "ementa": "CONCEDE HONRARIA MUNICIPAL CONFORME ESPECIFICA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 8 -2011",
-        "data": "24/05/2011",
-        "situacao": "",
-        "autor": "",
-        "ementa": "CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO REVERENDÃ�SSIMO MONSENHOR JESUS PEREIRA DOS ANJOS, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      }
-    ],
     "requerimento": [
       {
         "titulo": "Requerimento Nº 034-2026",
@@ -7881,6 +7795,92 @@
         "situacao": "-",
         "autor": "Erika Carolina Dias",
         "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie ao Prefeito Municipal, solicitando que se informe a esta Casa, sobre eventuais estudos com vistas a viabilizar, a implantação de tubulação para escoamento de águas pluviais, visando solucionar grave problema, que já vem desafiando as administrações que se sucedem, constatado no Jardim Castilho/Sol, ensejando o represamento das águas nas proximidades do leito da rodovia Assis Chateaubriand, determinando alagamento nos imóveis localizados nas ruas Lidsem Eriel Tolentino, Anerson Ferreira Rosa, Eronildes Barbosa Castro, Nilson Ishibashi, bem como o templo São Judas Tadeu da Igreja Católica e seu campo de futebol e imóveis do entorno."
+      }
+    ],
+    "leis": [
+      {
+        "titulo": "Lei Ordinária Nº 4741",
+        "data": "08/05/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: INSTITUÃ� O DIA MUNICIPAL DE CONSCIENTIZAÃ‡ÃƒO DA APRAXIA DE FALA NA INFÃ‚NCIA (AFI), NO CALENDÃ�RIO OFICIAL, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Resolução Nº 348",
+        "data": "10/11/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: FIXA SUBSÃ�DIOS PARA OS EXERCENTES DE CARGOS ELETIVOS DO LEGISLATIVO DO MUNICÃ�PIO DE PIRAPOZINHO, PARA O QUADRIÃŠNIO DE 2.029/2.032, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VEREADORES ANTONIO AP. ESCOLA JÃšNIOR, CLAUDINEI DINELLO, ERIKA CAROLINA DIAS, FÃ�BIO DEL MONTE SOBRINHO, SEVERINO JÃšLIO DA SILVA E TATIANA ROSA BERNARDO."
+      },
+      {
+        "titulo": "Lei Ordinária Nº 4712",
+        "data": "22/10/2024",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: ALTERA DENOMINAÃ‡ÃƒO DA EMEIF LOCALIZADA NO DISTRITO DE ITORORÃ“ DO PARANAPANEMA."
+      },
+      {
+        "titulo": "Lei Ordinária Nº 4662",
+        "data": "17/11/2023",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DENOMINA PARQUE INFANTIL, LOCALIZADO NO CONJUNTO HABITACIONAL ADÃ‰LIA JORGE DE OLIVEIRA, NO MUNICÃ�PIO DE PIRAPOZINHO, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 8 - 2023",
+        "data": "20/06/2023",
+        "situacao": "",
+        "autor": "",
+        "ementa": "CONCEDE O TÃ�TULO DE HONRA AO MÃ‰RITO AO ILUSTRÃ�SSIMO SENHOR MÃ�RIO MARTINS DOS SANTOS, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Lei Ordinária Nº 4563",
+        "data": "23/05/2022",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DENOMINA ESPAÃ‡O ESPORTIVO LOCALIZADO NO JARDIM DO SOL, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 1 - 2022",
+        "data": "24/02/2022",
+        "situacao": "",
+        "autor": "",
+        "ementa": "CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO EXCELENTÃ�SSIMO SENHOR AILDO RODRIGUES FERREIRA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Lei Ordinária Nº 4493",
+        "data": "01/07/2021",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DENOMINA O PRÃ‰DIO DO ESCRITÃ“RIO DISTRITAL DO ITORORÃ“ DO PARANAPANEMA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 21 -2021",
+        "data": "23/11/2021",
+        "situacao": "",
+        "autor": "",
+        "ementa": "CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO EXCELENTÃ�SSIMO DEPUTADO FEDERAL MARCOS ANTÃ”NIO PEREIRA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 19 -2021",
+        "data": "10/09/2021",
+        "situacao": "",
+        "autor": "",
+        "ementa": "CONCEDE HONRARIA MUNICIPAL CONFORME ESPECIFICA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 15 -2021",
+        "data": "03/08/2021",
+        "situacao": "",
+        "autor": "",
+        "ementa": "CONCEDE HONRARIA MUNICIPAL CONFORME ESPECIFICA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 8 -2011",
+        "data": "24/05/2011",
+        "situacao": "",
+        "autor": "",
+        "ementa": "CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO REVERENDÃ�SSIMO MONSENHOR JESUS PEREIRA DOS ANJOS, E DÃ� OUTRAS PROVIDÃŠNCIAS."
       }
     ],
     "indicacao": [
@@ -8573,141 +8573,6 @@
     ]
   },
   "Fábio Del Monte Sobrinho": {
-    "leis": [
-      {
-        "titulo": "Lei Ordinária Nº 4824",
-        "data": "20/07/2026",
-        "situacao": "",
-        "autor": "",
-        "ementa": "INSTITUI DIRETRIZES PARA A IMPLEMENTAÃ‡ÃƒO DE AÃ‡Ã•ES VOLTADAS AO ATENDIMENTO DE ALUNOS COM ALTAS HABILIDADES/SUPERDOTAÃ‡ÃƒO NO MUNICÃ�PIO DE PIRAPOZINHO/SP, E DÃ� OUTRAS PROVIDÃŠNCIAS.â€�"
-      },
-      {
-        "titulo": "Lei Ordinária Nº 4803",
-        "data": "26/03/2026",
-        "situacao": "",
-        "autor": "",
-        "ementa": "O ATENDIMENTO PRIORITÃ�RIO Ã€S PESSOAS DIAGNOSTICADAS COM FIBROMIALGIA NO Ã‚MBITO DA REDE MUNICIPAL DE SAÃšDE DO MUNICÃ�PIO DE PIRAPOZINHO, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Lei Complementar Nº 004/26",
-        "data": "23/04/2026",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: RECONHECE A CULTURA GOSPEL COMO PATRIMÃ”NIO CULTURAL IMATERIAL DO MUNICÃ�PIO DE PIRAPOZINHO, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Lei Ordinária Nº 4787",
-        "data": "05/12/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: DIA MUNICIPAL DOS LEGENDÃ�RIOS DE PIRAPOZINHO A SER INSERIDO NO CALENDÃ�RIO MUNICIPAL DE PIRAPOZINHO. (AUTORIA: VER. FÃ�BIO DEL MONTE SOBRINHO)."
-      },
-      {
-        "titulo": "Lei Ordinária Nº 4772",
-        "data": "15/10/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: A INCLUSÃƒO DA MARCHA PARA JESUS NO CALENDÃ�RIO OFICIAL DE EVENTOS DO MUNICÃ�PIO DE PIRAPOZINHO, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. FÃ�BIO DEL MONTE SOBRINHO)."
-      },
-      {
-        "titulo": "Lei Ordinária Nº 4765",
-        "data": "23/09/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: INSTITUI, NO MUNICÃ�PIO DE PIRAPOZINHO, O DIA MUNICIPAL DE CONSCIENTIZAÃ‡ÃƒO E APOIO Ã€S PESSOAS COM ALZHEIMER, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. FÃ�BIO DEL MONTE SOBRINHO)."
-      },
-      {
-        "titulo": "Lei Ordinária Nº 4757",
-        "data": "14/08/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: ACRESCENTA INCISOS X, XI, XII, XIII E XIV, NO ART. 5º, E ALTERA REDAÃ‡ÃƒO DO ART. 6º, DA LEI MUNICIPAL Nº 4.546, DE 28/03/2022, QUE DISPÃ•E SOBRE: A REESTRUTURAÃ‡ÃƒO DO CONSELHO MUNICIPAL DE EDUCAÃ‡ÃƒO â€“ COMED, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Lei Ordinária Nº 4752",
-        "data": "29/07/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: â€œINSTITUI O DIA DO MOTOCROSS NO MUNICÃ�PIO DE PIRAPOZINHO, E DÃ� OUTRAS PROVIDÃŠNCIAS.â€� (AUTORIA VER. FÃ�BIO DEL MONTE SOBRINHO)."
-      },
-      {
-        "titulo": "Lei Ordinária Nº 4751",
-        "data": "29/07/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: INSTITUI A CAMPANHA PERMANENTE CONTRA O ABANDONO E MAUS TRATOS DE ANIMAIS, NO MUNICÃ�PIO DE PIRAPOZINHO-SP. (AUTORIA VER. FÃ�BIO DEL MONTE SOBRINHO)."
-      },
-      {
-        "titulo": "Lei Ordinária Nº 4728",
-        "data": "08/05/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: INSTITUI O â€œDIA DA BÃ�BLIAâ€� NO CALENDÃ�RIO OFICIAL DO MUNICÃ�PIO DE PIRAPOZINHO, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Resolução Nº 348",
-        "data": "10/11/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: FIXA SUBSÃ�DIOS PARA OS EXERCENTES DE CARGOS ELETIVOS DO LEGISLATIVO DO MUNICÃ�PIO DE PIRAPOZINHO, PARA O QUADRIÃŠNIO DE 2.029/2.032, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VEREADORES ANTONIO AP. ESCOLA JÃšNIOR, CLAUDINEI DINELLO, ERIKA CAROLINA DIAS, FÃ�BIO DEL MONTE SOBRINHO, SEVERINO JÃšLIO DA SILVA E TATIANA ROSA BERNARDO."
-      },
-      {
-        "titulo": "Resolução Nº 345",
-        "data": "08/08/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: INSTITUI O BANCO DE IDEIAS LEGISLATIVAS NO MUNICÃ�PIO DE PIRAPOZINHO, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. FÃ�BIO DEL MONTE SOBRINHO)."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 013/25",
-        "data": "25/11/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: CONCEDE A MEDALHA DE MÃ‰RITO â€œDR. FRANCISCO DE PAULA BARBOSA CASTROâ€�, A ILUSTRÃ�SSIMA DOUTORA DEBORAH PINAFFI DOS SANTOS, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. FÃ�BIO DEL MONTE SOBRINHO)."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 009/25",
-        "data": "05/09/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: CONCEDE O TÃ�TULO DE â€œHONRA AO MÃ‰RITO DO EDUCADORâ€�, AOS PROFESSORES ELENCADOS, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. FÃ�BIO DEL MONTE SOBRINHO)."
-      },
-      {
-        "titulo": "Lei Complementar Nº 001/25",
-        "data": "08/04/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: ALTERA DISPOSITIVOS DA LEI COMPLEMENTAR Nº. 011/07, QUE DISPÃ•E SOBRE, â€œINSTITUI O CÃ“DIGO DE POSTURAS DO MUNICÃ�PIO DE PIRAPOZINHOâ€�, E DÃ� OUTRAS PROVIDÃŠNCIAS. AUTOR: VER. FÃ�BIO DEL MONTE SOBRINHO."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 001 - 2025",
-        "data": "11/03/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO ILUSTRÃ�SSIMO SENHOR ABNER VINICIUS DA SILVA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 13 -2018",
-        "data": "21/08/2018",
-        "situacao": "",
-        "autor": "",
-        "ementa": "APROVA O PARECER PRÃ‰VIO DO TRIBUNAL DE CONTAS DO ESTADO DE SÃƒO PAULO-TC-2414/026/15 - QUE APROVOU AS CONTAS DA PREFEITURA MUNICIPAL DE PIRAPOZINHO RELATIVAS AO EXERCÃ�CIO 2015."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 9 - 2018",
-        "data": "07/08/2018",
-        "situacao": "",
-        "autor": "",
-        "ementa": "CONCEDE HONRARIA MUNICIPAL CONFORME ESPECIFICA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 1 - 2016",
-        "data": "15/01/2016",
-        "situacao": "",
-        "autor": "",
-        "ementa": "Nomeia o Senhor Gabriel dos Santos Martinez para o Cargo em Comissão de Assessor de Comunicação."
-      }
-    ],
     "indicacao": [
       {
         "titulo": "Indicação Nº 127-2026",
@@ -9002,6 +8867,141 @@
         "situacao": "APROVADO",
         "autor": "Fábio Del Monte Sobrinho",
         "ementa": "INDICO Ã Mesa, que oficiado seja o Executivo unicipal, solicitando que sejam procedidos os estudos necessários objetivando alteração no horário de fechamento das Creches Municipais."
+      }
+    ],
+    "leis": [
+      {
+        "titulo": "Lei Ordinária Nº 4824",
+        "data": "20/07/2026",
+        "situacao": "",
+        "autor": "",
+        "ementa": "INSTITUI DIRETRIZES PARA A IMPLEMENTAÃ‡ÃƒO DE AÃ‡Ã•ES VOLTADAS AO ATENDIMENTO DE ALUNOS COM ALTAS HABILIDADES/SUPERDOTAÃ‡ÃƒO NO MUNICÃ�PIO DE PIRAPOZINHO/SP, E DÃ� OUTRAS PROVIDÃŠNCIAS.â€�"
+      },
+      {
+        "titulo": "Lei Ordinária Nº 4803",
+        "data": "26/03/2026",
+        "situacao": "",
+        "autor": "",
+        "ementa": "O ATENDIMENTO PRIORITÃ�RIO Ã€S PESSOAS DIAGNOSTICADAS COM FIBROMIALGIA NO Ã‚MBITO DA REDE MUNICIPAL DE SAÃšDE DO MUNICÃ�PIO DE PIRAPOZINHO, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Lei Complementar Nº 004/26",
+        "data": "23/04/2026",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: RECONHECE A CULTURA GOSPEL COMO PATRIMÃ”NIO CULTURAL IMATERIAL DO MUNICÃ�PIO DE PIRAPOZINHO, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Lei Ordinária Nº 4787",
+        "data": "05/12/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: DIA MUNICIPAL DOS LEGENDÃ�RIOS DE PIRAPOZINHO A SER INSERIDO NO CALENDÃ�RIO MUNICIPAL DE PIRAPOZINHO. (AUTORIA: VER. FÃ�BIO DEL MONTE SOBRINHO)."
+      },
+      {
+        "titulo": "Lei Ordinária Nº 4772",
+        "data": "15/10/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: A INCLUSÃƒO DA MARCHA PARA JESUS NO CALENDÃ�RIO OFICIAL DE EVENTOS DO MUNICÃ�PIO DE PIRAPOZINHO, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. FÃ�BIO DEL MONTE SOBRINHO)."
+      },
+      {
+        "titulo": "Lei Ordinária Nº 4765",
+        "data": "23/09/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: INSTITUI, NO MUNICÃ�PIO DE PIRAPOZINHO, O DIA MUNICIPAL DE CONSCIENTIZAÃ‡ÃƒO E APOIO Ã€S PESSOAS COM ALZHEIMER, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. FÃ�BIO DEL MONTE SOBRINHO)."
+      },
+      {
+        "titulo": "Lei Ordinária Nº 4757",
+        "data": "14/08/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: ACRESCENTA INCISOS X, XI, XII, XIII E XIV, NO ART. 5º, E ALTERA REDAÃ‡ÃƒO DO ART. 6º, DA LEI MUNICIPAL Nº 4.546, DE 28/03/2022, QUE DISPÃ•E SOBRE: A REESTRUTURAÃ‡ÃƒO DO CONSELHO MUNICIPAL DE EDUCAÃ‡ÃƒO â€“ COMED, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Lei Ordinária Nº 4752",
+        "data": "29/07/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: â€œINSTITUI O DIA DO MOTOCROSS NO MUNICÃ�PIO DE PIRAPOZINHO, E DÃ� OUTRAS PROVIDÃŠNCIAS.â€� (AUTORIA VER. FÃ�BIO DEL MONTE SOBRINHO)."
+      },
+      {
+        "titulo": "Lei Ordinária Nº 4751",
+        "data": "29/07/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: INSTITUI A CAMPANHA PERMANENTE CONTRA O ABANDONO E MAUS TRATOS DE ANIMAIS, NO MUNICÃ�PIO DE PIRAPOZINHO-SP. (AUTORIA VER. FÃ�BIO DEL MONTE SOBRINHO)."
+      },
+      {
+        "titulo": "Lei Ordinária Nº 4728",
+        "data": "08/05/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: INSTITUI O â€œDIA DA BÃ�BLIAâ€� NO CALENDÃ�RIO OFICIAL DO MUNICÃ�PIO DE PIRAPOZINHO, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Resolução Nº 348",
+        "data": "10/11/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: FIXA SUBSÃ�DIOS PARA OS EXERCENTES DE CARGOS ELETIVOS DO LEGISLATIVO DO MUNICÃ�PIO DE PIRAPOZINHO, PARA O QUADRIÃŠNIO DE 2.029/2.032, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VEREADORES ANTONIO AP. ESCOLA JÃšNIOR, CLAUDINEI DINELLO, ERIKA CAROLINA DIAS, FÃ�BIO DEL MONTE SOBRINHO, SEVERINO JÃšLIO DA SILVA E TATIANA ROSA BERNARDO."
+      },
+      {
+        "titulo": "Resolução Nº 345",
+        "data": "08/08/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: INSTITUI O BANCO DE IDEIAS LEGISLATIVAS NO MUNICÃ�PIO DE PIRAPOZINHO, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. FÃ�BIO DEL MONTE SOBRINHO)."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 013/25",
+        "data": "25/11/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: CONCEDE A MEDALHA DE MÃ‰RITO â€œDR. FRANCISCO DE PAULA BARBOSA CASTROâ€�, A ILUSTRÃ�SSIMA DOUTORA DEBORAH PINAFFI DOS SANTOS, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. FÃ�BIO DEL MONTE SOBRINHO)."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 009/25",
+        "data": "05/09/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: CONCEDE O TÃ�TULO DE â€œHONRA AO MÃ‰RITO DO EDUCADORâ€�, AOS PROFESSORES ELENCADOS, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. FÃ�BIO DEL MONTE SOBRINHO)."
+      },
+      {
+        "titulo": "Lei Complementar Nº 001/25",
+        "data": "08/04/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: ALTERA DISPOSITIVOS DA LEI COMPLEMENTAR Nº. 011/07, QUE DISPÃ•E SOBRE, â€œINSTITUI O CÃ“DIGO DE POSTURAS DO MUNICÃ�PIO DE PIRAPOZINHOâ€�, E DÃ� OUTRAS PROVIDÃŠNCIAS. AUTOR: VER. FÃ�BIO DEL MONTE SOBRINHO."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 001 - 2025",
+        "data": "11/03/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO ILUSTRÃ�SSIMO SENHOR ABNER VINICIUS DA SILVA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 13 -2018",
+        "data": "21/08/2018",
+        "situacao": "",
+        "autor": "",
+        "ementa": "APROVA O PARECER PRÃ‰VIO DO TRIBUNAL DE CONTAS DO ESTADO DE SÃƒO PAULO-TC-2414/026/15 - QUE APROVOU AS CONTAS DA PREFEITURA MUNICIPAL DE PIRAPOZINHO RELATIVAS AO EXERCÃ�CIO 2015."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 9 - 2018",
+        "data": "07/08/2018",
+        "situacao": "",
+        "autor": "",
+        "ementa": "CONCEDE HONRARIA MUNICIPAL CONFORME ESPECIFICA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 1 - 2016",
+        "data": "15/01/2016",
+        "situacao": "",
+        "autor": "",
+        "ementa": "Nomeia o Senhor Gabriel dos Santos Martinez para o Cargo em Comissão de Assessor de Comunicação."
       }
     ],
     "requerimento": [
@@ -9948,6 +9948,43 @@
         "ementa": "INDICO a Mesa, que se oficie o Prefeito Municipal, solicitando que seja determinado ao setor de obras, que se promova solução ao problema de formação de poças dâ€™agua, decorrentes de chuvas ou de procedência domiciliar, no leito carroçável de nossas vias públicas."
       }
     ],
+    "leis": [
+      {
+        "titulo": "Decreto Legislativo Nº 004/26",
+        "data": "09/04/2026",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO ILUSTRÃ�SSIMO SENHOR â€œJORGE BEZERRA GUEDESâ€�, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 009 - 2024",
+        "data": "09/08/2024",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: CONCEDE HONRARIA MUNICIPAL, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 007 - 2024",
+        "data": "13/05/2024",
+        "situacao": "",
+        "autor": "",
+        "ementa": "CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO ILUSTRÃ�SSIMO SENHOR SEBASTIÃƒO LAMBER FILHO, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Lei Ordinária Nº 4656",
+        "data": "24/10/2023",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DENOMINA LOGRADOURO NO MUNICÃ�PIO DE PIRAPOZINHO, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Lei Ordinária Nº 4509",
+        "data": "22/09/2021",
+        "situacao": "",
+        "autor": "",
+        "ementa": "ACRESCENTA DISPOSITIVOS NA LEI MUNICIPAL Nº. 3.333/07, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      }
+    ],
     "requerimento": [
       {
         "titulo": "Requerimento Nº 078-2025",
@@ -10039,43 +10076,6 @@
         "situacao": "-",
         "autor": "Lucas Fernando Vitale",
         "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie ao Escritório da Companhia de Saneamento Básico do Estado de São Paulo â€“ SABESP, em nossa cidade, que se informe a este Legislativo, por quais razoes, os recapeamentos feitos após serviços de conserto da tubulação de água e esgoto, deixam o asfalto das ruas com rachaduras e desníveis formado pequenas lombadas ou buracos."
-      }
-    ],
-    "leis": [
-      {
-        "titulo": "Decreto Legislativo Nº 004/26",
-        "data": "09/04/2026",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO ILUSTRÃ�SSIMO SENHOR â€œJORGE BEZERRA GUEDESâ€�, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 009 - 2024",
-        "data": "09/08/2024",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: CONCEDE HONRARIA MUNICIPAL, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 007 - 2024",
-        "data": "13/05/2024",
-        "situacao": "",
-        "autor": "",
-        "ementa": "CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO ILUSTRÃ�SSIMO SENHOR SEBASTIÃƒO LAMBER FILHO, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Lei Ordinária Nº 4656",
-        "data": "24/10/2023",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DENOMINA LOGRADOURO NO MUNICÃ�PIO DE PIRAPOZINHO, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Lei Ordinária Nº 4509",
-        "data": "22/09/2021",
-        "situacao": "",
-        "autor": "",
-        "ementa": "ACRESCENTA DISPOSITIVOS NA LEI MUNICIPAL Nº. 3.333/07, E DÃ� OUTRAS PROVIDÃŠNCIAS."
       }
     ]
   },
@@ -10171,6 +10171,113 @@
         "situacao": "-",
         "autor": "Marlon Campos de Souza",
         "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, que se oficie ao Prefeito Municipal, solicitando que seja informado a esta Casa de Leis, se encontram-se inseridos no cronograma de melhorias previstas para a área da saúde, a informatização das Unidades da Estratégia da Saúde da Família, de nosso Município."
+      }
+    ],
+    "leis": [
+      {
+        "titulo": "Lei Ordinária Nº 4827",
+        "data": "08/07/2026",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: A CRIAÃ‡ÃƒO DA CARTEIRA DE IDENTIFICAÃ‡ÃƒO DA PESSOA COM FIBROMIALGIA NO MUNICÃ�PIO DE PIRAPOZINHO/SP, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Lei Ordinária Nº 4753",
+        "data": "29/07/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: INSTITUI O PROGRAMA â€œESCOLA AMIGA DO AGROâ€� NO MUNICÃ�PIO DE PIRAPOZINHO E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA VER. MARLON CAMPOS DE SOUZA)."
+      },
+      {
+        "titulo": "Lei Ordinária Nº 4743",
+        "data": "19/05/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: INSTITUI NO Ã‚MBITO DO MUNICÃ�PIO DE PIRAPOZINHO-SP, O PROGRAMA â€œMARÃ‡O AZUL-MARINHOâ€�, DESTINADO Ã€ CAMPANHA DE PREVENÃ‡ÃƒO E COMBATE AO CÃ‚NCER COLORRETAL E SOBRE A IMPORTÃ‚NCIA DA COLONOSCOPIA PARA AUXILIAR NO DIAGNÃ“STICO PRECOCE, E DÃ� OUTRAS PROVIDÃŠNCIAS. ( AUTOR: VER. MARLON CAMPOS DE SOUZA)."
+      },
+      {
+        "titulo": "Lei Ordinária Nº 4742",
+        "data": "19/05/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: INSTITUI E INCLUI NO CALENDÃ�RIO OFICIAL DO MUNICÃ�PIO DE PIRAPOZINHO-SP, O MÃŠS ABRIL VERDE DE CONSCIENTIZAÃ‡ÃƒO SOBRE O AUTISMO. (AUTOR: VER. MARLON CAMPOS DE SOUZA)"
+      },
+      {
+        "titulo": "Lei Ordinária Nº 4729",
+        "data": "08/05/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: INSTITUI NO CALENDÃ�RIO OFICIAL DO MUNICÃ�PIO DE PIRAPOZINHO O MÃŠS DE CONSCIENTIZAÃ‡ÃƒO Ã€ SAÃšDE MENTAL - JANEIRO BRANCO, NOS SEGUINTES TERMOS."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 006/25",
+        "data": "05/06/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: CONCEDE MEDALHA DE MÃ‰RITO, â€œVEREADOR ARMELINDO PELLIMâ€�, A EVILIN BORGES DA SILVA, E DÃ� OUTRAS PROVIDÃŠNCIAS. AUTOR: VER. MARLON CAMPOS DE SOUZA."
+      },
+      {
+        "titulo": "Lei Ordinária Nº 4611",
+        "data": "09/03/2023",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DENOMINA ACADEMIA DA 3ª IDADE, LOCALIZADA NA PRAÃ‡A ELZA HUSEK LONCHIATI, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 11 -2023",
+        "data": "20/06/2023",
+        "situacao": "",
+        "autor": "",
+        "ementa": "CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO ILUSTRÃ�SSIMO SENHOR ANATALINO ADOLFO DA SILVA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 7 - 2023",
+        "data": "20/06/2023",
+        "situacao": "",
+        "autor": "",
+        "ementa": "CONCEDE HONRARIA MUNICIPAL, NA FORMA QUE ESPECIFICA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Lei Ordinária Nº 4578",
+        "data": "22/09/2022",
+        "situacao": "",
+        "autor": "",
+        "ementa": "INSTITUÃ�O â€œSETEMBRO AMARELOâ€�, NO MUNICÃ�PIO DE PIRAPOZINHO E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Lei Ordinária Nº 4564",
+        "data": "31/05/2022",
+        "situacao": "",
+        "autor": "",
+        "ementa": "O DESCARTE DE MEDICAMENTOS VENCIDOS, IMPRÃ“PRIOS AO CONSUMO OU NÃƒO UTILIZADOS, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Lei Ordinária Nº 4562",
+        "data": "23/05/2022",
+        "situacao": "",
+        "autor": "",
+        "ementa": "INSTITUI A CAMPANHA DE PREVENÃ‡ÃƒO AOS ACIDENTES DO TRABALHO E DOENÃ‡AS OCUPACIONAIS, DENOMINADA DE â€œABRIL VERDEâ€�, NO Ã‚MBITO DO MUNICÃ�PIO DE PIRAPOZINHO, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Lei Ordinária Nº 4548",
+        "data": "14/04/2022",
+        "situacao": "",
+        "autor": "",
+        "ementa": "INSTITUI O MÃŠS â€œFEVEREIRO LARANJA E ROXOâ€�, DEDICADO Ã€ CAMPANHA DE CONSCIENTIZAÃ‡ÃƒO, E TRATAMENTO DO LÃšPUS, MAL DE ALZHEIMER, FIBROMIALGIA E LEUCEMIA, DENTRE OUTRAS PROVIDÃŠNCIASâ€�."
+      },
+      {
+        "titulo": "Resolução Nº 334",
+        "data": "22/03/2022",
+        "situacao": "",
+        "autor": "",
+        "ementa": "INSTITUI HOMENAGEM Ã€S MULHERES PIRAPOZENSES PELO TRANSCURSO DO DIA INTERNACIONAL DA MULHER, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Lei Ordinária Nº 4532",
+        "data": "29/12/2021",
+        "situacao": "",
+        "autor": "",
+        "ementa": "INSTITUI E INCLUI NO CALENDÃ�RIO DE EVENTOS DO MUNICÃ�PIO DE PIRAPOZINHO, NOVEMBRO AZUL COMO MÃŠS DA CONSCIENTIZAÃ‡ÃƒO DO CÃ‚NCER DE PRÃ“STATA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
       }
     ],
     "indicacao": [
@@ -10895,116 +11002,123 @@
         "autor": "Marlon Campos de Souza",
         "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que se inclua no cronograma dessa Prefeitura a realização dos serviços de Recapeamento asfáltico, na Rua Hermínio Braghim, localizado na Vila Ideal."
       }
-    ],
-    "leis": [
-      {
-        "titulo": "Lei Ordinária Nº 4827",
-        "data": "08/07/2026",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: A CRIAÃ‡ÃƒO DA CARTEIRA DE IDENTIFICAÃ‡ÃƒO DA PESSOA COM FIBROMIALGIA NO MUNICÃ�PIO DE PIRAPOZINHO/SP, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Lei Ordinária Nº 4753",
-        "data": "29/07/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: INSTITUI O PROGRAMA â€œESCOLA AMIGA DO AGROâ€� NO MUNICÃ�PIO DE PIRAPOZINHO E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA VER. MARLON CAMPOS DE SOUZA)."
-      },
-      {
-        "titulo": "Lei Ordinária Nº 4743",
-        "data": "19/05/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: INSTITUI NO Ã‚MBITO DO MUNICÃ�PIO DE PIRAPOZINHO-SP, O PROGRAMA â€œMARÃ‡O AZUL-MARINHOâ€�, DESTINADO Ã€ CAMPANHA DE PREVENÃ‡ÃƒO E COMBATE AO CÃ‚NCER COLORRETAL E SOBRE A IMPORTÃ‚NCIA DA COLONOSCOPIA PARA AUXILIAR NO DIAGNÃ“STICO PRECOCE, E DÃ� OUTRAS PROVIDÃŠNCIAS. ( AUTOR: VER. MARLON CAMPOS DE SOUZA)."
-      },
-      {
-        "titulo": "Lei Ordinária Nº 4742",
-        "data": "19/05/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: INSTITUI E INCLUI NO CALENDÃ�RIO OFICIAL DO MUNICÃ�PIO DE PIRAPOZINHO-SP, O MÃŠS ABRIL VERDE DE CONSCIENTIZAÃ‡ÃƒO SOBRE O AUTISMO. (AUTOR: VER. MARLON CAMPOS DE SOUZA)"
-      },
-      {
-        "titulo": "Lei Ordinária Nº 4729",
-        "data": "08/05/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: INSTITUI NO CALENDÃ�RIO OFICIAL DO MUNICÃ�PIO DE PIRAPOZINHO O MÃŠS DE CONSCIENTIZAÃ‡ÃƒO Ã€ SAÃšDE MENTAL - JANEIRO BRANCO, NOS SEGUINTES TERMOS."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 006/25",
-        "data": "05/06/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: CONCEDE MEDALHA DE MÃ‰RITO, â€œVEREADOR ARMELINDO PELLIMâ€�, A EVILIN BORGES DA SILVA, E DÃ� OUTRAS PROVIDÃŠNCIAS. AUTOR: VER. MARLON CAMPOS DE SOUZA."
-      },
-      {
-        "titulo": "Lei Ordinária Nº 4611",
-        "data": "09/03/2023",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DENOMINA ACADEMIA DA 3ª IDADE, LOCALIZADA NA PRAÃ‡A ELZA HUSEK LONCHIATI, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 11 -2023",
-        "data": "20/06/2023",
-        "situacao": "",
-        "autor": "",
-        "ementa": "CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO ILUSTRÃ�SSIMO SENHOR ANATALINO ADOLFO DA SILVA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 7 - 2023",
-        "data": "20/06/2023",
-        "situacao": "",
-        "autor": "",
-        "ementa": "CONCEDE HONRARIA MUNICIPAL, NA FORMA QUE ESPECIFICA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Lei Ordinária Nº 4578",
-        "data": "22/09/2022",
-        "situacao": "",
-        "autor": "",
-        "ementa": "INSTITUÃ�O â€œSETEMBRO AMARELOâ€�, NO MUNICÃ�PIO DE PIRAPOZINHO E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Lei Ordinária Nº 4564",
-        "data": "31/05/2022",
-        "situacao": "",
-        "autor": "",
-        "ementa": "O DESCARTE DE MEDICAMENTOS VENCIDOS, IMPRÃ“PRIOS AO CONSUMO OU NÃƒO UTILIZADOS, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Lei Ordinária Nº 4562",
-        "data": "23/05/2022",
-        "situacao": "",
-        "autor": "",
-        "ementa": "INSTITUI A CAMPANHA DE PREVENÃ‡ÃƒO AOS ACIDENTES DO TRABALHO E DOENÃ‡AS OCUPACIONAIS, DENOMINADA DE â€œABRIL VERDEâ€�, NO Ã‚MBITO DO MUNICÃ�PIO DE PIRAPOZINHO, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Lei Ordinária Nº 4548",
-        "data": "14/04/2022",
-        "situacao": "",
-        "autor": "",
-        "ementa": "INSTITUI O MÃŠS â€œFEVEREIRO LARANJA E ROXOâ€�, DEDICADO Ã€ CAMPANHA DE CONSCIENTIZAÃ‡ÃƒO, E TRATAMENTO DO LÃšPUS, MAL DE ALZHEIMER, FIBROMIALGIA E LEUCEMIA, DENTRE OUTRAS PROVIDÃŠNCIASâ€�."
-      },
-      {
-        "titulo": "Resolução Nº 334",
-        "data": "22/03/2022",
-        "situacao": "",
-        "autor": "",
-        "ementa": "INSTITUI HOMENAGEM Ã€S MULHERES PIRAPOZENSES PELO TRANSCURSO DO DIA INTERNACIONAL DA MULHER, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Lei Ordinária Nº 4532",
-        "data": "29/12/2021",
-        "situacao": "",
-        "autor": "",
-        "ementa": "INSTITUI E INCLUI NO CALENDÃ�RIO DE EVENTOS DO MUNICÃ�PIO DE PIRAPOZINHO, NOVEMBRO AZUL COMO MÃŠS DA CONSCIENTIZAÃ‡ÃƒO DO CÃ‚NCER DE PRÃ“STATA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      }
     ]
   },
   "Odilo Antônio Da Silva": {
+    "requerimento": [
+      {
+        "titulo": "Requerimento Nº 078-2025",
+        "data": "05/05/2025",
+        "situacao": "APROVADO",
+        "autor": "Odilo Antônio Da Silva",
+        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades imentais em caráter de urgência, que se oficie ao Prefeito Municipal, solicitando que seja editado Ato Administrativo, tendo por objeto a imediata suspensão dos recebimentos, por parte do erário público, de pagamentos referentes ao IPT U, relativo ao presente exercício."
+      },
+      {
+        "titulo": "Requerimento Nº 073-2025",
+        "data": "05/05/2025",
+        "situacao": "APROVADO",
+        "autor": "Odilo Antônio Da Silva",
+        "ementa": "CONSIDERANDO que, diante da reação popular, em face do abrupto aumento dos valores tributários insertos nos carnês encaminhados aos contribuintes, necessário se faz a reavaliação dos critérios que embasaram os cálculos ora vergastados, por nossa população:"
+      },
+      {
+        "titulo": "Requerimento Nº 051-2025",
+        "data": "08/04/2025",
+        "situacao": "APROVADO",
+        "autor": "Odilo Antônio Da Silva",
+        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie ao Prefeito Municipal, solicitando que se informe a esta Casa Legislativa, sobre eventuais gestões administrativas, tendo por objeto, a viabilização de recursos, com vistas a construção de ponte de concreto sobre o rio Pirapó, na estrada municipal (estrada do Clube dos 30)) que demanda ao Bairro Lusitana."
+      },
+      {
+        "titulo": "Requerimento Nº 0420-2023",
+        "data": "06/03/2023",
+        "situacao": "-",
+        "autor": "Odilo Antônio da Silva",
+        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie ao escritório do Departamento de Estradas de Rodagem, em Presidente Prudente, solicitando que sejam realizados com a máxima urgência urgentíssima, serviços de sinalização e implantação de dispositivos físicos, objetivando limitar a velocidade dos veículos que trafegam pelo trecho em comento, principalmente para aqueles oriundos do trevo, que adentram nossa cidade, de forma que permitam a entrada e saída de veículos do estacionamento do estabelecimento comercial em atividade naquele setor de nossa cidade."
+      },
+      {
+        "titulo": "Requerimento Nº 0419-2023",
+        "data": "06/03/2023",
+        "situacao": "-",
+        "autor": "Odilo Antônio da Silva",
+        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie a agência da Companhia de Saneamento Básico do Estado de São Paulo, em nosso Município, solicitando que se informe a este Legislativo, sobre a possibilidade da abertura de uma unidade de atendimento ao público, na região central de nossa cidade."
+      },
+      {
+        "titulo": "Requerimento Nº 0132-2021",
+        "data": "03/11/2021",
+        "situacao": "-",
+        "autor": "Odilo Antônio da Silva",
+        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, que seja consignado em Ata, o nosso mais veemente VOTO DE PROTESTO, no tocante a manutenção do município de Pirapozinho no SISTEMA DE REGULAÃ‡ÃƒO- CROSS, mesmo diante dos indiscutíveis riscos, a que se encontra submetida nossa população, suplicando pela imediata revisão desta medida do governo do Estado de São Paulo, postulando, de forma enfática, nesta oportunidade pelo URGENTE DESCREDENCIAMENTO DESTE MUNICÃ�PIO DO SISTEMA CROSS, sendo, COM A MÃ�XIMA URGÃŠNCIA, INSERIDO no sistema VAGA ZERO, onde o paciente é, diretamente, encaminhado ao hospital referenciado, desburocratizando assim o atendimento, ampliando as chances de recuperação e mesmo, possibilitando a sobrevivência dos pacientes oriundos de Pirapozinho."
+      },
+      {
+        "titulo": "Requerimento Nº 0057-2021",
+        "data": "01/03/2021",
+        "situacao": "-",
+        "autor": "Odilo Antônio da Silva",
+        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de máxima urgência, que se oficie ao Governador do Estado de São Paulo, Sr. JOÃƒO DÃ“RIA, solicitando que seja viabilizada com a maior celeridade possível, a implantação de um HOSPITAL DE CAMPANHA, na região de Presidente Prudente, para atendimento das cidades vinculadas ao Departamento Regional de Saúde â€“ DRS-XI."
+      },
+      {
+        "titulo": "Requerimento Nº 0684-2019",
+        "data": "04/11/2019",
+        "situacao": "-",
+        "autor": "Odilo Antônio da Silva",
+        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que seja consignado em Ata, VOTO DE LOUVOR, ao sr. APARECIDO DA MOTA, popular Cidinho do Banespa, pelos relevantes serviços prestados a comunidade de Pirapozinho, no decorrer de vários anos."
+      },
+      {
+        "titulo": "Requerimento Nº 0599-2019",
+        "data": "17/06/2019",
+        "situacao": "-",
+        "autor": "Odilo Antônio da Silva",
+        "ementa": "REQUEREREMOS a Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie Chefe do Poder Executivo, solicitando que se informe a este Legislativo, sobre a possibilidade da urgente realização de estudos objetivando a ampliação do número de consultas diárias nas unidades da Estratégia da Saúde da Família."
+      },
+      {
+        "titulo": "Requerimento Nº 0592-2019",
+        "data": "17/06/2019",
+        "situacao": "-",
+        "autor": "Odilo Antônio da Silva",
+        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência que se oficie a Vivo, bem como ao Chefe do Executivo Municipal, solicitando urgentes providências no sentido da remoção e realinhamento do poste de sustentação de fios e cabos, implantado na avenida Bertasso, altura do número, sentido bairro-centro, proximidades do estabelecimento comercial Tenda."
+      },
+      {
+        "titulo": "Requerimento Nº 0599-2017",
+        "data": "17/06/2019",
+        "situacao": "-",
+        "autor": "Odilo Antônio da Silva",
+        "ementa": "REQUEREREMOS a Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie Chefe do Poder Executivo, solicitando que se informe a este Legislativo, sobre a possibilidade da urgente realização de estudos objetivando a ampliação do número de consultas diárias nas unidades da Estratégia da Saúde da Família."
+      },
+      {
+        "titulo": "Requerimento Nº 0146-2017",
+        "data": "04/09/2017",
+        "situacao": "-",
+        "autor": "Odilo Antônio da Silva",
+        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie ao Departamento de Estradas de Rodagem â€“ D.E.R., solicitando que, com a maior urgência possível, seja elaborado projeto específico para escoamento das águas oriundas da pista da rodovia, de forma que não acarrete problemas de alagamento na área adjacente ao pontilhão, principalmente no tocante a estrada municipal acima citada."
+      },
+      {
+        "titulo": "Requerimento Nº 0069-2017",
+        "data": "03/04/2017",
+        "situacao": "-",
+        "autor": "Odilo Antônio da Silva",
+        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie ao Prefeito Municipal, solicitando que se informe a esta Casa Legislativa, sobre a viabilidade do enquadramento do cargo de Fonoaudiólogo, hoje Padrão 13, no mesmo Padrão dos outros cargos, ou seja, no padrão 14 de vencimentos."
+      },
+      {
+        "titulo": "Requerimento Nº 0052-2017",
+        "data": "20/03/2017",
+        "situacao": "-",
+        "autor": "Odilo Antônio da Silva",
+        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência que seja oficiado ao Escritório Regional do Departamento de Estradas de Rodagem em Presidente Prudente, que sejamos informados se encontramse previstos no contrato de serviços, firmados entre o Governo do Estado de São Paulo e a empresa que vem executando estas obras, a restauração das estrada rurais em que os serviços decorrentes do Programa Melhor Caminho, forem prejudicados em razão dos serviços de remoção de terra."
+      },
+      {
+        "titulo": "Requerimento Nº 0051-2017",
+        "data": "20/03/2017",
+        "situacao": "-",
+        "autor": "Odilo Antônio da Silva",
+        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência que seja oficiado ao Escritório Regional do Departamento de Estradas de Rodagem em Presidente Prudente, que sejamos informados sobre a viabilidade da realização de estudos técnicos tendo em vista dar solução ao problema apresentado pela população residente Ã s margens da Rodovia Assis Chateaubriand, no trecho compreendido entre Pirapozinho e Presidente Prudente, objeto de obras de reforma, que em razão da barreira de concreto conhecida como \"New Jersey\", separando as duas faixas de fluxo de trânsito, ficarão impossibilitados de transpor referida rodovia, ensejando problema de acesso aos locais em que residem."
+      },
+      {
+        "titulo": "Requerimento Nº 0018-2017",
+        "data": "06/02/2017",
+        "situacao": "-",
+        "autor": "Odilo Antônio da Silva",
+        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie o Chefe do executivo Municipal, bem como o Escritório do Departamento de Estradas de Rodagem â€“ DER, em Presidente Prudente, objetivando que, em parceria, Município-DER, seja viabilizada obras que permitam a escoação das aguas superficiais que desembocam nas imediações da Igreja São Judas Tadeu, junto a pista de rolamento da Rodovia Assis Chateaubriand."
+      }
+    ],
     "indicacao": [
       {
         "titulo": "Indicação Nº 124-2025",
@@ -11197,123 +11311,25 @@
         "autor": "",
         "ementa": "DÃ� NOVA DENOMINAÃ‡ÃƒO A VIA PÃšBLICA URBANA MUNICIPAL E DÃ� OUTRAS PROVIDÃŠNCIAS."
       }
-    ],
-    "requerimento": [
-      {
-        "titulo": "Requerimento Nº 078-2025",
-        "data": "05/05/2025",
-        "situacao": "APROVADO",
-        "autor": "Odilo Antônio Da Silva",
-        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades imentais em caráter de urgência, que se oficie ao Prefeito Municipal, solicitando que seja editado Ato Administrativo, tendo por objeto a imediata suspensão dos recebimentos, por parte do erário público, de pagamentos referentes ao IPT U, relativo ao presente exercício."
-      },
-      {
-        "titulo": "Requerimento Nº 073-2025",
-        "data": "05/05/2025",
-        "situacao": "APROVADO",
-        "autor": "Odilo Antônio Da Silva",
-        "ementa": "CONSIDERANDO que, diante da reação popular, em face do abrupto aumento dos valores tributários insertos nos carnês encaminhados aos contribuintes, necessário se faz a reavaliação dos critérios que embasaram os cálculos ora vergastados, por nossa população:"
-      },
-      {
-        "titulo": "Requerimento Nº 051-2025",
-        "data": "08/04/2025",
-        "situacao": "APROVADO",
-        "autor": "Odilo Antônio Da Silva",
-        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie ao Prefeito Municipal, solicitando que se informe a esta Casa Legislativa, sobre eventuais gestões administrativas, tendo por objeto, a viabilização de recursos, com vistas a construção de ponte de concreto sobre o rio Pirapó, na estrada municipal (estrada do Clube dos 30)) que demanda ao Bairro Lusitana."
-      },
-      {
-        "titulo": "Requerimento Nº 0420-2023",
-        "data": "06/03/2023",
-        "situacao": "-",
-        "autor": "Odilo Antônio da Silva",
-        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie ao escritório do Departamento de Estradas de Rodagem, em Presidente Prudente, solicitando que sejam realizados com a máxima urgência urgentíssima, serviços de sinalização e implantação de dispositivos físicos, objetivando limitar a velocidade dos veículos que trafegam pelo trecho em comento, principalmente para aqueles oriundos do trevo, que adentram nossa cidade, de forma que permitam a entrada e saída de veículos do estacionamento do estabelecimento comercial em atividade naquele setor de nossa cidade."
-      },
-      {
-        "titulo": "Requerimento Nº 0419-2023",
-        "data": "06/03/2023",
-        "situacao": "-",
-        "autor": "Odilo Antônio da Silva",
-        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie a agência da Companhia de Saneamento Básico do Estado de São Paulo, em nosso Município, solicitando que se informe a este Legislativo, sobre a possibilidade da abertura de uma unidade de atendimento ao público, na região central de nossa cidade."
-      },
-      {
-        "titulo": "Requerimento Nº 0132-2021",
-        "data": "03/11/2021",
-        "situacao": "-",
-        "autor": "Odilo Antônio da Silva",
-        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, que seja consignado em Ata, o nosso mais veemente VOTO DE PROTESTO, no tocante a manutenção do município de Pirapozinho no SISTEMA DE REGULAÃ‡ÃƒO- CROSS, mesmo diante dos indiscutíveis riscos, a que se encontra submetida nossa população, suplicando pela imediata revisão desta medida do governo do Estado de São Paulo, postulando, de forma enfática, nesta oportunidade pelo URGENTE DESCREDENCIAMENTO DESTE MUNICÃ�PIO DO SISTEMA CROSS, sendo, COM A MÃ�XIMA URGÃŠNCIA, INSERIDO no sistema VAGA ZERO, onde o paciente é, diretamente, encaminhado ao hospital referenciado, desburocratizando assim o atendimento, ampliando as chances de recuperação e mesmo, possibilitando a sobrevivência dos pacientes oriundos de Pirapozinho."
-      },
-      {
-        "titulo": "Requerimento Nº 0057-2021",
-        "data": "01/03/2021",
-        "situacao": "-",
-        "autor": "Odilo Antônio da Silva",
-        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de máxima urgência, que se oficie ao Governador do Estado de São Paulo, Sr. JOÃƒO DÃ“RIA, solicitando que seja viabilizada com a maior celeridade possível, a implantação de um HOSPITAL DE CAMPANHA, na região de Presidente Prudente, para atendimento das cidades vinculadas ao Departamento Regional de Saúde â€“ DRS-XI."
-      },
-      {
-        "titulo": "Requerimento Nº 0684-2019",
-        "data": "04/11/2019",
-        "situacao": "-",
-        "autor": "Odilo Antônio da Silva",
-        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que seja consignado em Ata, VOTO DE LOUVOR, ao sr. APARECIDO DA MOTA, popular Cidinho do Banespa, pelos relevantes serviços prestados a comunidade de Pirapozinho, no decorrer de vários anos."
-      },
-      {
-        "titulo": "Requerimento Nº 0599-2019",
-        "data": "17/06/2019",
-        "situacao": "-",
-        "autor": "Odilo Antônio da Silva",
-        "ementa": "REQUEREREMOS a Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie Chefe do Poder Executivo, solicitando que se informe a este Legislativo, sobre a possibilidade da urgente realização de estudos objetivando a ampliação do número de consultas diárias nas unidades da Estratégia da Saúde da Família."
-      },
-      {
-        "titulo": "Requerimento Nº 0592-2019",
-        "data": "17/06/2019",
-        "situacao": "-",
-        "autor": "Odilo Antônio da Silva",
-        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência que se oficie a Vivo, bem como ao Chefe do Executivo Municipal, solicitando urgentes providências no sentido da remoção e realinhamento do poste de sustentação de fios e cabos, implantado na avenida Bertasso, altura do número, sentido bairro-centro, proximidades do estabelecimento comercial Tenda."
-      },
-      {
-        "titulo": "Requerimento Nº 0599-2017",
-        "data": "17/06/2019",
-        "situacao": "-",
-        "autor": "Odilo Antônio da Silva",
-        "ementa": "REQUEREREMOS a Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie Chefe do Poder Executivo, solicitando que se informe a este Legislativo, sobre a possibilidade da urgente realização de estudos objetivando a ampliação do número de consultas diárias nas unidades da Estratégia da Saúde da Família."
-      },
-      {
-        "titulo": "Requerimento Nº 0146-2017",
-        "data": "04/09/2017",
-        "situacao": "-",
-        "autor": "Odilo Antônio da Silva",
-        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie ao Departamento de Estradas de Rodagem â€“ D.E.R., solicitando que, com a maior urgência possível, seja elaborado projeto específico para escoamento das águas oriundas da pista da rodovia, de forma que não acarrete problemas de alagamento na área adjacente ao pontilhão, principalmente no tocante a estrada municipal acima citada."
-      },
-      {
-        "titulo": "Requerimento Nº 0069-2017",
-        "data": "03/04/2017",
-        "situacao": "-",
-        "autor": "Odilo Antônio da Silva",
-        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie ao Prefeito Municipal, solicitando que se informe a esta Casa Legislativa, sobre a viabilidade do enquadramento do cargo de Fonoaudiólogo, hoje Padrão 13, no mesmo Padrão dos outros cargos, ou seja, no padrão 14 de vencimentos."
-      },
-      {
-        "titulo": "Requerimento Nº 0052-2017",
-        "data": "20/03/2017",
-        "situacao": "-",
-        "autor": "Odilo Antônio da Silva",
-        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência que seja oficiado ao Escritório Regional do Departamento de Estradas de Rodagem em Presidente Prudente, que sejamos informados se encontramse previstos no contrato de serviços, firmados entre o Governo do Estado de São Paulo e a empresa que vem executando estas obras, a restauração das estrada rurais em que os serviços decorrentes do Programa Melhor Caminho, forem prejudicados em razão dos serviços de remoção de terra."
-      },
-      {
-        "titulo": "Requerimento Nº 0051-2017",
-        "data": "20/03/2017",
-        "situacao": "-",
-        "autor": "Odilo Antônio da Silva",
-        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência que seja oficiado ao Escritório Regional do Departamento de Estradas de Rodagem em Presidente Prudente, que sejamos informados sobre a viabilidade da realização de estudos técnicos tendo em vista dar solução ao problema apresentado pela população residente Ã s margens da Rodovia Assis Chateaubriand, no trecho compreendido entre Pirapozinho e Presidente Prudente, objeto de obras de reforma, que em razão da barreira de concreto conhecida como \"New Jersey\", separando as duas faixas de fluxo de trânsito, ficarão impossibilitados de transpor referida rodovia, ensejando problema de acesso aos locais em que residem."
-      },
-      {
-        "titulo": "Requerimento Nº 0018-2017",
-        "data": "06/02/2017",
-        "situacao": "-",
-        "autor": "Odilo Antônio da Silva",
-        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie o Chefe do executivo Municipal, bem como o Escritório do Departamento de Estradas de Rodagem â€“ DER, em Presidente Prudente, objetivando que, em parceria, Município-DER, seja viabilizada obras que permitam a escoação das aguas superficiais que desembocam nas imediações da Igreja São Judas Tadeu, junto a pista de rolamento da Rodovia Assis Chateaubriand."
-      }
     ]
   },
   "Regina Alves da Silva Caetano": {
+    "requerimento": [
+      {
+        "titulo": "Requerimento Nº 109-2026",
+        "data": "08/09/2026",
+        "situacao": "APROVADO",
+        "autor": "Regina Alves da Silva Caetano",
+        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, que se oficie ao Escritório Regional do Departamento de Estradas de Rodagem â€” DER, em Presidente Prudente, solicitando que seja viabilizada a implantação de um redutor de velocidade na alça do dispositivo Luiz Carlos Brambilla, de acesso Ã zona urbana de nossa cidade, localizado na altura do km-474/Sul, da rodovia Assis Chateaubriand-SP-425 (trevo da Charqueada/Conjunto Habitacional Jorge Assef), conforme imagem anexa."
+      },
+      {
+        "titulo": "Requerimento Nº 030-2026",
+        "data": "23/03/2026",
+        "situacao": "APROVADO",
+        "autor": "Regina Alves da Silva Caetano",
+        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que seja oficiado ao Senhor Prefeito Municipal para que determine Ã Secretaria Municipal de Educação (SEDUC) o encaminhamento das seguintes informações:"
+      }
+    ],
     "indicacao": [
       {
         "titulo": "Indicação Nº 125-2026",
@@ -11428,22 +11444,6 @@
         "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que sejam envidados esforços administrativos e técnicos para a implantação de sistema de avaliação em tempo real dos serviços públicos municipais, permitindo o acompanhamento das demandas pelas Secretarias e pelos setores responsáveis, bem como a avaliação do atendimento pelos munícipes."
       }
     ],
-    "requerimento": [
-      {
-        "titulo": "Requerimento Nº 109-2026",
-        "data": "08/09/2026",
-        "situacao": "APROVADO",
-        "autor": "Regina Alves da Silva Caetano",
-        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, que se oficie ao Escritório Regional do Departamento de Estradas de Rodagem â€” DER, em Presidente Prudente, solicitando que seja viabilizada a implantação de um redutor de velocidade na alça do dispositivo Luiz Carlos Brambilla, de acesso Ã zona urbana de nossa cidade, localizado na altura do km-474/Sul, da rodovia Assis Chateaubriand-SP-425 (trevo da Charqueada/Conjunto Habitacional Jorge Assef), conforme imagem anexa."
-      },
-      {
-        "titulo": "Requerimento Nº 030-2026",
-        "data": "23/03/2026",
-        "situacao": "APROVADO",
-        "autor": "Regina Alves da Silva Caetano",
-        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que seja oficiado ao Senhor Prefeito Municipal para que determine Ã Secretaria Municipal de Educação (SEDUC) o encaminhamento das seguintes informações:"
-      }
-    ],
     "leis": [
       {
         "titulo": "Lei Ordinária Nº 4826",
@@ -11462,6 +11462,71 @@
     ]
   },
   "Tatiana Rosa Bernardo": {
+    "leis": [
+      {
+        "titulo": "Lei Ordinária Nº 4786",
+        "data": "27/11/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE O ALINHAMENTO E A RETIRADA DE FIOS EM DESUSO E DESORDENADOS EXISTENTES EM POSTES DE ENERGIA ELÃ‰TRICA, NO Ã‚MBITO DO MUNICÃ�PIO DE PIRAPOZINHO, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. TATIANA ROSA BERNARDO)."
+      },
+      {
+        "titulo": "Lei Ordinária Nº 4785",
+        "data": "26/11/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: OBRIGA OS ESTABELECIMENTOS PÃšBLICOS E PRIVADOS A INSERIR, NAS PLACAS E AVISOS SINALIZADORES DE ATENDIMENTO PRIORITÃ�RIO, BEM COMO NAS PLACAS INDICATIVAS DE VAGAS PREFERENCIAIS EM TODOS OS ESTACIONAMENTOS OU GARAGENS, O SÃ�MBOLO MUNDIAL DA CONSCIENTIZAÃ‡ÃƒO DO AUTISMO. (AUTORIA: VER. TATIANA ROSA BERNARDO)."
+      },
+      {
+        "titulo": "Lei Ordinária Nº 4780",
+        "data": "14/11/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: RECONHECE IDEALIZADORES DA FESTA JUNINA DE PIRAPOZINHO-FEJUPI, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VERª. TATIANA ROSA BERNARDO)."
+      },
+      {
+        "titulo": "Lei Ordinária Nº 4779",
+        "data": "14/11/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: INSTITUI A POLÃ�TICA MUNICIPAL DE CONSCIENTIZAÃ‡ÃƒO E ATENÃ‡ÃƒO INTEGRAL Ã€ SAÃšDE DAS MULHERES NO CLIMATÃ‰RIO E NA MENOPAUSA, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VERª. TATIANA ROSA BERNARDO)."
+      },
+      {
+        "titulo": "Lei Ordinária Nº 4758",
+        "data": "19/08/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: AS DIRETRIZES PARA IMPLEMENTAÃ‡ÃƒO DE POLÃ�TICAS PÃšBLICAS DE ESTÃ�MULO, INCENTIVO, PROMOÃ‡ÃƒO E APOIO A MULHER EMPREENDEDORA NO Ã‚MBITO MUNICIPAL DE PIRAPOZINHO-SP. (AUTORIA: VER. TATIANA ROSA BERNARDO)."
+      },
+      {
+        "titulo": "Lei Ordinária Nº 4747",
+        "data": "04/06/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: INSTITUI O PROGRAMA â€œDOADORES DO FUTUROâ€�, E DÃ� OUTRAS PROVIDÃŠNCIAS. AUTORIA: VER. TATIANA ROSA BERNARDO."
+      },
+      {
+        "titulo": "Lei Ordinária Nº 4744",
+        "data": "19/05/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: INSTITUI POLÃ�TICAS PÃšBLICAS VOLTADAS AO COMBATE Ã€ ALIENAÃ‡ÃƒO PARENTAL E INCLUI NO CALENDÃ�RIO OFICIAL DE EVENTOS DO MUNICÃ�PIO DE PIRAPOZINHO, O DIA MUNICIPAL DO COMBATE A ALIENAÃ‡ÃƒO PARENTAL, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTOR: VERª. TATIANA ROSA BERNARDO)."
+      },
+      {
+        "titulo": "Resolução Nº 348",
+        "data": "10/11/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: FIXA SUBSÃ�DIOS PARA OS EXERCENTES DE CARGOS ELETIVOS DO LEGISLATIVO DO MUNICÃ�PIO DE PIRAPOZINHO, PARA O QUADRIÃŠNIO DE 2.029/2.032, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VEREADORES ANTONIO AP. ESCOLA JÃšNIOR, CLAUDINEI DINELLO, ERIKA CAROLINA DIAS, FÃ�BIO DEL MONTE SOBRINHO, SEVERINO JÃšLIO DA SILVA E TATIANA ROSA BERNARDO."
+      },
+      {
+        "titulo": "Resolução Nº 347",
+        "data": "23/10/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: CRIAÃ‡ÃƒO DA FRENTE PARLAMENTAR EM DEFESA DOS DIREITOS DA PESSOA COM DEFICIENCIA E DOENÃ‡AS RARAS. (AUTORIA: VERª. TATIANA ROSA BERNARDO)."
+      }
+    ],
     "indicacao": [
       {
         "titulo": "Indicação Nº 133-2026",
@@ -11686,71 +11751,6 @@
         "situacao": "APROVADO",
         "autor": "Tatiana Rosa Bernardo",
         "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que se viabilize, com a máxima urgência, a contratação ou ampliação dos dias de atendimento da médica ginecologista, no Espaço Mulher."
-      }
-    ],
-    "leis": [
-      {
-        "titulo": "Lei Ordinária Nº 4786",
-        "data": "27/11/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE O ALINHAMENTO E A RETIRADA DE FIOS EM DESUSO E DESORDENADOS EXISTENTES EM POSTES DE ENERGIA ELÃ‰TRICA, NO Ã‚MBITO DO MUNICÃ�PIO DE PIRAPOZINHO, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. TATIANA ROSA BERNARDO)."
-      },
-      {
-        "titulo": "Lei Ordinária Nº 4785",
-        "data": "26/11/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: OBRIGA OS ESTABELECIMENTOS PÃšBLICOS E PRIVADOS A INSERIR, NAS PLACAS E AVISOS SINALIZADORES DE ATENDIMENTO PRIORITÃ�RIO, BEM COMO NAS PLACAS INDICATIVAS DE VAGAS PREFERENCIAIS EM TODOS OS ESTACIONAMENTOS OU GARAGENS, O SÃ�MBOLO MUNDIAL DA CONSCIENTIZAÃ‡ÃƒO DO AUTISMO. (AUTORIA: VER. TATIANA ROSA BERNARDO)."
-      },
-      {
-        "titulo": "Lei Ordinária Nº 4780",
-        "data": "14/11/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: RECONHECE IDEALIZADORES DA FESTA JUNINA DE PIRAPOZINHO-FEJUPI, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VERª. TATIANA ROSA BERNARDO)."
-      },
-      {
-        "titulo": "Lei Ordinária Nº 4779",
-        "data": "14/11/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: INSTITUI A POLÃ�TICA MUNICIPAL DE CONSCIENTIZAÃ‡ÃƒO E ATENÃ‡ÃƒO INTEGRAL Ã€ SAÃšDE DAS MULHERES NO CLIMATÃ‰RIO E NA MENOPAUSA, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VERª. TATIANA ROSA BERNARDO)."
-      },
-      {
-        "titulo": "Lei Ordinária Nº 4758",
-        "data": "19/08/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: AS DIRETRIZES PARA IMPLEMENTAÃ‡ÃƒO DE POLÃ�TICAS PÃšBLICAS DE ESTÃ�MULO, INCENTIVO, PROMOÃ‡ÃƒO E APOIO A MULHER EMPREENDEDORA NO Ã‚MBITO MUNICIPAL DE PIRAPOZINHO-SP. (AUTORIA: VER. TATIANA ROSA BERNARDO)."
-      },
-      {
-        "titulo": "Lei Ordinária Nº 4747",
-        "data": "04/06/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: INSTITUI O PROGRAMA â€œDOADORES DO FUTUROâ€�, E DÃ� OUTRAS PROVIDÃŠNCIAS. AUTORIA: VER. TATIANA ROSA BERNARDO."
-      },
-      {
-        "titulo": "Lei Ordinária Nº 4744",
-        "data": "19/05/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: INSTITUI POLÃ�TICAS PÃšBLICAS VOLTADAS AO COMBATE Ã€ ALIENAÃ‡ÃƒO PARENTAL E INCLUI NO CALENDÃ�RIO OFICIAL DE EVENTOS DO MUNICÃ�PIO DE PIRAPOZINHO, O DIA MUNICIPAL DO COMBATE A ALIENAÃ‡ÃƒO PARENTAL, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTOR: VERª. TATIANA ROSA BERNARDO)."
-      },
-      {
-        "titulo": "Resolução Nº 348",
-        "data": "10/11/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: FIXA SUBSÃ�DIOS PARA OS EXERCENTES DE CARGOS ELETIVOS DO LEGISLATIVO DO MUNICÃ�PIO DE PIRAPOZINHO, PARA O QUADRIÃŠNIO DE 2.029/2.032, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VEREADORES ANTONIO AP. ESCOLA JÃšNIOR, CLAUDINEI DINELLO, ERIKA CAROLINA DIAS, FÃ�BIO DEL MONTE SOBRINHO, SEVERINO JÃšLIO DA SILVA E TATIANA ROSA BERNARDO."
-      },
-      {
-        "titulo": "Resolução Nº 347",
-        "data": "23/10/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: CRIAÃ‡ÃƒO DA FRENTE PARLAMENTAR EM DEFESA DOS DIREITOS DA PESSOA COM DEFICIENCIA E DOENÃ‡AS RARAS. (AUTORIA: VERª. TATIANA ROSA BERNARDO)."
       }
     ],
     "requerimento": [

@@ -1,5 +1,28 @@
 {
   "Antonio Aparecido Escola junior": {
+    "leis": [
+      {
+        "titulo": "Resolução Nº 348",
+        "data": "10/11/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: FIXA SUBSÃ�DIOS PARA OS EXERCENTES DE CARGOS ELETIVOS DO LEGISLATIVO DO MUNICÃ�PIO DE PIRAPOZINHO, PARA O QUADRIÃŠNIO DE 2.029/2.032, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VEREADORES ANTONIO AP. ESCOLA JÃšNIOR, CLAUDINEI DINELLO, ERIKA CAROLINA DIAS, FÃ�BIO DEL MONTE SOBRINHO, SEVERINO JÃšLIO DA SILVA E TATIANA ROSA BERNARDO."
+      },
+      {
+        "titulo": "Resolução Nº 344",
+        "data": "30/06/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: INSTITUI A CARTEIRA DE IDENTIDADE FUNCIONAL DOS VEREADORES E SERVIDORES DA CÃ‚MARA MUNICIPAL DE PIRAPOZINHO, E DÃ� OUTRAS PROVIDÃŠNCIAS. AUTORIA: ANTONIO AP. ESCOLA JÃšNIOR E OUTROS."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 014/25",
+        "data": "25/11/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO ILUSTRÃ�SSIMO SENHOR ANDREWS MARKUS BRATIFISCH, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. ANTONIO AP. ESCOLA JÃšNIOR)."
+      }
+    ],
     "requerimento": [
       {
         "titulo": "Requerimento Nº 183-2025",
@@ -56,29 +79,6 @@
         "situacao": "APROVADO",
         "autor": "Antonio Aparecido Escola junior",
         "ementa": "Diretor da Divisão Municipal de Trânsito, solicitando que sejam promovidos estudos objetivando viabilizar a implantação de rotatória na confluência das ruas José Geraldo Bomediano com Anésio Bistafa, no Residencial Vale dos Lagos."
-      }
-    ],
-    "leis": [
-      {
-        "titulo": "Resolução Nº 348",
-        "data": "10/11/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: FIXA SUBSÃ�DIOS PARA OS EXERCENTES DE CARGOS ELETIVOS DO LEGISLATIVO DO MUNICÃ�PIO DE PIRAPOZINHO, PARA O QUADRIÃŠNIO DE 2.029/2.032, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VEREADORES ANTONIO AP. ESCOLA JÃšNIOR, CLAUDINEI DINELLO, ERIKA CAROLINA DIAS, FÃ�BIO DEL MONTE SOBRINHO, SEVERINO JÃšLIO DA SILVA E TATIANA ROSA BERNARDO."
-      },
-      {
-        "titulo": "Resolução Nº 344",
-        "data": "30/06/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: INSTITUI A CARTEIRA DE IDENTIDADE FUNCIONAL DOS VEREADORES E SERVIDORES DA CÃ‚MARA MUNICIPAL DE PIRAPOZINHO, E DÃ� OUTRAS PROVIDÃŠNCIAS. AUTORIA: ANTONIO AP. ESCOLA JÃšNIOR E OUTROS."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 014/25",
-        "data": "25/11/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO ILUSTRÃ�SSIMO SENHOR ANDREWS MARKUS BRATIFISCH, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. ANTONIO AP. ESCOLA JÃšNIOR)."
       }
     ],
     "indicacao": [
@@ -667,80 +667,6 @@
     ]
   },
   "Cristiano Oikawa Gregório dos Santos": {
-    "requerimento": [
-      {
-        "titulo": "Requerimento Nº 206-2025",
-        "data": "01/12/2025",
-        "situacao": "APROVADO",
-        "autor": "Cristiano Oikawa Gregório dos Santos",
-        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, que seja oficiado ao Deputado Estadual MAURO BRAGATO, solicitando que interceda junto ao Governo do Estado de São Paulo para a melhoria do atendimento de saúde aos servidores públicos estaduais conveniados ao IAMSPE."
-      },
-      {
-        "titulo": "Requerimento Nº 137-2025",
-        "data": "18/08/2025",
-        "situacao": "APROVADO",
-        "autor": "Cristiano Oikawa Gregório dos Santos",
-        "ementa": "Solicita que, por meio do setor competente, sejamos informados sobre a viabilidade da implementação de medidas, objetivando as seguintes alterações no sentido de tráfego das vias públicas abaixo relacionadas:"
-      },
-      {
-        "titulo": "Requerimento Nº 100-2025",
-        "data": "02/06/2025",
-        "situacao": "APROVADO",
-        "autor": "Cristiano Oikawa Gregório dos Santos",
-        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie ao Prefeito Municipal, solicitando que se informe a este Legislativo, sobre a possibilidade da criação de um departamento específico para atender exclusivamente a rede de iluminação pública do município."
-      },
-      {
-        "titulo": "Requerimento Nº 078-2025",
-        "data": "05/05/2025",
-        "situacao": "APROVADO",
-        "autor": "Cristiano Oikawa Gregório dos Santos",
-        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades imentais em caráter de urgência, que se oficie ao Prefeito Municipal, solicitando que seja editado Ato Administrativo, tendo por objeto a imediata suspensão dos recebimentos, por parte do erário público, de pagamentos referentes ao IPT U, relativo ao presente exercício."
-      },
-      {
-        "titulo": "Requerimento Nº 073-2025",
-        "data": "05/05/2025",
-        "situacao": "APROVADO",
-        "autor": "Cristiano Oikawa Gregório dos Santos",
-        "ementa": "CONSIDERANDO que, diante da reação popular, em face do abrupto aumento dos valores tributários insertos nos carnês encaminhados aos contribuintes, necessário se faz a reavaliação dos critérios que embasaram os cálculos ora vergastados, por nossa população:"
-      },
-      {
-        "titulo": "Requerimento Nº 21-2025",
-        "data": "05/03/2025",
-        "situacao": "APROVADO",
-        "autor": "Cristiano Oikawa Gregório dos Santos",
-        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie ao Prefeito Municipal, solicitando que sejamos informados sobre a possibilidade de reajuste na bolsa dos estagiários que atuam nas escolas municipais de Pirapozinho, atualmente fixada em R$ 750,00."
-      },
-      {
-        "titulo": "Requerimento Nº 008-2025",
-        "data": "03/03/2025",
-        "situacao": "APROVADO",
-        "autor": "Cristiano Oikawa Gregório dos Santos",
-        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie ao Prefeito Municipal, solicitando que se informe a este Legislativo, sobre a possibilidade deste Município, promover Festival de Bandas e Fanfarras."
-      },
-      {
-        "titulo": "Requerimento Nº 008-2025",
-        "data": "04/02/2025",
-        "situacao": "APROVADO",
-        "autor": "Cristiano Oikawa Gregório dos Santos",
-        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie ao Prefeito Municipal, solicitando que se informe a este Legislativo, sobre a possibilidade deste Município, promover Festival de Bandas e Fanfarras."
-      },
-      {
-        "titulo": "Requerimento Nº 007-2025",
-        "data": "03/02/2025",
-        "situacao": "APROVADO",
-        "autor": "Cristiano Oikawa Gregório dos Santos",
-        "ementa": "REQUEREMOS, Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie ao Prefeito Municipal, solicitando que se informe a este Legislativo, sobre a possibilidade da criação de um grupo de batucada voltado para crianças e adolescentes com idades entre 10 e 16 anos, incluindo crianças com Transtorno do Espectro Autista (TEA), com o objetivo de promover o desenvolvimento motor, social e emocional dos participantes, através da prática da música, mais especificamente, no aprendizado e performance com instrumentos de percussão."
-      }
-    ],
-    "leis": [
-      {
-        "titulo": "Decreto Legislativo Nº 010/25",
-        "data": "05/09/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: CONCEDE HONRARIA MUNICIPAL, NA FORMA QUE ESPECIFICA, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. CRISTIANO OIKAWA G. DOS SANTOS)."
-      }
-    ],
     "indicacao": [
       {
         "titulo": "Indicação Nº 145-2025",
@@ -889,104 +815,83 @@
         "autor": "Cristiano Oikawa Gregório dos Santos",
         "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que seja elaborado um amplo programa de recuperação, alcançando todas as bocas de lobo, existentes em nossa zona urbana."
       }
-    ]
-  },
-  "Dulcemara Lúcio": {
+    ],
     "requerimento": [
       {
-        "titulo": "Requerimento Nº 207-2025",
+        "titulo": "Requerimento Nº 206-2025",
         "data": "01/12/2025",
         "situacao": "APROVADO",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se consigne em Ata, VOTO DE REPÃšDIO Ã s medidas e diretrizes do Governo Federal que possam resultar no enfraquecimento ou interrupção das atividades das APAEs â€” Associações de Pais e Amigos dos Excepcionais."
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, que seja oficiado ao Deputado Estadual MAURO BRAGATO, solicitando que interceda junto ao Governo do Estado de São Paulo para a melhoria do atendimento de saúde aos servidores públicos estaduais conveniados ao IAMSPE."
       },
       {
-        "titulo": "Requerimento Nº 146-2025",
-        "data": "01/09/2025",
+        "titulo": "Requerimento Nº 137-2025",
+        "data": "18/08/2025",
         "situacao": "APROVADO",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "formalida s regimentais, em caráter de urgência, que seja consignado nos anais desta Casa Legislativa um Voto de Congratulações e Homenagem pelo Dia do Psicólogo, celebrado em 27 de agosto."
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "ementa": "Solicita que, por meio do setor competente, sejamos informados sobre a viabilidade da implementação de medidas, objetivando as seguintes alterações no sentido de tráfego das vias públicas abaixo relacionadas:"
       },
       {
-        "titulo": "Requerimento Nº 125-2025",
-        "data": "04/08/2025",
-        "situacao": "APROVADO",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie ao Prefeito Municipal, solicitando que o mesmo, através da Divisão Municipal de Educação, informe a este Legislativo, sobre a viabilidade técnica da implantação em nosso Município do Programa de Educação Integral Cidadescola."
-      },
-      {
-        "titulo": "Requerimento Nº 124-2025",
-        "data": "05/08/2025",
-        "situacao": "APROVADO",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "CONSIDERANDO que, conforme temos informações, após a construção das moradias populares no Distrito de Itororó do Paranapanema, da área total doada, remancem cerca de 18 terrenos, que, eventualmente, poderiam ser utilizados para construção destas habitações, contribuindo para com a redução do déficit no âmbito daquele distrito:"
-      },
-      {
-        "titulo": "Requerimento Nº 113-2025",
-        "data": "26/06/2025",
-        "situacao": "APROVADO",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "CONSIDERANDO que o laudo que determina a insalubridade é o Laudo Técnico de Insalubridade (LTI), também conhecido como Laudo de Insalubridade, elaborado com base na NR-15 (Norma Regulamentadora no 15) do Ministério do Trabalho."
-      },
-      {
-        "titulo": "Requerimento Nº 101-2025",
+        "titulo": "Requerimento Nº 100-2025",
         "data": "02/06/2025",
         "situacao": "APROVADO",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie ao Secretário de Agricultura e Abastecimento do Estado de São Paulo, Sr. GUILHERME PIAI, solicitando que seja viabilizada a destinação de uma Pá-Carregadeira para o município de Pirapozinho."
-      },
-      {
-        "titulo": "Requerimento Nº 086-2025",
-        "data": "19/05/2025",
-        "situacao": "APROVADO",
-        "autor": "Dulcemara Lúcio",
-        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se consigne em Ata, VOTO DE APLAUSO pela implementação, em Pirapozinho, do PROJETO SALA LILÃ�S."
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie ao Prefeito Municipal, solicitando que se informe a este Legislativo, sobre a possibilidade da criação de um departamento específico para atender exclusivamente a rede de iluminação pública do município."
       },
       {
         "titulo": "Requerimento Nº 078-2025",
         "data": "05/05/2025",
         "situacao": "APROVADO",
-        "autor": "Dulcemara Lúcio",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
         "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades imentais em caráter de urgência, que se oficie ao Prefeito Municipal, solicitando que seja editado Ato Administrativo, tendo por objeto a imediata suspensão dos recebimentos, por parte do erário público, de pagamentos referentes ao IPT U, relativo ao presente exercício."
       },
       {
         "titulo": "Requerimento Nº 073-2025",
         "data": "05/05/2025",
         "situacao": "APROVADO",
-        "autor": "Dulcemara Lúcio",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
         "ementa": "CONSIDERANDO que, diante da reação popular, em face do abrupto aumento dos valores tributários insertos nos carnês encaminhados aos contribuintes, necessário se faz a reavaliação dos critérios que embasaram os cálculos ora vergastados, por nossa população:"
+      },
+      {
+        "titulo": "Requerimento Nº 21-2025",
+        "data": "05/03/2025",
+        "situacao": "APROVADO",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie ao Prefeito Municipal, solicitando que sejamos informados sobre a possibilidade de reajuste na bolsa dos estagiários que atuam nas escolas municipais de Pirapozinho, atualmente fixada em R$ 750,00."
+      },
+      {
+        "titulo": "Requerimento Nº 008-2025",
+        "data": "03/03/2025",
+        "situacao": "APROVADO",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie ao Prefeito Municipal, solicitando que se informe a este Legislativo, sobre a possibilidade deste Município, promover Festival de Bandas e Fanfarras."
+      },
+      {
+        "titulo": "Requerimento Nº 008-2025",
+        "data": "04/02/2025",
+        "situacao": "APROVADO",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie ao Prefeito Municipal, solicitando que se informe a este Legislativo, sobre a possibilidade deste Município, promover Festival de Bandas e Fanfarras."
+      },
+      {
+        "titulo": "Requerimento Nº 007-2025",
+        "data": "03/02/2025",
+        "situacao": "APROVADO",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "ementa": "REQUEREMOS, Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie ao Prefeito Municipal, solicitando que se informe a este Legislativo, sobre a possibilidade da criação de um grupo de batucada voltado para crianças e adolescentes com idades entre 10 e 16 anos, incluindo crianças com Transtorno do Espectro Autista (TEA), com o objetivo de promover o desenvolvimento motor, social e emocional dos participantes, através da prática da música, mais especificamente, no aprendizado e performance com instrumentos de percussão."
       }
     ],
     "leis": [
       {
-        "titulo": "Lei Ordinária Nº 4781",
-        "data": "14/11/2025",
+        "titulo": "Decreto Legislativo Nº 010/25",
+        "data": "05/09/2025",
         "situacao": "",
         "autor": "",
-        "ementa": "DISPÃ•E SOBRE: A INSTITUIÃ‡ÃƒO DO PROGRAMA DE PREVENÃ‡ÃƒO E COMBATE AO CÃ‚NCER DE MAMA VOLTADO Ã€S SERVIDORAS PÃšBLICAS MUNICIPAIS, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VERª. DULCEMARA LÃšCIO)."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 012/25",
-        "data": "25/11/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: CONCEDE TÃ�TULO DE HONRA AO MÃ‰RITO, AO SENHOR MARCOS FERREIRA, NA FORMA QUE ESPECIFICA, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. DULCEMARA LÃšCIO)."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 011/25",
-        "data": "10/11/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: CONCEDE O TÃ�TULO DE HONRA AO MÃ‰RITO AO ILUSTRÃ�SSIMO SENHOR INÃ�CIO LONCHIATTI, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VERª. DULCEMARA LÃšCIO)."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 007/25",
-        "data": "08/08/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: CONCEDE MEDALHA DE MÃ‰RITO, AO SENHOR MARCOS FERREIRA, NA FORMA QUE ESPECIFICA, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. DULCEMARA LÃšCIO)"
+        "ementa": "DISPÃ•E SOBRE: CONCEDE HONRARIA MUNICIPAL, NA FORMA QUE ESPECIFICA, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. CRISTIANO OIKAWA G. DOS SANTOS)."
       }
-    ],
+    ]
+  },
+  "Dulcemara Lúcio": {
     "indicacao": [
       {
         "titulo": "Indicação Nº 149-2025",
@@ -1114,25 +1019,104 @@
         "autor": "Dulcemara Lúcio",
         "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que seja elaborado e encaminhado nesta Casa de Leis, projeto de lei, alterando o Estatuto do Servidor Municipal, de forma que todos os servidores municipais, possam usufruir do benefício do abono de falta, decorrente do aniversário."
       }
-    ]
-  },
-  "Erika Carolina Dias": {
-    "leis": [
+    ],
+    "requerimento": [
       {
-        "titulo": "Lei Ordinária Nº 4741",
-        "data": "08/05/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: INSTITUÃ� O DIA MUNICIPAL DE CONSCIENTIZAÃ‡ÃƒO DA APRAXIA DE FALA NA INFÃ‚NCIA (AFI), NO CALENDÃ�RIO OFICIAL, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+        "titulo": "Requerimento Nº 207-2025",
+        "data": "01/12/2025",
+        "situacao": "APROVADO",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se consigne em Ata, VOTO DE REPÃšDIO Ã s medidas e diretrizes do Governo Federal que possam resultar no enfraquecimento ou interrupção das atividades das APAEs â€” Associações de Pais e Amigos dos Excepcionais."
       },
       {
-        "titulo": "Resolução Nº 348",
+        "titulo": "Requerimento Nº 146-2025",
+        "data": "01/09/2025",
+        "situacao": "APROVADO",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "formalida s regimentais, em caráter de urgência, que seja consignado nos anais desta Casa Legislativa um Voto de Congratulações e Homenagem pelo Dia do Psicólogo, celebrado em 27 de agosto."
+      },
+      {
+        "titulo": "Requerimento Nº 125-2025",
+        "data": "04/08/2025",
+        "situacao": "APROVADO",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie ao Prefeito Municipal, solicitando que o mesmo, através da Divisão Municipal de Educação, informe a este Legislativo, sobre a viabilidade técnica da implantação em nosso Município do Programa de Educação Integral Cidadescola."
+      },
+      {
+        "titulo": "Requerimento Nº 124-2025",
+        "data": "05/08/2025",
+        "situacao": "APROVADO",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "CONSIDERANDO que, conforme temos informações, após a construção das moradias populares no Distrito de Itororó do Paranapanema, da área total doada, remancem cerca de 18 terrenos, que, eventualmente, poderiam ser utilizados para construção destas habitações, contribuindo para com a redução do déficit no âmbito daquele distrito:"
+      },
+      {
+        "titulo": "Requerimento Nº 113-2025",
+        "data": "26/06/2025",
+        "situacao": "APROVADO",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "CONSIDERANDO que o laudo que determina a insalubridade é o Laudo Técnico de Insalubridade (LTI), também conhecido como Laudo de Insalubridade, elaborado com base na NR-15 (Norma Regulamentadora no 15) do Ministério do Trabalho."
+      },
+      {
+        "titulo": "Requerimento Nº 101-2025",
+        "data": "02/06/2025",
+        "situacao": "APROVADO",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie ao Secretário de Agricultura e Abastecimento do Estado de São Paulo, Sr. GUILHERME PIAI, solicitando que seja viabilizada a destinação de uma Pá-Carregadeira para o município de Pirapozinho."
+      },
+      {
+        "titulo": "Requerimento Nº 086-2025",
+        "data": "19/05/2025",
+        "situacao": "APROVADO",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se consigne em Ata, VOTO DE APLAUSO pela implementação, em Pirapozinho, do PROJETO SALA LILÃ�S."
+      },
+      {
+        "titulo": "Requerimento Nº 078-2025",
+        "data": "05/05/2025",
+        "situacao": "APROVADO",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades imentais em caráter de urgência, que se oficie ao Prefeito Municipal, solicitando que seja editado Ato Administrativo, tendo por objeto a imediata suspensão dos recebimentos, por parte do erário público, de pagamentos referentes ao IPT U, relativo ao presente exercício."
+      },
+      {
+        "titulo": "Requerimento Nº 073-2025",
+        "data": "05/05/2025",
+        "situacao": "APROVADO",
+        "autor": "Dulcemara Lúcio",
+        "ementa": "CONSIDERANDO que, diante da reação popular, em face do abrupto aumento dos valores tributários insertos nos carnês encaminhados aos contribuintes, necessário se faz a reavaliação dos critérios que embasaram os cálculos ora vergastados, por nossa população:"
+      }
+    ],
+    "leis": [
+      {
+        "titulo": "Lei Ordinária Nº 4781",
+        "data": "14/11/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: A INSTITUIÃ‡ÃƒO DO PROGRAMA DE PREVENÃ‡ÃƒO E COMBATE AO CÃ‚NCER DE MAMA VOLTADO Ã€S SERVIDORAS PÃšBLICAS MUNICIPAIS, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VERª. DULCEMARA LÃšCIO)."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 012/25",
+        "data": "25/11/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: CONCEDE TÃ�TULO DE HONRA AO MÃ‰RITO, AO SENHOR MARCOS FERREIRA, NA FORMA QUE ESPECIFICA, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. DULCEMARA LÃšCIO)."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 011/25",
         "data": "10/11/2025",
         "situacao": "",
         "autor": "",
-        "ementa": "DISPÃ•E SOBRE: FIXA SUBSÃ�DIOS PARA OS EXERCENTES DE CARGOS ELETIVOS DO LEGISLATIVO DO MUNICÃ�PIO DE PIRAPOZINHO, PARA O QUADRIÃŠNIO DE 2.029/2.032, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VEREADORES ANTONIO AP. ESCOLA JÃšNIOR, CLAUDINEI DINELLO, ERIKA CAROLINA DIAS, FÃ�BIO DEL MONTE SOBRINHO, SEVERINO JÃšLIO DA SILVA E TATIANA ROSA BERNARDO."
+        "ementa": "DISPÃ•E SOBRE: CONCEDE O TÃ�TULO DE HONRA AO MÃ‰RITO AO ILUSTRÃ�SSIMO SENHOR INÃ�CIO LONCHIATTI, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VERª. DULCEMARA LÃšCIO)."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 007/25",
+        "data": "08/08/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: CONCEDE MEDALHA DE MÃ‰RITO, AO SENHOR MARCOS FERREIRA, NA FORMA QUE ESPECIFICA, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. DULCEMARA LÃšCIO)"
       }
-    ],
+    ]
+  },
+  "Erika Carolina Dias": {
     "requerimento": [
       {
         "titulo": "Requerimento Nº 210-2025",
@@ -1212,6 +1196,22 @@
         "ementa": "CONSIDERANDO a importância de assegurar a observância dos patrimônios públicos e o respeito aos direitos dos cidadãos, conduzir ações de segurança urbana, priorizando aquelas de natureza preventiva e de repressão qualificada, com foco na manutenção da ordem pública, na solução pacífica de conflitos e no gerenciamento de riscos."
       }
     ],
+    "leis": [
+      {
+        "titulo": "Lei Ordinária Nº 4741",
+        "data": "08/05/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: INSTITUÃ� O DIA MUNICIPAL DE CONSCIENTIZAÃ‡ÃƒO DA APRAXIA DE FALA NA INFÃ‚NCIA (AFI), NO CALENDÃ�RIO OFICIAL, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Resolução Nº 348",
+        "data": "10/11/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: FIXA SUBSÃ�DIOS PARA OS EXERCENTES DE CARGOS ELETIVOS DO LEGISLATIVO DO MUNICÃ�PIO DE PIRAPOZINHO, PARA O QUADRIÃŠNIO DE 2.029/2.032, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VEREADORES ANTONIO AP. ESCOLA JÃšNIOR, CLAUDINEI DINELLO, ERIKA CAROLINA DIAS, FÃ�BIO DEL MONTE SOBRINHO, SEVERINO JÃšLIO DA SILVA E TATIANA ROSA BERNARDO."
+      }
+    ],
     "indicacao": [
       {
         "titulo": "Indicação Nº 154-2025",
@@ -1279,99 +1279,6 @@
     ]
   },
   "Fábio Del Monte Sobrinho": {
-    "leis": [
-      {
-        "titulo": "Lei Ordinária Nº 4787",
-        "data": "05/12/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: DIA MUNICIPAL DOS LEGENDÃ�RIOS DE PIRAPOZINHO A SER INSERIDO NO CALENDÃ�RIO MUNICIPAL DE PIRAPOZINHO. (AUTORIA: VER. FÃ�BIO DEL MONTE SOBRINHO)."
-      },
-      {
-        "titulo": "Lei Ordinária Nº 4772",
-        "data": "15/10/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: A INCLUSÃƒO DA MARCHA PARA JESUS NO CALENDÃ�RIO OFICIAL DE EVENTOS DO MUNICÃ�PIO DE PIRAPOZINHO, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. FÃ�BIO DEL MONTE SOBRINHO)."
-      },
-      {
-        "titulo": "Lei Ordinária Nº 4765",
-        "data": "23/09/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: INSTITUI, NO MUNICÃ�PIO DE PIRAPOZINHO, O DIA MUNICIPAL DE CONSCIENTIZAÃ‡ÃƒO E APOIO Ã€S PESSOAS COM ALZHEIMER, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. FÃ�BIO DEL MONTE SOBRINHO)."
-      },
-      {
-        "titulo": "Lei Ordinária Nº 4757",
-        "data": "14/08/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: ACRESCENTA INCISOS X, XI, XII, XIII E XIV, NO ART. 5º, E ALTERA REDAÃ‡ÃƒO DO ART. 6º, DA LEI MUNICIPAL Nº 4.546, DE 28/03/2022, QUE DISPÃ•E SOBRE: A REESTRUTURAÃ‡ÃƒO DO CONSELHO MUNICIPAL DE EDUCAÃ‡ÃƒO â€“ COMED, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Lei Ordinária Nº 4752",
-        "data": "29/07/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: â€œINSTITUI O DIA DO MOTOCROSS NO MUNICÃ�PIO DE PIRAPOZINHO, E DÃ� OUTRAS PROVIDÃŠNCIAS.â€� (AUTORIA VER. FÃ�BIO DEL MONTE SOBRINHO)."
-      },
-      {
-        "titulo": "Lei Ordinária Nº 4751",
-        "data": "29/07/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: INSTITUI A CAMPANHA PERMANENTE CONTRA O ABANDONO E MAUS TRATOS DE ANIMAIS, NO MUNICÃ�PIO DE PIRAPOZINHO-SP. (AUTORIA VER. FÃ�BIO DEL MONTE SOBRINHO)."
-      },
-      {
-        "titulo": "Lei Ordinária Nº 4728",
-        "data": "08/05/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: INSTITUI O â€œDIA DA BÃ�BLIAâ€� NO CALENDÃ�RIO OFICIAL DO MUNICÃ�PIO DE PIRAPOZINHO, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Resolução Nº 348",
-        "data": "10/11/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: FIXA SUBSÃ�DIOS PARA OS EXERCENTES DE CARGOS ELETIVOS DO LEGISLATIVO DO MUNICÃ�PIO DE PIRAPOZINHO, PARA O QUADRIÃŠNIO DE 2.029/2.032, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VEREADORES ANTONIO AP. ESCOLA JÃšNIOR, CLAUDINEI DINELLO, ERIKA CAROLINA DIAS, FÃ�BIO DEL MONTE SOBRINHO, SEVERINO JÃšLIO DA SILVA E TATIANA ROSA BERNARDO."
-      },
-      {
-        "titulo": "Resolução Nº 345",
-        "data": "08/08/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: INSTITUI O BANCO DE IDEIAS LEGISLATIVAS NO MUNICÃ�PIO DE PIRAPOZINHO, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. FÃ�BIO DEL MONTE SOBRINHO)."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 013/25",
-        "data": "25/11/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: CONCEDE A MEDALHA DE MÃ‰RITO â€œDR. FRANCISCO DE PAULA BARBOSA CASTROâ€�, A ILUSTRÃ�SSIMA DOUTORA DEBORAH PINAFFI DOS SANTOS, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. FÃ�BIO DEL MONTE SOBRINHO)."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 009/25",
-        "data": "05/09/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: CONCEDE O TÃ�TULO DE â€œHONRA AO MÃ‰RITO DO EDUCADORâ€�, AOS PROFESSORES ELENCADOS, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. FÃ�BIO DEL MONTE SOBRINHO)."
-      },
-      {
-        "titulo": "Lei Complementar Nº 001/25",
-        "data": "08/04/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: ALTERA DISPOSITIVOS DA LEI COMPLEMENTAR Nº. 011/07, QUE DISPÃ•E SOBRE, â€œINSTITUI O CÃ“DIGO DE POSTURAS DO MUNICÃ�PIO DE PIRAPOZINHOâ€�, E DÃ� OUTRAS PROVIDÃŠNCIAS. AUTOR: VER. FÃ�BIO DEL MONTE SOBRINHO."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 001 - 2025",
-        "data": "11/03/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO ILUSTRÃ�SSIMO SENHOR ABNER VINICIUS DA SILVA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      }
-    ],
     "indicacao": [
       {
         "titulo": "Indicação Nº 169-2025",
@@ -1512,6 +1419,99 @@
         "situacao": "APROVADO",
         "autor": "Fábio Del Monte Sobrinho",
         "ementa": "INDICO Ã Mesa, que oficiado seja o Executivo unicipal, solicitando que sejam procedidos os estudos necessários objetivando alteração no horário de fechamento das Creches Municipais."
+      }
+    ],
+    "leis": [
+      {
+        "titulo": "Lei Ordinária Nº 4787",
+        "data": "05/12/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: DIA MUNICIPAL DOS LEGENDÃ�RIOS DE PIRAPOZINHO A SER INSERIDO NO CALENDÃ�RIO MUNICIPAL DE PIRAPOZINHO. (AUTORIA: VER. FÃ�BIO DEL MONTE SOBRINHO)."
+      },
+      {
+        "titulo": "Lei Ordinária Nº 4772",
+        "data": "15/10/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: A INCLUSÃƒO DA MARCHA PARA JESUS NO CALENDÃ�RIO OFICIAL DE EVENTOS DO MUNICÃ�PIO DE PIRAPOZINHO, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. FÃ�BIO DEL MONTE SOBRINHO)."
+      },
+      {
+        "titulo": "Lei Ordinária Nº 4765",
+        "data": "23/09/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: INSTITUI, NO MUNICÃ�PIO DE PIRAPOZINHO, O DIA MUNICIPAL DE CONSCIENTIZAÃ‡ÃƒO E APOIO Ã€S PESSOAS COM ALZHEIMER, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. FÃ�BIO DEL MONTE SOBRINHO)."
+      },
+      {
+        "titulo": "Lei Ordinária Nº 4757",
+        "data": "14/08/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: ACRESCENTA INCISOS X, XI, XII, XIII E XIV, NO ART. 5º, E ALTERA REDAÃ‡ÃƒO DO ART. 6º, DA LEI MUNICIPAL Nº 4.546, DE 28/03/2022, QUE DISPÃ•E SOBRE: A REESTRUTURAÃ‡ÃƒO DO CONSELHO MUNICIPAL DE EDUCAÃ‡ÃƒO â€“ COMED, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Lei Ordinária Nº 4752",
+        "data": "29/07/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: â€œINSTITUI O DIA DO MOTOCROSS NO MUNICÃ�PIO DE PIRAPOZINHO, E DÃ� OUTRAS PROVIDÃŠNCIAS.â€� (AUTORIA VER. FÃ�BIO DEL MONTE SOBRINHO)."
+      },
+      {
+        "titulo": "Lei Ordinária Nº 4751",
+        "data": "29/07/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: INSTITUI A CAMPANHA PERMANENTE CONTRA O ABANDONO E MAUS TRATOS DE ANIMAIS, NO MUNICÃ�PIO DE PIRAPOZINHO-SP. (AUTORIA VER. FÃ�BIO DEL MONTE SOBRINHO)."
+      },
+      {
+        "titulo": "Lei Ordinária Nº 4728",
+        "data": "08/05/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: INSTITUI O â€œDIA DA BÃ�BLIAâ€� NO CALENDÃ�RIO OFICIAL DO MUNICÃ�PIO DE PIRAPOZINHO, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Resolução Nº 348",
+        "data": "10/11/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: FIXA SUBSÃ�DIOS PARA OS EXERCENTES DE CARGOS ELETIVOS DO LEGISLATIVO DO MUNICÃ�PIO DE PIRAPOZINHO, PARA O QUADRIÃŠNIO DE 2.029/2.032, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VEREADORES ANTONIO AP. ESCOLA JÃšNIOR, CLAUDINEI DINELLO, ERIKA CAROLINA DIAS, FÃ�BIO DEL MONTE SOBRINHO, SEVERINO JÃšLIO DA SILVA E TATIANA ROSA BERNARDO."
+      },
+      {
+        "titulo": "Resolução Nº 345",
+        "data": "08/08/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: INSTITUI O BANCO DE IDEIAS LEGISLATIVAS NO MUNICÃ�PIO DE PIRAPOZINHO, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. FÃ�BIO DEL MONTE SOBRINHO)."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 013/25",
+        "data": "25/11/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: CONCEDE A MEDALHA DE MÃ‰RITO â€œDR. FRANCISCO DE PAULA BARBOSA CASTROâ€�, A ILUSTRÃ�SSIMA DOUTORA DEBORAH PINAFFI DOS SANTOS, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. FÃ�BIO DEL MONTE SOBRINHO)."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 009/25",
+        "data": "05/09/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: CONCEDE O TÃ�TULO DE â€œHONRA AO MÃ‰RITO DO EDUCADORâ€�, AOS PROFESSORES ELENCADOS, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. FÃ�BIO DEL MONTE SOBRINHO)."
+      },
+      {
+        "titulo": "Lei Complementar Nº 001/25",
+        "data": "08/04/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: ALTERA DISPOSITIVOS DA LEI COMPLEMENTAR Nº. 011/07, QUE DISPÃ•E SOBRE, â€œINSTITUI O CÃ“DIGO DE POSTURAS DO MUNICÃ�PIO DE PIRAPOZINHOâ€�, E DÃ� OUTRAS PROVIDÃŠNCIAS. AUTOR: VER. FÃ�BIO DEL MONTE SOBRINHO."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 001 - 2025",
+        "data": "11/03/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO ILUSTRÃ�SSIMO SENHOR ABNER VINICIUS DA SILVA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
       }
     ],
     "requerimento": [
@@ -2101,6 +2101,7 @@
         "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito unicipal, que sejam realizados estudos técnicos e providenciadas as medidas necessárias para a perfuração de poços artesianos nos seguintes locais: â€¢ Recinto do Estádio Municipal Pedro Leoncio Domingues; â€¢ Espaço Esportivo da Vila Santa Rosa."
       }
     ],
+    "leis": [],
     "requerimento": [
       {
         "titulo": "Requerimento Nº 078-2025",
@@ -2123,8 +2124,7 @@
         "autor": "Lucas Fernando Vitale",
         "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que seja constado nos anais dos trabalhos da presente Sessão, VOTO DE LOUVOR, a Professora VERA LÃšCIA FIORAVANTE CAVALLI, Diretora da Divisão Municipal de Educação pelos 50 anos de dedicação a nobre causa da Educação."
       }
-    ],
-    "leis": []
+    ]
   },
   "Marlon Campos De Souza": {
     "requerimento": [
@@ -2148,36 +2148,6 @@
         "situacao": "APROVADO",
         "autor": "Marlon Campos De Souza",
         "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie ao Prefeito Municipal, solicitando que se informe a este Legislativo, sobre a viabilidade da implementação em nosso Município do programa \"Remédio na Hora\", que prevê a instalação de um ponto dentro do Pronto Atendimento 24 h e com isso viabilizar a distribuição de remédios logo após a consulta médica."
-      }
-    ],
-    "indicacao": [
-      {
-        "titulo": "Indicação Nº 112-2025",
-        "data": "26/06/2025",
-        "situacao": "APROVADO",
-        "autor": "Marlon Campos De Souza",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que se viabilize a instalação de câmeras de segurança em todos os parques infantis instalado na cidade."
-      },
-      {
-        "titulo": "Indicação Nº 050-2025",
-        "data": "17/02/2025",
-        "situacao": "AGUARDANDO TRAMITAÃ‡ÃƒO",
-        "autor": "Marlon Campos De Souza",
-        "ementa": "CONSIDERANDO os riscos decorrentes da aplicação de agrotóxicos em plantações, em especial nas áreas próximas a aglomerados urbanos;"
-      },
-      {
-        "titulo": "Indicação Nº 049-2025",
-        "data": "17/02/2025",
-        "situacao": "AGUARDANDO TRAMITAÃ‡ÃƒO",
-        "autor": "Marlon Campos De Souza",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, cobertura da academia da Saúde, localizado no bairro Vantini, bem como promova a extensão do horário de funcionamento da mesma, por oito horas diárias, designando um educador físico â€˜in locoâ€˜, para acompanhamento das atividades."
-      },
-      {
-        "titulo": "Indicação Nº 020-2025",
-        "data": "03/02/2025",
-        "situacao": "APROVADO",
-        "autor": "Marlon Campos De Souza",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Chefe do Executivo, solicitando que o mesmo envide gestões junto a empresa responsável pelos serviços de iluminação pública, no sentido de que a mesma solucione problema constatado na Rua Isidoro Passare, final da viela, local este, que se encontra, totalmente desprovido de iluminação, ensejando riscos aos moradores daquelas adjacências, no período noturno."
       }
     ],
     "leis": [
@@ -2216,9 +2186,62 @@
         "autor": "",
         "ementa": "DISPÃ•E SOBRE: CONCEDE MEDALHA DE MÃ‰RITO, â€œVEREADOR ARMELINDO PELLIMâ€�, A EVILIN BORGES DA SILVA, E DÃ� OUTRAS PROVIDÃŠNCIAS. AUTOR: VER. MARLON CAMPOS DE SOUZA."
       }
+    ],
+    "indicacao": [
+      {
+        "titulo": "Indicação Nº 112-2025",
+        "data": "26/06/2025",
+        "situacao": "APROVADO",
+        "autor": "Marlon Campos De Souza",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que se viabilize a instalação de câmeras de segurança em todos os parques infantis instalado na cidade."
+      },
+      {
+        "titulo": "Indicação Nº 050-2025",
+        "data": "17/02/2025",
+        "situacao": "AGUARDANDO TRAMITAÃ‡ÃƒO",
+        "autor": "Marlon Campos De Souza",
+        "ementa": "CONSIDERANDO os riscos decorrentes da aplicação de agrotóxicos em plantações, em especial nas áreas próximas a aglomerados urbanos;"
+      },
+      {
+        "titulo": "Indicação Nº 049-2025",
+        "data": "17/02/2025",
+        "situacao": "AGUARDANDO TRAMITAÃ‡ÃƒO",
+        "autor": "Marlon Campos De Souza",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, cobertura da academia da Saúde, localizado no bairro Vantini, bem como promova a extensão do horário de funcionamento da mesma, por oito horas diárias, designando um educador físico â€˜in locoâ€˜, para acompanhamento das atividades."
+      },
+      {
+        "titulo": "Indicação Nº 020-2025",
+        "data": "03/02/2025",
+        "situacao": "APROVADO",
+        "autor": "Marlon Campos De Souza",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Chefe do Executivo, solicitando que o mesmo envide gestões junto a empresa responsável pelos serviços de iluminação pública, no sentido de que a mesma solucione problema constatado na Rua Isidoro Passare, final da viela, local este, que se encontra, totalmente desprovido de iluminação, ensejando riscos aos moradores daquelas adjacências, no período noturno."
+      }
     ]
   },
   "Odilo Antônio Da Silva": {
+    "requerimento": [
+      {
+        "titulo": "Requerimento Nº 078-2025",
+        "data": "05/05/2025",
+        "situacao": "APROVADO",
+        "autor": "Odilo Antônio Da Silva",
+        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades imentais em caráter de urgência, que se oficie ao Prefeito Municipal, solicitando que seja editado Ato Administrativo, tendo por objeto a imediata suspensão dos recebimentos, por parte do erário público, de pagamentos referentes ao IPT U, relativo ao presente exercício."
+      },
+      {
+        "titulo": "Requerimento Nº 073-2025",
+        "data": "05/05/2025",
+        "situacao": "APROVADO",
+        "autor": "Odilo Antônio Da Silva",
+        "ementa": "CONSIDERANDO que, diante da reação popular, em face do abrupto aumento dos valores tributários insertos nos carnês encaminhados aos contribuintes, necessário se faz a reavaliação dos critérios que embasaram os cálculos ora vergastados, por nossa população:"
+      },
+      {
+        "titulo": "Requerimento Nº 051-2025",
+        "data": "08/04/2025",
+        "situacao": "APROVADO",
+        "autor": "Odilo Antônio Da Silva",
+        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie ao Prefeito Municipal, solicitando que se informe a esta Casa Legislativa, sobre eventuais gestões administrativas, tendo por objeto, a viabilização de recursos, com vistas a construção de ponte de concreto sobre o rio Pirapó, na estrada municipal (estrada do Clube dos 30)) que demanda ao Bairro Lusitana."
+      }
+    ],
     "indicacao": [
       {
         "titulo": "Indicação Nº 124-2025",
@@ -2243,37 +2266,79 @@
         "autor": "",
         "ementa": "DISPÃ•E SOBRE: DENOMINA DISPOSITIVO LOCALIZADO NA ESTRADA MUNICIPAL, PZH-159, NO MUNICÃ�PIO DE PIRAPOZINHO-SP, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. ODILO ANTONIO DA SILVA)."
       }
-    ],
-    "requerimento": [
-      {
-        "titulo": "Requerimento Nº 078-2025",
-        "data": "05/05/2025",
-        "situacao": "APROVADO",
-        "autor": "Odilo Antônio Da Silva",
-        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades imentais em caráter de urgência, que se oficie ao Prefeito Municipal, solicitando que seja editado Ato Administrativo, tendo por objeto a imediata suspensão dos recebimentos, por parte do erário público, de pagamentos referentes ao IPT U, relativo ao presente exercício."
-      },
-      {
-        "titulo": "Requerimento Nº 073-2025",
-        "data": "05/05/2025",
-        "situacao": "APROVADO",
-        "autor": "Odilo Antônio Da Silva",
-        "ementa": "CONSIDERANDO que, diante da reação popular, em face do abrupto aumento dos valores tributários insertos nos carnês encaminhados aos contribuintes, necessário se faz a reavaliação dos critérios que embasaram os cálculos ora vergastados, por nossa população:"
-      },
-      {
-        "titulo": "Requerimento Nº 051-2025",
-        "data": "08/04/2025",
-        "situacao": "APROVADO",
-        "autor": "Odilo Antônio Da Silva",
-        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie ao Prefeito Municipal, solicitando que se informe a esta Casa Legislativa, sobre eventuais gestões administrativas, tendo por objeto, a viabilização de recursos, com vistas a construção de ponte de concreto sobre o rio Pirapó, na estrada municipal (estrada do Clube dos 30)) que demanda ao Bairro Lusitana."
-      }
     ]
   },
   "Regina Alves da Silva Caetano": {
-    "indicacao": [],
     "requerimento": [],
+    "indicacao": [],
     "leis": []
   },
   "Tatiana Rosa Bernardo": {
+    "leis": [
+      {
+        "titulo": "Lei Ordinária Nº 4786",
+        "data": "27/11/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE O ALINHAMENTO E A RETIRADA DE FIOS EM DESUSO E DESORDENADOS EXISTENTES EM POSTES DE ENERGIA ELÃ‰TRICA, NO Ã‚MBITO DO MUNICÃ�PIO DE PIRAPOZINHO, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. TATIANA ROSA BERNARDO)."
+      },
+      {
+        "titulo": "Lei Ordinária Nº 4785",
+        "data": "26/11/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: OBRIGA OS ESTABELECIMENTOS PÃšBLICOS E PRIVADOS A INSERIR, NAS PLACAS E AVISOS SINALIZADORES DE ATENDIMENTO PRIORITÃ�RIO, BEM COMO NAS PLACAS INDICATIVAS DE VAGAS PREFERENCIAIS EM TODOS OS ESTACIONAMENTOS OU GARAGENS, O SÃ�MBOLO MUNDIAL DA CONSCIENTIZAÃ‡ÃƒO DO AUTISMO. (AUTORIA: VER. TATIANA ROSA BERNARDO)."
+      },
+      {
+        "titulo": "Lei Ordinária Nº 4780",
+        "data": "14/11/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: RECONHECE IDEALIZADORES DA FESTA JUNINA DE PIRAPOZINHO-FEJUPI, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VERª. TATIANA ROSA BERNARDO)."
+      },
+      {
+        "titulo": "Lei Ordinária Nº 4779",
+        "data": "14/11/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: INSTITUI A POLÃ�TICA MUNICIPAL DE CONSCIENTIZAÃ‡ÃƒO E ATENÃ‡ÃƒO INTEGRAL Ã€ SAÃšDE DAS MULHERES NO CLIMATÃ‰RIO E NA MENOPAUSA, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VERª. TATIANA ROSA BERNARDO)."
+      },
+      {
+        "titulo": "Lei Ordinária Nº 4758",
+        "data": "19/08/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: AS DIRETRIZES PARA IMPLEMENTAÃ‡ÃƒO DE POLÃ�TICAS PÃšBLICAS DE ESTÃ�MULO, INCENTIVO, PROMOÃ‡ÃƒO E APOIO A MULHER EMPREENDEDORA NO Ã‚MBITO MUNICIPAL DE PIRAPOZINHO-SP. (AUTORIA: VER. TATIANA ROSA BERNARDO)."
+      },
+      {
+        "titulo": "Lei Ordinária Nº 4747",
+        "data": "04/06/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: INSTITUI O PROGRAMA â€œDOADORES DO FUTUROâ€�, E DÃ� OUTRAS PROVIDÃŠNCIAS. AUTORIA: VER. TATIANA ROSA BERNARDO."
+      },
+      {
+        "titulo": "Lei Ordinária Nº 4744",
+        "data": "19/05/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: INSTITUI POLÃ�TICAS PÃšBLICAS VOLTADAS AO COMBATE Ã€ ALIENAÃ‡ÃƒO PARENTAL E INCLUI NO CALENDÃ�RIO OFICIAL DE EVENTOS DO MUNICÃ�PIO DE PIRAPOZINHO, O DIA MUNICIPAL DO COMBATE A ALIENAÃ‡ÃƒO PARENTAL, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTOR: VERª. TATIANA ROSA BERNARDO)."
+      },
+      {
+        "titulo": "Resolução Nº 348",
+        "data": "10/11/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: FIXA SUBSÃ�DIOS PARA OS EXERCENTES DE CARGOS ELETIVOS DO LEGISLATIVO DO MUNICÃ�PIO DE PIRAPOZINHO, PARA O QUADRIÃŠNIO DE 2.029/2.032, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VEREADORES ANTONIO AP. ESCOLA JÃšNIOR, CLAUDINEI DINELLO, ERIKA CAROLINA DIAS, FÃ�BIO DEL MONTE SOBRINHO, SEVERINO JÃšLIO DA SILVA E TATIANA ROSA BERNARDO."
+      },
+      {
+        "titulo": "Resolução Nº 347",
+        "data": "23/10/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: CRIAÃ‡ÃƒO DA FRENTE PARLAMENTAR EM DEFESA DOS DIREITOS DA PESSOA COM DEFICIENCIA E DOENÃ‡AS RARAS. (AUTORIA: VERª. TATIANA ROSA BERNARDO)."
+      }
+    ],
     "indicacao": [
       {
         "titulo": "Indicação Nº 171-2025",
@@ -2386,71 +2451,6 @@
         "situacao": "APROVADO",
         "autor": "Tatiana Rosa Bernardo",
         "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que se viabilize, com a máxima urgência, a contratação ou ampliação dos dias de atendimento da médica ginecologista, no Espaço Mulher."
-      }
-    ],
-    "leis": [
-      {
-        "titulo": "Lei Ordinária Nº 4786",
-        "data": "27/11/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE O ALINHAMENTO E A RETIRADA DE FIOS EM DESUSO E DESORDENADOS EXISTENTES EM POSTES DE ENERGIA ELÃ‰TRICA, NO Ã‚MBITO DO MUNICÃ�PIO DE PIRAPOZINHO, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. TATIANA ROSA BERNARDO)."
-      },
-      {
-        "titulo": "Lei Ordinária Nº 4785",
-        "data": "26/11/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: OBRIGA OS ESTABELECIMENTOS PÃšBLICOS E PRIVADOS A INSERIR, NAS PLACAS E AVISOS SINALIZADORES DE ATENDIMENTO PRIORITÃ�RIO, BEM COMO NAS PLACAS INDICATIVAS DE VAGAS PREFERENCIAIS EM TODOS OS ESTACIONAMENTOS OU GARAGENS, O SÃ�MBOLO MUNDIAL DA CONSCIENTIZAÃ‡ÃƒO DO AUTISMO. (AUTORIA: VER. TATIANA ROSA BERNARDO)."
-      },
-      {
-        "titulo": "Lei Ordinária Nº 4780",
-        "data": "14/11/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: RECONHECE IDEALIZADORES DA FESTA JUNINA DE PIRAPOZINHO-FEJUPI, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VERª. TATIANA ROSA BERNARDO)."
-      },
-      {
-        "titulo": "Lei Ordinária Nº 4779",
-        "data": "14/11/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: INSTITUI A POLÃ�TICA MUNICIPAL DE CONSCIENTIZAÃ‡ÃƒO E ATENÃ‡ÃƒO INTEGRAL Ã€ SAÃšDE DAS MULHERES NO CLIMATÃ‰RIO E NA MENOPAUSA, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VERª. TATIANA ROSA BERNARDO)."
-      },
-      {
-        "titulo": "Lei Ordinária Nº 4758",
-        "data": "19/08/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: AS DIRETRIZES PARA IMPLEMENTAÃ‡ÃƒO DE POLÃ�TICAS PÃšBLICAS DE ESTÃ�MULO, INCENTIVO, PROMOÃ‡ÃƒO E APOIO A MULHER EMPREENDEDORA NO Ã‚MBITO MUNICIPAL DE PIRAPOZINHO-SP. (AUTORIA: VER. TATIANA ROSA BERNARDO)."
-      },
-      {
-        "titulo": "Lei Ordinária Nº 4747",
-        "data": "04/06/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: INSTITUI O PROGRAMA â€œDOADORES DO FUTUROâ€�, E DÃ� OUTRAS PROVIDÃŠNCIAS. AUTORIA: VER. TATIANA ROSA BERNARDO."
-      },
-      {
-        "titulo": "Lei Ordinária Nº 4744",
-        "data": "19/05/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: INSTITUI POLÃ�TICAS PÃšBLICAS VOLTADAS AO COMBATE Ã€ ALIENAÃ‡ÃƒO PARENTAL E INCLUI NO CALENDÃ�RIO OFICIAL DE EVENTOS DO MUNICÃ�PIO DE PIRAPOZINHO, O DIA MUNICIPAL DO COMBATE A ALIENAÃ‡ÃƒO PARENTAL, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTOR: VERª. TATIANA ROSA BERNARDO)."
-      },
-      {
-        "titulo": "Resolução Nº 348",
-        "data": "10/11/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: FIXA SUBSÃ�DIOS PARA OS EXERCENTES DE CARGOS ELETIVOS DO LEGISLATIVO DO MUNICÃ�PIO DE PIRAPOZINHO, PARA O QUADRIÃŠNIO DE 2.029/2.032, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VEREADORES ANTONIO AP. ESCOLA JÃšNIOR, CLAUDINEI DINELLO, ERIKA CAROLINA DIAS, FÃ�BIO DEL MONTE SOBRINHO, SEVERINO JÃšLIO DA SILVA E TATIANA ROSA BERNARDO."
-      },
-      {
-        "titulo": "Resolução Nº 347",
-        "data": "23/10/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: CRIAÃ‡ÃƒO DA FRENTE PARLAMENTAR EM DEFESA DOS DIREITOS DA PESSOA COM DEFICIENCIA E DOENÃ‡AS RARAS. (AUTORIA: VERª. TATIANA ROSA BERNARDO)."
       }
     ],
     "requerimento": [

@@ -1,0 +1,2321 @@
+[
+  {
+    "local": "Distrito de Itororó do Paranapanema",
+    "quantidade": 16,
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 11-2025",
+        "data": "03/02/2025",
+        "autor": "Tatiana Rosa Bernardo",
+        "categoria": "cobranca",
+        "tipo": "requerimento"
+      },
+      {
+        "titulo": "Indicação Nº 042-2025",
+        "data": "17/02/2025",
+        "autor": "Erika Carolina Dias",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      },
+      {
+        "titulo": "Indicação Nº 058-2025",
+        "data": "05/03/2025",
+        "autor": "Antonio Aparecido Escola junior",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      },
+      {
+        "titulo": "Indicação Nº 059-2025",
+        "data": "05/03/2025",
+        "autor": "Antonio Aparecido Escola junior",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      },
+      {
+        "titulo": "Requerimento Nº 071-2025",
+        "data": "05/05/2025",
+        "autor": "Claudinei Dinello",
+        "categoria": "melhoria",
+        "tipo": "requerimento"
+      },
+      {
+        "titulo": "Requerimento Nº 077-2025",
+        "data": "05/05/2025",
+        "autor": "Tatiana Rosa Bernardo",
+        "categoria": "melhoria",
+        "tipo": "requerimento"
+      },
+      {
+        "titulo": "Requerimento Nº 087-2025",
+        "data": "19/05/2025",
+        "autor": "Fábio Del Monte Sobrinho",
+        "categoria": "cobranca",
+        "tipo": "requerimento"
+      },
+      {
+        "titulo": "Requerimento Nº 088-2025",
+        "data": "19/05/2025",
+        "autor": "Fábio Del Monte Sobrinho",
+        "categoria": "cobranca",
+        "tipo": "requerimento"
+      },
+      {
+        "titulo": "Requerimento Nº 092-2025",
+        "data": "19/05/2025",
+        "autor": "Tatiana Rosa Bernardo",
+        "categoria": "cobranca",
+        "tipo": "requerimento"
+      },
+      {
+        "titulo": "Requerimento Nº 093-2025",
+        "data": "19/05/2025",
+        "autor": "Tatiana Rosa Bernardo",
+        "categoria": "cobranca",
+        "tipo": "requerimento"
+      },
+      {
+        "titulo": "Requerimento Nº 124-2025",
+        "data": "05/08/2025",
+        "autor": "Dulcemara Lúcio",
+        "categoria": "cobranca",
+        "tipo": "requerimento"
+      },
+      {
+        "titulo": "Indicação Nº 012-2026",
+        "data": "02/02/2026",
+        "autor": "-",
+        "categoria": "homenagem",
+        "tipo": "indicacao"
+      },
+      {
+        "titulo": "Indicação Nº 037-2026",
+        "data": "02/03/2026",
+        "autor": "Regina Alves da Silva Caetano",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      },
+      {
+        "titulo": "Requerimento Nº 016-2026",
+        "data": "23/03/2026",
+        "autor": "Claudinei Dinello",
+        "categoria": "cobranca",
+        "tipo": "requerimento"
+      },
+      {
+        "titulo": "Requerimento Nº 048-2026",
+        "data": "23/03/2026",
+        "autor": "Tatiana Rosa Bernardo",
+        "categoria": "cobranca",
+        "tipo": "requerimento"
+      },
+      {
+        "titulo": "Requerimento Nº 056-2026",
+        "data": "06/04/2026",
+        "autor": "Tatiana Rosa Bernardo",
+        "categoria": "melhoria",
+        "tipo": "requerimento"
+      }
+    ]
+  },
+  {
+    "local": "Vila Santa Rosa",
+    "quantidade": 15,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 022-2025",
+        "data": "03/02/2025",
+        "autor": "Severino Julio da Silva",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      },
+      {
+        "titulo": "Indicação Nº 023-2025",
+        "data": "03/02/2025",
+        "autor": "Severino Julio da Silva",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      },
+      {
+        "titulo": "Indicação Nº 024-2025",
+        "data": "03/02/2025",
+        "autor": "Severino Julio da Silva",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      },
+      {
+        "titulo": "Indicação Nº 025-2025",
+        "data": "03/02/2025",
+        "autor": "Severino Julio da Silva",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      },
+      {
+        "titulo": "Indicação Nº 028-2025",
+        "data": "03/02/2025",
+        "autor": "Tatiana Rosa Bernardo",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      },
+      {
+        "titulo": "Requerimento Nº 018-2025",
+        "data": "17/02/2025",
+        "autor": "Severino Julio da Silva",
+        "categoria": "cobranca",
+        "tipo": "requerimento"
+      },
+      {
+        "titulo": "Indicação Nº 109-2025",
+        "data": "02/06/2025",
+        "autor": "Severino Julio da Silva",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      },
+      {
+        "titulo": "Indicação Nº 113-2025",
+        "data": "26/06/2025",
+        "autor": "Severino Julio da Silva",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      },
+      {
+        "titulo": "Requerimento Nº 144-2025",
+        "data": "18/08/2025",
+        "autor": "Severino Julio da Silva",
+        "categoria": "cobranca",
+        "tipo": "requerimento"
+      },
+      {
+        "titulo": "Requerimento Nº 145-2025",
+        "data": "18/08/2025",
+        "autor": "Severino Julio da Silva",
+        "categoria": "cobranca",
+        "tipo": "requerimento"
+      },
+      {
+        "titulo": "Requerimento Nº 1-2025",
+        "data": "22/09/2025",
+        "autor": "Severino Julio da Silva",
+        "categoria": "cobranca",
+        "tipo": "requerimento"
+      },
+      {
+        "titulo": "Requerimento Nº 165-2025",
+        "data": "22/09/2025",
+        "autor": "Severino Julio da Silva",
+        "categoria": "cobranca",
+        "tipo": "requerimento"
+      },
+      {
+        "titulo": "Indicação Nº 152-2025",
+        "data": "20/10/2025",
+        "autor": "Antonio Aparecido Escola junior",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      },
+      {
+        "titulo": "Indicação Nº 156-2025",
+        "data": "20/10/2025",
+        "autor": "Lucas Fernando Vitale",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      },
+      {
+        "titulo": "Requerimento Nº 074-2026",
+        "data": "01/06/2026",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "categoria": "cobranca",
+        "tipo": "requerimento"
+      }
+    ]
+  },
+  {
+    "local": "Residencial Natal Marafon",
+    "quantidade": 5,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 043-2025",
+        "data": "17/02/2025",
+        "autor": "Fábio Del Monte Sobrinho",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      },
+      {
+        "titulo": "Requerimento Nº 128-2025",
+        "data": "04/08/2025",
+        "autor": "Fábio Del Monte Sobrinho",
+        "categoria": "melhoria",
+        "tipo": "requerimento"
+      },
+      {
+        "titulo": "Indicação Nº 133-2025",
+        "data": "01/09/2025",
+        "autor": "Erika Carolina Dias",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      },
+      {
+        "titulo": "Indicação Nº 144-2025",
+        "data": "06/10/2025",
+        "autor": "Antonio Aparecido Escola junior",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      },
+      {
+        "titulo": "Requerimento Nº 172-2025",
+        "data": "20/10/2025",
+        "autor": "Fábio Del Monte Sobrinho",
+        "categoria": "cobranca",
+        "tipo": "requerimento"
+      }
+    ]
+  },
+  {
+    "local": "Conjunto Habitacional Antônio Bento Pimentel",
+    "quantidade": 5,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 154-2025",
+        "data": "20/10/2025",
+        "autor": "Erika Carolina Dias",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      },
+      {
+        "titulo": "Indicação Nº 159-2025",
+        "data": "03/11/2025",
+        "autor": "Antonio Aparecido Escola junior",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      },
+      {
+        "titulo": "Indicação Nº 056-2026",
+        "data": "06/04/2026",
+        "autor": "Tatiana Rosa Bernardo",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      },
+      {
+        "titulo": "Indicação Nº 066-2026",
+        "data": "04/05/2026",
+        "autor": "Antonio Aparecido Escola junior",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      },
+      {
+        "titulo": "Indicação Nº 068-2026",
+        "data": "04/05/2026",
+        "autor": "Antonio Aparecido Escola junior",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Rodovia Olímpio Ferreira da Silva",
+    "quantidade": 4,
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 014-2025",
+        "data": "17/02/2025",
+        "autor": "Claudinei Dinello",
+        "categoria": "melhoria",
+        "tipo": "requerimento"
+      },
+      {
+        "titulo": "Requerimento Nº 070-2025",
+        "data": "05/05/2025",
+        "autor": "Claudinei Dinello",
+        "categoria": "cobranca",
+        "tipo": "requerimento"
+      },
+      {
+        "titulo": "Requerimento Nº 212-2025",
+        "data": "01/12/2025",
+        "autor": "Tatiana Rosa Bernardo",
+        "categoria": "melhoria",
+        "tipo": "requerimento"
+      },
+      {
+        "titulo": "Requerimento Nº 066-2026",
+        "data": "04/05/2026",
+        "autor": "Claudinei Dinello",
+        "categoria": "cobranca",
+        "tipo": "requerimento"
+      }
+    ]
+  },
+  {
+    "local": "Avenida José Gomes Mendes",
+    "quantidade": 4,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 109-2025",
+        "data": "02/06/2025",
+        "autor": "Severino Julio da Silva",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      },
+      {
+        "titulo": "Indicação Nº 140-2025",
+        "data": "22/09/2025",
+        "autor": "Severino Julio da Silva",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      },
+      {
+        "titulo": "Indicação Nº 008-2026",
+        "data": "02/02/2026",
+        "autor": "Dulcemara Lúcio",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      },
+      {
+        "titulo": "Indicação Nº 058-2026",
+        "data": "22/04/2026",
+        "autor": "Dulcemara Lúcio",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Avenida Bertasso",
+    "quantidade": 4,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 160-2025",
+        "data": "03/11/2025",
+        "autor": "Fábio Del Monte Sobrinho",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      },
+      {
+        "titulo": "Requerimento Nº 043-2026",
+        "data": "23/03/2026",
+        "autor": "Fábio Del Monte Sobrinho",
+        "categoria": "homenagem",
+        "tipo": "requerimento"
+      },
+      {
+        "titulo": "Requerimento Nº 046-2026",
+        "data": "23/03/2026",
+        "autor": "Tatiana Rosa Bernardo",
+        "categoria": "cobranca",
+        "tipo": "requerimento"
+      },
+      {
+        "titulo": "Indicação Nº 078-2026",
+        "data": "18/05/2026",
+        "autor": "Marlon Campos De Souza",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Rua Tiradentes",
+    "quantidade": 3,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 104-2025",
+        "data": "02/06/2025",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      },
+      {
+        "titulo": "Indicação Nº 111-2025",
+        "data": "26/06/2025",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      },
+      {
+        "titulo": "Indicação Nº 075-2026",
+        "data": "18/05/2026",
+        "autor": "Antonio Aparecido Escola junior",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Avenida Pedro Casseze",
+    "quantidade": 3,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 133-2025",
+        "data": "01/09/2025",
+        "autor": "Erika Carolina Dias",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      },
+      {
+        "titulo": "Indicação Nº 162-2025",
+        "data": "17/11/2025",
+        "autor": "Tatiana Rosa Bernardo",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      },
+      {
+        "titulo": "Indicação Nº 064-2026",
+        "data": "04/05/2026",
+        "autor": "Antonio Aparecido Escola junior",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "bairro Barreirinho",
+    "quantidade": 2,
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 070-2025",
+        "data": "05/05/2025",
+        "autor": "Claudinei Dinello",
+        "categoria": "cobranca",
+        "tipo": "requerimento"
+      },
+      {
+        "titulo": "Requerimento Nº 066-2026",
+        "data": "04/05/2026",
+        "autor": "Claudinei Dinello",
+        "categoria": "cobranca",
+        "tipo": "requerimento"
+      }
+    ]
+  },
+  {
+    "local": "Bairro Morada do Sol",
+    "quantidade": 2,
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 139-2025",
+        "data": "18/08/2025",
+        "autor": "Fábio Del Monte Sobrinho",
+        "categoria": "cobranca",
+        "tipo": "requerimento"
+      },
+      {
+        "titulo": "Indicação Nº 62-2026",
+        "data": "22/04/2026",
+        "autor": "Fábio Del Monte Sobrinho",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Jardim Morada do Sol",
+    "quantidade": 2,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 133-2025",
+        "data": "01/09/2025",
+        "autor": "Erika Carolina Dias",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      },
+      {
+        "titulo": "Indicação Nº 051-2026",
+        "data": "06/04/2026",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Rua Atílio Cavali",
+    "quantidade": 2,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 138-2025",
+        "data": "22/09/2025",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      },
+      {
+        "titulo": "Indicação Nº 021-2026",
+        "data": "24/02/2026",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Rua Maria das Dores Silveira",
+    "quantidade": 2,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 158-2025",
+        "data": "20/10/2025",
+        "autor": "Severino Julio da Silva",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      },
+      {
+        "titulo": "Indicação Nº 106-2026",
+        "data": "03/08/2026",
+        "autor": "Tatiana Rosa Bernardo",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Rua Orestes Magro",
+    "quantidade": 2,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 020-2026",
+        "data": "23/02/2026",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      },
+      {
+        "titulo": "Indicação Nº 116-2026",
+        "data": "08/09/2026",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Parque do Povo",
+    "quantidade": 2,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 028-2026",
+        "data": "23/02/2026",
+        "autor": "Regina Alves da Silva Caetano",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      },
+      {
+        "titulo": "Requerimento Nº 059-2026",
+        "data": "22/04/2026",
+        "autor": "Fábio Del Monte Sobrinho",
+        "categoria": "cobranca",
+        "tipo": "requerimento"
+      }
+    ]
+  },
+  {
+    "local": "Rodovia Assis Chateaubriand",
+    "quantidade": 2,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 044-2026",
+        "data": "23/03/2026",
+        "autor": "Erika Carolina Dias",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      },
+      {
+        "titulo": "Requerimento Nº 073-2026",
+        "data": "01/06/2026",
+        "autor": "Claudinei Dinello",
+        "categoria": "melhoria",
+        "tipo": "requerimento"
+      }
+    ]
+  },
+  {
+    "local": "Rua Vicente Molina",
+    "quantidade": 2,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 056-2026",
+        "data": "06/04/2026",
+        "autor": "Tatiana Rosa Bernardo",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      },
+      {
+        "titulo": "Indicação Nº 066-2026",
+        "data": "04/05/2026",
+        "autor": "Antonio Aparecido Escola junior",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Jardim Panorama",
+    "quantidade": 2,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 095-2026",
+        "data": "22/06/2026",
+        "autor": "Fábio Del Monte Sobrinho",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      },
+      {
+        "titulo": "Indicação Nº 106-2026",
+        "data": "03/08/2026",
+        "autor": "Tatiana Rosa Bernardo",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "rodovia Assis Chateaubriand-SP-425",
+    "quantidade": 2,
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 106-2026",
+        "data": "08/09/2026",
+        "autor": "Antonio Aparecido Escola junior",
+        "categoria": "melhoria",
+        "tipo": "requerimento"
+      },
+      {
+        "titulo": "Requerimento Nº 109-2026",
+        "data": "08/09/2026",
+        "autor": "Regina Alves da Silva Caetano",
+        "categoria": "melhoria",
+        "tipo": "requerimento"
+      }
+    ]
+  },
+  {
+    "local": "Conjunto Habitacional Jorge Assef",
+    "quantidade": 2,
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 106-2026",
+        "data": "08/09/2026",
+        "autor": "Antonio Aparecido Escola junior",
+        "categoria": "melhoria",
+        "tipo": "requerimento"
+      },
+      {
+        "titulo": "Requerimento Nº 109-2026",
+        "data": "08/09/2026",
+        "autor": "Regina Alves da Silva Caetano",
+        "categoria": "melhoria",
+        "tipo": "requerimento"
+      }
+    ]
+  },
+  {
+    "local": "JARDIM VANTINI E DÁ OUTRAS PROVIDÊNCIAS",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Projeto de Lei Nº 1004-2015",
+        "data": "06/11/2015",
+        "autor": "Jurandir Aparecido De Lima",
+        "categoria": "homenagem",
+        "tipo": "projeto_lei"
+      }
+    ]
+  },
+  {
+    "local": "ESTRADA MUNICIPAL DE PIRAPOZINHO",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Projeto de Lei Nº 1022-2019",
+        "data": "08/08/2019",
+        "autor": "Jurandir Aparecido De Lima",
+        "categoria": "homenagem",
+        "tipo": "projeto_lei"
+      }
+    ]
+  },
+  {
+    "local": "Rua Geta Barreto",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Projeto de Lei Nº 1024-2020",
+        "data": "14/05/2020",
+        "autor": "Jurandir Aparecido De Lima",
+        "categoria": "homenagem",
+        "tipo": "projeto_lei"
+      }
+    ]
+  },
+  {
+    "local": "RESIDENCIAL PADRE HILÁRIO PIERICK E DÁ OUTRAS PROVIDÊNCIAS",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Projeto de Lei Nº 1027-2020",
+        "data": "29/06/2020",
+        "autor": "Jurandir Aparecido De Lima",
+        "categoria": "homenagem",
+        "tipo": "projeto_lei"
+      }
+    ]
+  },
+  {
+    "local": "Rua Isidoro Passare",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 020-2025",
+        "data": "03/02/2025",
+        "autor": "Marlon Campos De Souza",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "rua João Martins Filho",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 024-2025",
+        "data": "03/02/2025",
+        "autor": "Severino Julio da Silva",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Avenida Medeiros",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 025-2025",
+        "data": "03/02/2025",
+        "autor": "Severino Julio da Silva",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "distrito de nosso Município",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 027-2025",
+        "data": "03/02/2025",
+        "autor": "Tatiana Rosa Bernardo",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Rua Ângelo Salvatori",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 006-2025",
+        "data": "03/02/2025",
+        "autor": "Claudinei Dinello",
+        "categoria": "cobranca",
+        "tipo": "requerimento"
+      }
+    ]
+  },
+  {
+    "local": "Rua Mário Ângelo Sereguetti",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 038-2025",
+        "data": "17/02/2025",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Vila Soller",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 038-2025",
+        "data": "17/02/2025",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "bairro Vantini",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 049-2025",
+        "data": "17/02/2025",
+        "autor": "Marlon Campos De Souza",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Estrada Municipal Agricultor Osvaldo Dercyr Berbert Cruzame",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 014-2025",
+        "data": "17/02/2025",
+        "autor": "Claudinei Dinello",
+        "categoria": "melhoria",
+        "tipo": "requerimento"
+      }
+    ]
+  },
+  {
+    "local": "Bairro Barreiro",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 014-2025",
+        "data": "17/02/2025",
+        "autor": "Claudinei Dinello",
+        "categoria": "melhoria",
+        "tipo": "requerimento"
+      }
+    ]
+  },
+  {
+    "local": "Rua Rosa Nascimento e Silva e Regina Lopes da Silva",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 019-2025",
+        "data": "17/02/2025",
+        "autor": "Tatiana Rosa Bernardo",
+        "categoria": "cobranca",
+        "tipo": "requerimento"
+      }
+    ]
+  },
+  {
+    "local": "Parque Infantil",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 058-2025",
+        "data": "05/03/2025",
+        "autor": "Antonio Aparecido Escola junior",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "bairro Noite Negra",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 062-2025",
+        "data": "05/03/2025",
+        "autor": "Claudinei Dinello",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "bairro Morada do Sol",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 064-2025",
+        "data": "05/03/2025",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Vila Ideal",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 077-2025",
+        "data": "05/03/2025",
+        "autor": "Tatiana Rosa Bernardo",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "distrito de Itororó do Paranapanema",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 25-2025",
+        "data": "05/03/2025",
+        "autor": "Fábio Del Monte Sobrinho",
+        "categoria": "cobranca",
+        "tipo": "requerimento"
+      }
+    ]
+  },
+  {
+    "local": "Rua Marechal Floriano Peixoto",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 091-2025",
+        "data": "08/04/2025",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Residencial Vale dos Lagos",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 042-2025",
+        "data": "08/04/2025",
+        "autor": "Antonio Aparecido Escola junior",
+        "categoria": "melhoria",
+        "tipo": "requerimento"
+      }
+    ]
+  },
+  {
+    "local": "estrada municipal",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 051-2025",
+        "data": "08/04/2025",
+        "autor": "Odilo Antônio Da Silva",
+        "categoria": "cobranca",
+        "tipo": "requerimento"
+      }
+    ]
+  },
+  {
+    "local": "estrada do Clube dos 30",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 051-2025",
+        "data": "08/04/2025",
+        "autor": "Odilo Antônio Da Silva",
+        "categoria": "cobranca",
+        "tipo": "requerimento"
+      }
+    ]
+  },
+  {
+    "local": "Bairro Lusitana",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 051-2025",
+        "data": "08/04/2025",
+        "autor": "Odilo Antônio Da Silva",
+        "categoria": "cobranca",
+        "tipo": "requerimento"
+      }
+    ]
+  },
+  {
+    "local": "rua Machado de Assis",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 052-2025",
+        "data": "08/04/2025",
+        "autor": "Tatiana Rosa Bernardo",
+        "categoria": "cobranca",
+        "tipo": "requerimento"
+      }
+    ]
+  },
+  {
+    "local": "rua Tiradentes",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 055-2025",
+        "data": "08/04/2025",
+        "autor": "Tatiana Rosa Bernardo",
+        "categoria": "cobranca",
+        "tipo": "requerimento"
+      }
+    ]
+  },
+  {
+    "local": "Rodovia Assis Chateaubriand -SP 425",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 071-2025",
+        "data": "05/05/2025",
+        "autor": "Claudinei Dinello",
+        "categoria": "melhoria",
+        "tipo": "requerimento"
+      }
+    ]
+  },
+  {
+    "local": "Rua Luiz Augusto",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 099-2025",
+        "data": "19/05/2025",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "bairro Jardim Aquiles Vantini",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 099-2025",
+        "data": "19/05/2025",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Rua Ângelo Trevisan",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 100-2025",
+        "data": "19/05/2025",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Distrito de Itororó do Paranapanema e não é permitido o embarqu",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 089-2025",
+        "data": "19/05/2025",
+        "autor": "Fábio Del Monte Sobrinho",
+        "categoria": "cobranca",
+        "tipo": "requerimento"
+      }
+    ]
+  },
+  {
+    "local": "Rua Airton Orlando",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 104-2025",
+        "data": "02/06/2025",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Rua Argeu dos Santos",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 105-2025",
+        "data": "02/06/2025",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Estrada do Coronel Goulart",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 105-2025",
+        "data": "02/06/2025",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Rua Elizeu Evangelista seja transformada em mão única a",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 105-2025",
+        "data": "02/06/2025",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Rua Mário Ricardo Vieira",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 105-2025",
+        "data": "02/06/2025",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Rua Diogo Gimenes",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 094-2025",
+        "data": "02/06/2025",
+        "autor": "Claudinei Dinello",
+        "categoria": "cobranca",
+        "tipo": "requerimento"
+      }
+    ]
+  },
+  {
+    "local": "Jardim morada do sol CNPJ 67",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 094-2025",
+        "data": "02/06/2025",
+        "autor": "Claudinei Dinello",
+        "categoria": "cobranca",
+        "tipo": "requerimento"
+      }
+    ]
+  },
+  {
+    "local": "Rua Machado de Assis",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 095-2025",
+        "data": "02/06/2025",
+        "autor": "Claudinei Dinello",
+        "categoria": "cobranca",
+        "tipo": "requerimento"
+      }
+    ]
+  },
+  {
+    "local": "Rua Ferroviário José Maria do Nascimento",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 096-2025",
+        "data": "02/06/2025",
+        "autor": "Claudinei Dinello",
+        "categoria": "cobranca",
+        "tipo": "requerimento"
+      }
+    ]
+  },
+  {
+    "local": "Residencial Valência",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 096-2025",
+        "data": "02/06/2025",
+        "autor": "Claudinei Dinello",
+        "categoria": "cobranca",
+        "tipo": "requerimento"
+      }
+    ]
+  },
+  {
+    "local": "Rua José Rufino Silva 451 Jardim Bela vista Pirapozinho",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 097-2025",
+        "data": "02/06/2025",
+        "autor": "Claudinei Dinello",
+        "categoria": "cobranca",
+        "tipo": "requerimento"
+      }
+    ]
+  },
+  {
+    "local": "rua Antônio Anadão Caroci",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 105-2025",
+        "data": "02/06/2025",
+        "autor": "Fábio Del Monte Sobrinho",
+        "categoria": "cobranca",
+        "tipo": "requerimento"
+      }
+    ]
+  },
+  {
+    "local": "conjunto de outras açóes semelhantes relacionadas à Reforma",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 118-2025",
+        "data": "26/06/2025",
+        "autor": "Fábio Del Monte Sobrinho",
+        "categoria": "melhoria",
+        "tipo": "requerimento"
+      }
+    ]
+  },
+  {
+    "local": "rua Rui Barbosa",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 123-2025",
+        "data": "04/08/2025",
+        "autor": "Odilo Antônio Da Silva",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Rua Euclides da Cunha",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 121-2025",
+        "data": "04/08/2025",
+        "autor": "Claudinei Dinello",
+        "categoria": "cobranca",
+        "tipo": "requerimento"
+      }
+    ]
+  },
+  {
+    "local": "Rodovia Assis Chateaubriand - SP 425",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 122-2025",
+        "data": "04/08/2025",
+        "autor": "Claudinei Dinello",
+        "categoria": "melhoria",
+        "tipo": "requerimento"
+      }
+    ]
+  },
+  {
+    "local": "Rodovia Assis Chateaubriand-SP-425",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 132-2025",
+        "data": "04/08/2025",
+        "autor": "Tatiana Rosa Bernardo",
+        "categoria": "melhoria",
+        "tipo": "requerimento"
+      }
+    ]
+  },
+  {
+    "local": "Rua José Milton Pereira da Silva",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 129-2025",
+        "data": "18/08/2025",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "rua Francelino Fernandes",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 140-2025",
+        "data": "18/08/2025",
+        "autor": "Fábio Del Monte Sobrinho",
+        "categoria": "cobranca",
+        "tipo": "requerimento"
+      }
+    ]
+  },
+  {
+    "local": "Bairro Jardim Soledade",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 140-2025",
+        "data": "18/08/2025",
+        "autor": "Fábio Del Monte Sobrinho",
+        "categoria": "cobranca",
+        "tipo": "requerimento"
+      }
+    ]
+  },
+  {
+    "local": "Distrito de Itororó e exercem atividades na sede do município",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 143-2025",
+        "data": "18/08/2025",
+        "autor": "Fábio Del Monte Sobrinho",
+        "categoria": "cobranca",
+        "tipo": "requerimento"
+      }
+    ]
+  },
+  {
+    "local": "rua José Domingos",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 133-2025",
+        "data": "01/09/2025",
+        "autor": "Erika Carolina Dias",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "DISTRITO DE ITORORÓ DO PARANAPANEMA",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Projeto de Lei Nº 4762-2025",
+        "data": "08/09/2025",
+        "autor": "Claudinei Dinello",
+        "categoria": "homenagem",
+        "tipo": "projeto_lei"
+      }
+    ]
+  },
+  {
+    "local": "ESTRADA MUNICIPAL",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Projeto de Lei Nº 4763-2025",
+        "data": "08/09/2025",
+        "autor": "Odilo Antônio Da Silva",
+        "categoria": "homenagem",
+        "tipo": "projeto_lei"
+      }
+    ]
+  },
+  {
+    "local": "Rua Vereador Orlando Beraldo",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 141-2025",
+        "data": "22/09/2025",
+        "autor": "Tatiana Rosa Bernardo",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Conjunto Habitacional Prefeito Jorge Assef",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 159-2025",
+        "data": "22/09/2025",
+        "autor": "Claudinei Dinello",
+        "categoria": "melhoria",
+        "tipo": "requerimento"
+      }
+    ]
+  },
+  {
+    "local": "Rua Luiz Lourenço Ruiz",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 145-2025",
+        "data": "06/10/2025",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Jardim Imperial",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 145-2025",
+        "data": "06/10/2025",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Residencial Novo Horizonte",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 151-2025",
+        "data": "20/10/2025",
+        "autor": "Antonio Aparecido Escola junior",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Bairro Panorama",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 158-2025",
+        "data": "20/10/2025",
+        "autor": "Severino Julio da Silva",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Avenida Coronel Marcondes",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 173-2025",
+        "data": "20/10/2025",
+        "autor": "Fábio Del Monte Sobrinho",
+        "categoria": "melhoria",
+        "tipo": "requerimento"
+      }
+    ]
+  },
+  {
+    "local": "Avenida Manoel Medeiros",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 175-2025",
+        "data": "20/10/2025",
+        "autor": "Fábio Del Monte Sobrinho",
+        "categoria": "melhoria",
+        "tipo": "requerimento"
+      }
+    ]
+  },
+  {
+    "local": "Rua José Volpato",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 175-2025",
+        "data": "20/10/2025",
+        "autor": "Fábio Del Monte Sobrinho",
+        "categoria": "melhoria",
+        "tipo": "requerimento"
+      }
+    ]
+  },
+  {
+    "local": "Rua Nazareth Dias Cintra com a Rua Atílio Cavalli",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 178-2025",
+        "data": "20/10/2025",
+        "autor": "Tatiana Rosa Bernardo",
+        "categoria": "melhoria",
+        "tipo": "requerimento"
+      }
+    ]
+  },
+  {
+    "local": "Rua João Martins Filho",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 161-2025",
+        "data": "17/11/2025",
+        "autor": "Severino Julio da Silva",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "bairro Vila Santa Rosa",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 161-2025",
+        "data": "17/11/2025",
+        "autor": "Severino Julio da Silva",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Parque do Povo por toda área que margeia a Área Verde",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 163-2025",
+        "data": "17/11/2025",
+        "autor": "Fábio Del Monte Sobrinho",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Avenida João Polegato",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 200-2025",
+        "data": "17/11/2025",
+        "autor": "Fábio Del Monte Sobrinho",
+        "categoria": "melhoria",
+        "tipo": "requerimento"
+      }
+    ]
+  },
+  {
+    "local": "bairro Vale dos Lagos",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 200-2025",
+        "data": "17/11/2025",
+        "autor": "Fábio Del Monte Sobrinho",
+        "categoria": "melhoria",
+        "tipo": "requerimento"
+      }
+    ]
+  },
+  {
+    "local": "Avenida João Gomes Mendes com a Rua Manoel Simões",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 170-2025",
+        "data": "01/12/2025",
+        "autor": "Severino Julio da Silva",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Bairro do Barreiro",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 212-2025",
+        "data": "01/12/2025",
+        "autor": "Tatiana Rosa Bernardo",
+        "categoria": "melhoria",
+        "tipo": "requerimento"
+      }
+    ]
+  },
+  {
+    "local": "Residencial Santa Edwirges",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 001-2026",
+        "data": "02/02/2026",
+        "autor": "Antonio Aparecido Escola junior",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Rua Izaltino Pinaffi com a Rua Ângelo Trevisan",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 001-2026",
+        "data": "02/02/2026",
+        "autor": "Antonio Aparecido Escola junior",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Rua Estudante Moacyr Teixeira Neto",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 005-2026",
+        "data": "02/02/2026",
+        "autor": "Claudinei Dinello",
+        "categoria": "melhoria",
+        "tipo": "requerimento"
+      }
+    ]
+  },
+  {
+    "local": "vila Santa Rosa",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 012-2026",
+        "data": "02/02/2026",
+        "autor": "Fábio Del Monte Sobrinho",
+        "categoria": "cobranca",
+        "tipo": "requerimento"
+      }
+    ]
+  },
+  {
+    "local": "Vila Santa Rosa à s moradoras daquele bairro",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 022-2026",
+        "data": "23/02/2026",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Bairro Novo Horizonte",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 029-2026",
+        "data": "23/02/2026",
+        "autor": "Regina Alves da Silva Caetano",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Rua Anerço Ferreira Rosa",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 031-2026",
+        "data": "23/02/2026",
+        "autor": "Tatiana Rosa Bernardo",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Rua Prof",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 19-2026",
+        "data": "23/02/2026",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "estrada vicinal que interliga Pirapozinho x Anhumas",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 038-2026",
+        "data": "02/03/2026",
+        "autor": "Fábio Del Monte Sobrinho",
+        "categoria": "cobranca",
+        "tipo": "requerimento"
+      }
+    ]
+  },
+  {
+    "local": "Estrada Municipal Manoel Faustino Vasconcelos",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 043-2026",
+        "data": "23/03/2026",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Bairro Noite Negra",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 043-2026",
+        "data": "23/03/2026",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Estrada Municipal",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 044-2026",
+        "data": "23/03/2026",
+        "autor": "Erika Carolina Dias",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Rua Américo Têndolo",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 047-2026",
+        "data": "23/03/2026",
+        "autor": "Fábio Del Monte Sobrinho",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Bairro Residencial Rústika",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 026-2026",
+        "data": "23/03/2026",
+        "autor": "-",
+        "categoria": "cobranca",
+        "tipo": "requerimento"
+      }
+    ]
+  },
+  {
+    "local": "RUA EUCLIDES DA CUNHA",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 028-2026",
+        "data": "23/03/2026",
+        "autor": "Fábio Del Monte Sobrinho",
+        "categoria": "cobranca",
+        "tipo": "requerimento"
+      }
+    ]
+  },
+  {
+    "local": "RESIDENCIAL RUSTIKA",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 028-2026",
+        "data": "23/03/2026",
+        "autor": "Fábio Del Monte Sobrinho",
+        "categoria": "cobranca",
+        "tipo": "requerimento"
+      }
+    ]
+  },
+  {
+    "local": "Rua Conceição Sousa Soares",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 055-2026",
+        "data": "06/04/2026",
+        "autor": "Fábio Del Monte Sobrinho",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Bairro São Pedro",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 055-2026",
+        "data": "06/04/2026",
+        "autor": "Fábio Del Monte Sobrinho",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "bairro Jardim Santa Edwiges",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 054-2026",
+        "data": "06/04/2026",
+        "autor": "Fábio Del Monte Sobrinho",
+        "categoria": "melhoria",
+        "tipo": "requerimento"
+      }
+    ]
+  },
+  {
+    "local": "Rua das Tuviras",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 056-2026",
+        "data": "06/04/2026",
+        "autor": "Tatiana Rosa Bernardo",
+        "categoria": "melhoria",
+        "tipo": "requerimento"
+      }
+    ]
+  },
+  {
+    "local": "Rua José Cândido da Silva",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 62-2026",
+        "data": "22/04/2026",
+        "autor": "Fábio Del Monte Sobrinho",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Residencial Rustika",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 058-2026",
+        "data": "22/04/2026",
+        "autor": "Fábio Del Monte Sobrinho",
+        "categoria": "cobranca",
+        "tipo": "requerimento"
+      }
+    ]
+  },
+  {
+    "local": "Bairro Vantini",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 050-2026",
+        "data": "23/04/2026",
+        "autor": "Tatiana Rosa Bernardo",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Rua Luiz Martins de Residencial Porto Seguro",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 050-2026",
+        "data": "23/04/2026",
+        "autor": "Tatiana Rosa Bernardo",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Rua Joaquim Nicolau de Almeida",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 065-2026",
+        "data": "04/05/2026",
+        "autor": "Antonio Aparecido Escola junior",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Residencial Pe",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 065-2026",
+        "data": "04/05/2026",
+        "autor": "Antonio Aparecido Escola junior",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Vila Marques",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 069-2026",
+        "data": "04/05/2026",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Rua Antônio Augusto inheiro",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 070-2026",
+        "data": "04/05/2026",
+        "autor": "Erika Carolina Dias",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Bairro Aquiles Vantini",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 070-2026",
+        "data": "04/05/2026",
+        "autor": "Erika Carolina Dias",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Jardim do Sol",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 071-2026",
+        "data": "04/05/2026",
+        "autor": "Fábio Del Monte Sobrinho",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Rodovia Assis Chateaubriand Município de Tarabai",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 064-2026",
+        "data": "04/05/2026",
+        "autor": "Claudinei Dinello",
+        "categoria": "cobranca",
+        "tipo": "requerimento"
+      }
+    ]
+  },
+  {
+    "local": "Rodovia Assis Chateaubriand SP 425",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 065-2026",
+        "data": "04/05/2026",
+        "autor": "Claudinei Dinello",
+        "categoria": "melhoria",
+        "tipo": "requerimento"
+      }
+    ]
+  },
+  {
+    "local": "Rua Ailton Orlando",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 077-2026",
+        "data": "18/05/2026",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Rua Antônio Adão Carocci",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 081-2026",
+        "data": "02/06/2026",
+        "autor": "Fábio Del Monte Sobrinho, Tatiana Rosa Bernardo",
+        "categoria": "melhoria",
+        "tipo": "requerimento"
+      }
+    ]
+  },
+  {
+    "local": "JARDIM VANTINI I",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 093-2026",
+        "data": "22/06/2026",
+        "autor": "Fábio Del Monte Sobrinho",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "RUA EUCLIDES ALEXANDRE DA SILVA",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 093-2026",
+        "data": "22/06/2026",
+        "autor": "Fábio Del Monte Sobrinho",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Rua Maria das Dores Gonçalves Silveira",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 095-2026",
+        "data": "22/06/2026",
+        "autor": "Fábio Del Monte Sobrinho",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Rua Sedecias Menossi",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 085-2026",
+        "data": "22/06/2026",
+        "autor": "Fábio Del Monte Sobrinho",
+        "categoria": "cobranca",
+        "tipo": "requerimento"
+      }
+    ]
+  },
+  {
+    "local": "estrada de ligação na área",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 102-2026",
+        "data": "03/08/2026",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Parque do Povo e à pista que dá acesso ao município de Nar",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 102-2026",
+        "data": "03/08/2026",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Rua Francisco Miras",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 103-2026",
+        "data": "03/08/2026",
+        "autor": "Fábio Del Monte Sobrinho",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "conjunto habitacional",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 103-2026",
+        "data": "03/08/2026",
+        "autor": "Fábio Del Monte Sobrinho",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Rua Vanda Horle",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 103-2026",
+        "data": "03/08/2026",
+        "autor": "Fábio Del Monte Sobrinho",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Jardim Soledade e ao ESF Morada do Sol",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 096-2026",
+        "data": "04/08/2026",
+        "autor": "Tatiana Rosa Bernardo",
+        "categoria": "cobranca",
+        "tipo": "requerimento"
+      }
+    ]
+  },
+  {
+    "local": "parque do povo",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 107-2026",
+        "data": "24/08/2026",
+        "autor": "Claudinei Dinello",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Rua Zene Gazambine Oculate",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 110-2026",
+        "data": "24/08/2026",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Bairro Jorge Assef",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 110-2026",
+        "data": "24/08/2026",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Rua Maria das Dores",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 111-2026",
+        "data": "24/08/2026",
+        "autor": "Fábio Del Monte Sobrinho",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Conjunto Residencial Jorge Assef",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 123-2026",
+        "data": "08/09/2026",
+        "autor": "Regina Alves da Silva Caetano",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Rua José Martines Padovan",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 125-2026",
+        "data": "08/09/2026",
+        "autor": "Regina Alves da Silva Caetano",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  },
+  {
+    "local": "Conjunto Habitacional Adélia Jorge de Oliveira",
+    "quantidade": 1,
+    "itens": [
+      {
+        "titulo": "Indicação Nº 137-2026",
+        "data": "23/11/2026",
+        "autor": "Dulcemara Lúcio",
+        "categoria": "melhoria",
+        "tipo": "indicacao"
+      }
+    ]
+  }
+]

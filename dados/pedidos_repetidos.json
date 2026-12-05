@@ -1,0 +1,1268 @@
+[
+  {
+    "local": "Distrito de Itororó do Paranapanema",
+    "quantidade": 18,
+    "datas": [
+      "02/02/2026",
+      "02/03/2026",
+      "03/02/2025",
+      "05/03/2025",
+      "05/05/2025",
+      "05/08/2025",
+      "06/04/2026",
+      "08/09/2025",
+      "17/02/2025",
+      "19/05/2025",
+      "23/03/2026"
+    ],
+    "por_categoria": {
+      "cobranca": 9,
+      "melhoria": 7,
+      "homenagem": 2
+    },
+    "autores": [
+      "-",
+      "Antonio Aparecido Escola junior",
+      "Claudinei Dinello",
+      "Dulcemara Lúcio",
+      "Erika Carolina Dias",
+      "Fábio Del Monte Sobrinho",
+      "Regina Alves da Silva Caetano",
+      "Tatiana Rosa Bernardo"
+    ],
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 11-2025",
+        "data": "03/02/2025",
+        "autor": "Tatiana Rosa Bernardo",
+        "categoria": "cobranca",
+        "ementa": "REQUEREMOS À Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie ao Prefeito Municipal, solicitando que sejamos informados, se a Administração Municipal, tem informações sobre eventual procedimento discriminatório referente a contratação de funcionários, pela Usina A"
+      },
+      {
+        "titulo": "Indicação Nº 042-2025",
+        "data": "17/02/2025",
+        "autor": "Erika Carolina Dias",
+        "categoria": "melhoria",
+        "ementa": "INDICO À Mesa, que se oficie o Chefe do Executivo, solicitando que sejam envidadas gestões junto à Divisão Municipal de Saúde, no sentido de implantar uma sala de vacina na Unidade Básica de Saúde do Distrito de Itororó do Paranapanema."
+      },
+      {
+        "titulo": "Indicação Nº 058-2025",
+        "data": "05/03/2025",
+        "autor": "Antonio Aparecido Escola junior",
+        "categoria": "melhoria",
+        "ementa": "INDICO À Mesa, que se oficie ao Prefeito Municipal, solicitando que promova com a maior urgência possível, a substituição da areia que compõe o Parque Infantil, localizado no Distrito de Itororó do Paranapanema, realizando ainda a implantação de alambrado no entorno daquele espaço público de lazer i"
+      },
+      {
+        "titulo": "Indicação Nº 059-2025",
+        "data": "05/03/2025",
+        "autor": "Antonio Aparecido Escola junior",
+        "categoria": "melhoria",
+        "ementa": "INDICO À Mesa, que se oficie ao Executivo Municipal, no sentido de que através da Divisão Municipal de Saúde, implemente programa de Vacinação Quinzenal no âmbito do Distrito de Itororó do Paranapanema."
+      },
+      {
+        "titulo": "Requerimento Nº 25-2025",
+        "data": "05/03/2025",
+        "autor": "Fábio Del Monte Sobrinho",
+        "categoria": "cobranca",
+        "ementa": "REQUEREMOS À Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie ao Prefeito Municipal, solicitando que sejamos informados a possibilidade da realização de estudos técnicos e de viabilidade para a implementação de uma Horta Municipal no distrito de Itororó do Paranap"
+      },
+      {
+        "titulo": "Requerimento Nº 071-2025",
+        "data": "05/05/2025",
+        "autor": "Claudinei Dinello",
+        "categoria": "melhoria",
+        "ementa": "CONSIDERANDO que 0 Distrito de Itororó do Paranapanema — território pertencente ao Município de Pirapozinho, é o primeiro núcleo habitacional para quem adentra o Estado do Paraná, tendo acesso pela Ponte \"Verbino Braghin\" localizada no km 523+400 Mt da Rodovia Assis Chateaubriand -SP 425, sobre o Ri"
+      },
+      {
+        "titulo": "Requerimento Nº 077-2025",
+        "data": "05/05/2025",
+        "autor": "Tatiana Rosa Bernardo",
+        "categoria": "melhoria",
+        "ementa": "REQUEREMOS À Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie ao Prefeito Municipal, o icitando que sejamos informados sobre a viabilidade da realização dos serviços de calçamento das ruas Rosa Nascimento e Silva, Regina Lopes da Silva e Taquarussu, localizadas no"
+      },
+      {
+        "titulo": "Requerimento Nº 087-2025",
+        "data": "19/05/2025",
+        "autor": "Fábio Del Monte Sobrinho",
+        "categoria": "cobranca",
+        "ementa": "REQUEREMOS À Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie ao Executivo Municipal, solicitando que, através da Divisão Municipal competente, se informe a este Legislativo, sobre a viabilidade do deslocamento, quinzenal ou mensalmente, de equipe de vacinação, at"
+      },
+      {
+        "titulo": "Requerimento Nº 088-2025",
+        "data": "19/05/2025",
+        "autor": "Fábio Del Monte Sobrinho",
+        "categoria": "cobranca",
+        "ementa": "REQUEREMOS À Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie ao Prefeito Municipal, solicitando que se informe a esta Casa Legislativa, se existe a possibilidade da alteração dos serviços de coleta de lixo domiciliar no Distrito de Itororó do Paranapanema, elevan"
+      },
+      {
+        "titulo": "Requerimento Nº 092-2025",
+        "data": "19/05/2025",
+        "autor": "Tatiana Rosa Bernardo",
+        "categoria": "cobranca",
+        "ementa": "REQUEREMOS À Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie ao Prefeito Municipal, solicitando que se informe a este Legislativo, se dentro do cronograma de obras dessa administração, encontra-se prevista a troca do piso da unidade Básica de Saúde do Distrito de"
+      },
+      {
+        "titulo": "Requerimento Nº 093-2025",
+        "data": "19/05/2025",
+        "autor": "Tatiana Rosa Bernardo",
+        "categoria": "cobranca",
+        "ementa": "REQUEREMOS á Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie ao Prefeito Municipal, solicitando que sejamos informados, sobre a possibilidade do atendimento dos serviços de odontologia no âmbito do Distrito de Itororó do Paranapanema, pelo menos, duas vezes por s"
+      },
+      {
+        "titulo": "Requerimento Nº 124-2025",
+        "data": "05/08/2025",
+        "autor": "Dulcemara Lúcio",
+        "categoria": "cobranca",
+        "ementa": "CONSIDERANDO que, conforme temos informações, após a construção das moradias populares no Distrito de Itororó do Paranapanema, da área total doada, remancem cerca de 18 terrenos, que, eventualmente, poderiam ser utilizados para construção destas habitações, contribuindo para com a redução do déficit"
+      },
+      {
+        "titulo": "Projeto de Lei Nº 4762-2025",
+        "data": "08/09/2025",
+        "autor": "Claudinei Dinello",
+        "categoria": "homenagem",
+        "ementa": "DENOMINA CENTRO DE LAZER A SER IMPLANTADO NO DISTRITO DE ITORORÓ DO PARANAPANEMA, E DÁ OUTRAS PROVIDÊNCIAS."
+      },
+      {
+        "titulo": "Indicação Nº 012-2026",
+        "data": "02/02/2026",
+        "autor": "-",
+        "categoria": "homenagem",
+        "ementa": "INDICO À Mesa, na forma regimental, que se oficie ao Excelentíssimo Senhor Prefeito Municipal, para que, por intermédio da Secretaria Municipal de Saúde, sejam envidados esforços administrativos e operacionais visando à implantação de mutirões semanais de atendimento em saúde, no formato de projeto "
+      },
+      {
+        "titulo": "Indicação Nº 037-2026",
+        "data": "02/03/2026",
+        "autor": "Regina Alves da Silva Caetano",
+        "categoria": "melhoria",
+        "ementa": "INDICO À Mesa, que determine aos setores competentes a realização de Mutirão de Documentação Civil no Município de Pirapozinho e no Distrito de Itororó do Paranapanema, em parceria com o Poupatempo e demais órgãos competentes."
+      },
+      {
+        "titulo": "Requerimento Nº 016-2026",
+        "data": "23/03/2026",
+        "autor": "Claudinei Dinello",
+        "categoria": "cobranca",
+        "ementa": "REQUEREMOS À Mesa, satisfeitas as formalidades r mentais, em caráter de urgência, que se oficie ao Excelentíssimo Senhor Deputado Estadual Mauro Bragato, solicitando a indicação de Emenda Parlamentar Impositiva destinada à aquisição de OI (uma) Unidade Odontológica completa, a ser instalada no ESF d"
+      },
+      {
+        "titulo": "Requerimento Nº 048-2026",
+        "data": "23/03/2026",
+        "autor": "Tatiana Rosa Bernardo",
+        "categoria": "cobranca",
+        "ementa": "REQUEREMOS À Mesa, satisfeitas as formalidades regimentais, após ouvido o Plenário, que se oficie ao Senhor Prefeito Municipal, solicitando que se informe sobre a possibilidade de disponibilizar, no Distrito de Itororó do Paranapanema, cursos de informática e capacitação profissional destinados aos "
+      },
+      {
+        "titulo": "Requerimento Nº 056-2026",
+        "data": "06/04/2026",
+        "autor": "Tatiana Rosa Bernardo",
+        "categoria": "melhoria",
+        "ementa": "REQUEREMOS À Mesa, satisfeitas as formalidades regimentais, após ouvido o Plenário, que seja oficiada à empresa concessionária dos serviços de energia elétrica no Município de Pirapozinho, Elektro Eletricidade e Serviços S.A., solicitando, em caráter de urgência, a instalação de luminária pública na"
+      }
+    ]
+  },
+  {
+    "local": "Vila Santa Rosa",
+    "quantidade": 16,
+    "datas": [
+      "01/06/2026",
+      "02/02/2026",
+      "02/06/2025",
+      "03/02/2025",
+      "17/02/2025",
+      "18/08/2025",
+      "20/10/2025",
+      "22/09/2025",
+      "26/06/2025"
+    ],
+    "por_categoria": {
+      "melhoria": 9,
+      "cobranca": 7
+    },
+    "autores": [
+      "Antonio Aparecido Escola junior",
+      "Cristiano Oikawa Gregório dos Santos",
+      "Fábio Del Monte Sobrinho",
+      "Lucas Fernando Vitale",
+      "Severino Julio da Silva",
+      "Tatiana Rosa Bernardo"
+    ],
+    "itens": [
+      {
+        "titulo": "Indicação Nº 022-2025",
+        "data": "03/02/2025",
+        "autor": "Severino Julio da Silva",
+        "categoria": "melhoria",
+        "ementa": "INDICO À Mesa, que se oficie ao Prefeito Municipal, solicitando que promova a aquisição de um aparelho de televisão, para implantação no recinto de espera da Unidade da Estratégia da Saúde de Família, localizada na Vila Santa Rosa."
+      },
+      {
+        "titulo": "Indicação Nº 023-2025",
+        "data": "03/02/2025",
+        "autor": "Severino Julio da Silva",
+        "categoria": "melhoria",
+        "ementa": "INDICO À Mesa, que se oficie ao Executivo Municipal no sentido de que o mesmo promova os estudos necessários, visando a implementação de sistema de vigilância, por câmeras, na área externa do prédio da Unidade da Estratégia da Saúde da Família da Vila Santa Rosa, como forma de inibir açóes de vândal"
+      },
+      {
+        "titulo": "Indicação Nº 024-2025",
+        "data": "03/02/2025",
+        "autor": "Severino Julio da Silva",
+        "categoria": "melhoria",
+        "ementa": "INDICO À Mesa, que se oficie ao Prefeito unicipal, que seja incluído no cronograma de serviços dessa Prefeitura, a realização dos serviços de pavimentação asfáltica da Viela localizada na rua João Martins Filho, localizada na Vila Santa Rosa."
+      },
+      {
+        "titulo": "Indicação Nº 025-2025",
+        "data": "03/02/2025",
+        "autor": "Severino Julio da Silva",
+        "categoria": "melhoria",
+        "ementa": "INDICO À Mesa, que se oficie ao Executivo Municipal, solicitando que o mesmo determine a Divisão Municipal de Trânsito, que se promova os estudos técnicos pertinentes, objetivando a implantação de um redutor de velocidades, na Avenida Medeiros, altura do estabelecimento comercial conhecido como Merc"
+      },
+      {
+        "titulo": "Indicação Nº 028-2025",
+        "data": "03/02/2025",
+        "autor": "Tatiana Rosa Bernardo",
+        "categoria": "melhoria",
+        "ementa": "INDICO À Mesa, que oficiado seja ao Chefe do Executivo Municipal, solicitando a implantação de um toldo e bancos no ponto de embarque para pacientes da saúde que aguardam o transporte para atendimento fora do domicílio, localizado na Vila Santa Rosa."
+      },
+      {
+        "titulo": "Requerimento Nº 018-2025",
+        "data": "17/02/2025",
+        "autor": "Severino Julio da Silva",
+        "categoria": "cobranca",
+        "ementa": "REQUEREMOS À Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie ao Prefeito Municipal, solicitando que sejamos informados, sobre a possibilidade da retomada das aulas de zumba, no recinto do Centro Comunitário da Vila Santa Rosa."
+      },
+      {
+        "titulo": "Indicação Nº 109-2025",
+        "data": "02/06/2025",
+        "autor": "Severino Julio da Silva",
+        "categoria": "melhoria",
+        "ementa": "INDICO À Mesa, que se oficie ao Prefeito Municipal, solicitando que seja procedida a designação de varredores para exercerem serviços de limpeza na Avenida José Gomes Mendes, na Vila Santa Rosa. Trata-se de medida das mais urgentes, tendo em vista que a inexistência de servidor para exercer referida"
+      },
+      {
+        "titulo": "Indicação Nº 113-2025",
+        "data": "26/06/2025",
+        "autor": "Severino Julio da Silva",
+        "categoria": "melhoria",
+        "ementa": "IINDICO À Mesa, que se oficie ao Prefeito Municipal, solicitando que seja implantado, com a máxima urgência, o toldo da Creche Estela Pantarotto Matias, localizada na Vila Santa Rosa."
+      },
+      {
+        "titulo": "Requerimento Nº 144-2025",
+        "data": "18/08/2025",
+        "autor": "Severino Julio da Silva",
+        "categoria": "cobranca",
+        "ementa": "REQUEREMOS À Mesa, satisfeitas as formalidades e mentais, em caráter de urgência, que se oficie ao Prefeito Municipal, solicitando que se informe a esta Casa Legislativa, as razões da remoção do aparelho de TV, que se encontrava no recinto da unidade do Programa da Saúde da Família da Vila Santa Ros"
+      },
+      {
+        "titulo": "Requerimento Nº 145-2025",
+        "data": "18/08/2025",
+        "autor": "Severino Julio da Silva",
+        "categoria": "cobranca",
+        "ementa": "solicitando que se informe a este Legislativo, se existe a possibilidade da implantação de cobertura com toldo e um banco no ponto de espera dos usuários dos serviços de transportes da saúde, localizado na Vila Santa Rosa."
+      },
+      {
+        "titulo": "Requerimento Nº 1-2025",
+        "data": "22/09/2025",
+        "autor": "Severino Julio da Silva",
+        "categoria": "cobranca",
+        "ementa": "REQUEREMOS À Mesa, na forma regimental, após o vido o Plenário, que seja oficiado ao Diretor da Divisão de Esporte, Cultura e Lazer, Sr. ALEX SILVESTRE GONZAGA, para que viabilize junto à Administração Municipal a destinação de uma geladeira, um fogão industrial, um freezer e um balcão de pia para o"
+      },
+      {
+        "titulo": "Requerimento Nº 165-2025",
+        "data": "22/09/2025",
+        "autor": "Severino Julio da Silva",
+        "categoria": "cobranca",
+        "ementa": "REQUEREMOS À Mesa, na forma regimental, apóso vido o Plenário, que seja oficiado ao Diretor da Divisão de Esporte, Cultura e Lazer, Sr. ALEX SILVESTRE GONZAGA, para que viabilize junto à Administração Municipal a destinação de uma geladeira, um fogão industrial, um freezer e um balcão de pia para o "
+      },
+      {
+        "titulo": "Indicação Nº 152-2025",
+        "data": "20/10/2025",
+        "autor": "Antonio Aparecido Escola junior",
+        "categoria": "melhoria",
+        "ementa": "INDICO À Mesa, que se oficie ao Executivo Municipal, solicitando que determine ao setor competente a implantação de rede protetora em todo o entorno do campo de futebol localizado no Complexo Esportivo da Vila Santa Rosa."
+      },
+      {
+        "titulo": "Indicação Nº 156-2025",
+        "data": "20/10/2025",
+        "autor": "Lucas Fernando Vitale",
+        "categoria": "melhoria",
+        "ementa": "INDICO À Mesa, que se oficie ao Prefeito unicipal, que sejam realizados estudos técnicos e providenciadas as medidas necessárias para a perfuração de poços artesianos nos seguintes locais: • Recinto do Estádio Municipal Pedro Leoncio Domingues; • Espaço Esportivo da Vila Santa Rosa."
+      },
+      {
+        "titulo": "Requerimento Nº 012-2026",
+        "data": "02/02/2026",
+        "autor": "Fábio Del Monte Sobrinho",
+        "categoria": "cobranca",
+        "ementa": "REQUEREMOS À Mesa, satisfeitas as formalidades r gime ais, em caráter de urgência, que seja consignado em Ata, VOTO DE LOUVOR, em reconhecimento ao relevante trabalho desenvolvido pela equipe da unidade da Estratégia da Saúde da Família localizada na vila Santa Rosa."
+      },
+      {
+        "titulo": "Requerimento Nº 074-2026",
+        "data": "01/06/2026",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "categoria": "cobranca",
+        "ementa": "REQUEREMOS À Mesa, satisfeitas as formalidades regimentais, após ouvido o Douto Plenário, seja oficiado ao Senhor Prefeito Municipal, para que informe a esta Casa de Leis os motivos da ausência de monitor no ônibus que realiza o transporte dos estudantes da Vila Santa Rosa, bem como se existe previs"
+      }
+    ]
+  },
+  {
+    "local": "Residencial Natal Marafon",
+    "quantidade": 5,
+    "datas": [
+      "01/09/2025",
+      "04/08/2025",
+      "06/10/2025",
+      "17/02/2025",
+      "20/10/2025"
+    ],
+    "por_categoria": {
+      "melhoria": 4,
+      "cobranca": 1
+    },
+    "autores": [
+      "Antonio Aparecido Escola junior",
+      "Erika Carolina Dias",
+      "Fábio Del Monte Sobrinho"
+    ],
+    "itens": [
+      {
+        "titulo": "Indicação Nº 043-2025",
+        "data": "17/02/2025",
+        "autor": "Fábio Del Monte Sobrinho",
+        "categoria": "melhoria",
+        "ementa": "INDICO À mesa, que se oficie ao Prefeito Municipal, solicitando que sejam determinados os estudos pertinentes, objetivando a designação de mais um profissional Odontológico para atuar junto a unidade da Estratégia da Saúde da Família IV, localizada no Residencial Natal Marafon."
+      },
+      {
+        "titulo": "Requerimento Nº 128-2025",
+        "data": "04/08/2025",
+        "autor": "Fábio Del Monte Sobrinho",
+        "categoria": "melhoria",
+        "ementa": "REQUEREMOS À Mesa, satisfeitas as formalidades imentais, em caráter de urgência, que sejamos informados sobre eventuauis estudos objetivando a frealização de amplos serviços de reformas das vielas que integram o Residencial Natal Marafon."
+      },
+      {
+        "titulo": "Indicação Nº 133-2025",
+        "data": "01/09/2025",
+        "autor": "Erika Carolina Dias",
+        "categoria": "melhoria",
+        "ementa": "INDICO À Mesa, que seja oficiado ao Municipal, no sentido da inclusão no cronograma de recuperação de vias desta administração, a realização dos serviços de recapeamento asfáltico na Avenida Pedro Casseze, no Residencial Natal Marafon, bem como na rua José Domingos, no Jardim Morada do Sol."
+      },
+      {
+        "titulo": "Indicação Nº 144-2025",
+        "data": "06/10/2025",
+        "autor": "Antonio Aparecido Escola junior",
+        "categoria": "melhoria",
+        "ementa": "INDICO À Mesa, na forma regimental, que se oficie ao Excelentíssimo Senhor Prefeito Municipal de Pirapozinho, no sentido de que sejam realizados os serviços de reformas e melhorias no Centro de Tratamento Odontológico do Residencial Natal Marafon."
+      },
+      {
+        "titulo": "Requerimento Nº 172-2025",
+        "data": "20/10/2025",
+        "autor": "Fábio Del Monte Sobrinho",
+        "categoria": "cobranca",
+        "ementa": "REQUEREMOS À Mesa, satisfeitas as formalidades regimentais, após ouvido o Douto Plenário, que se oficie ao Senhor Prefeito Municipal, por intermédio do setor competente, que informe a esta Casa de Leis sobre a existência de eventual plano de ação administrativa voltado à realização de uma operação d"
+      }
+    ]
+  },
+  {
+    "local": "Conjunto Habitacional Antônio Bento Pimentel",
+    "quantidade": 5,
+    "datas": [
+      "03/11/2025",
+      "04/05/2026",
+      "06/04/2026",
+      "20/10/2025"
+    ],
+    "por_categoria": {
+      "melhoria": 5
+    },
+    "autores": [
+      "Antonio Aparecido Escola junior",
+      "Erika Carolina Dias",
+      "Tatiana Rosa Bernardo"
+    ],
+    "itens": [
+      {
+        "titulo": "Indicação Nº 154-2025",
+        "data": "20/10/2025",
+        "autor": "Erika Carolina Dias",
+        "categoria": "melhoria",
+        "ementa": "INDICO À Mesa, que se oficie ao Prefeito Municipal, solicitando que determine ao setor competente a implantação de sanitários masculino e feminino no Espaço Multiesportivo \"Carlos Pereira da Silva\", localizado no Conjunto Habitacional Antônio Bento Pimentel."
+      },
+      {
+        "titulo": "Indicação Nº 159-2025",
+        "data": "03/11/2025",
+        "autor": "Antonio Aparecido Escola junior",
+        "categoria": "melhoria",
+        "ementa": "Considerando o grande volume de lixo e entulhos os irregularmente pela população nas áreas do entorno do Conjunto Habitacional Antônio Bento Pimentel, o que tem causado prejuízos à higiene pública, à estética urbana e à qualidade de vida dos moradores;"
+      },
+      {
+        "titulo": "Indicação Nº 056-2026",
+        "data": "06/04/2026",
+        "autor": "Tatiana Rosa Bernardo",
+        "categoria": "melhoria",
+        "ementa": "INDICO À Mesa, que se oficie ao Senhor Prefeito Municipal, solicitando que seja incluída no cronograma dessa Municipalidade a realização de recapeamento asfáltico, em caráter de urgência, na Rua Vicente Molina, localizada no Bloco 2 do Conjunto Habitacional Antônio Bento Pimentel."
+      },
+      {
+        "titulo": "Indicação Nº 066-2026",
+        "data": "04/05/2026",
+        "autor": "Antonio Aparecido Escola junior",
+        "categoria": "melhoria",
+        "ementa": "INDICO À Mesa, satisfeitas as formalidades re imentais, que se oficie ao Senhor Prefeito Municipal, solicitando a r lização de serviços de manutenção do piso asfáltico da Rua Vicente Molina, no Conjunto Habitacional Antônio Bento Pimentel, especialmente por meio de operação tapa-buracos."
+      },
+      {
+        "titulo": "Indicação Nº 068-2026",
+        "data": "04/05/2026",
+        "autor": "Antonio Aparecido Escola junior",
+        "categoria": "melhoria",
+        "ementa": "INDICO À Mesa, satisfeitas as formalidades regimentais, que seja oficiado ao Senhor Prefeito Municipal, solicitando a realização de estudos e posterior execução de projeto de plantio de árvores no entorno do Conjunto Habitacional Antônio Bento Pimentel, especialmente na parte superior do referido co"
+      }
+    ]
+  },
+  {
+    "local": "Rodovia Olímpio Ferreira da Silva",
+    "quantidade": 4,
+    "datas": [
+      "01/12/2025",
+      "04/05/2026",
+      "05/05/2025",
+      "17/02/2025"
+    ],
+    "por_categoria": {
+      "melhoria": 2,
+      "cobranca": 2
+    },
+    "autores": [
+      "Claudinei Dinello",
+      "Tatiana Rosa Bernardo"
+    ],
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 014-2025",
+        "data": "17/02/2025",
+        "autor": "Claudinei Dinello",
+        "categoria": "melhoria",
+        "ementa": "QUEREMOS À Mesa satisfeitas as formalidades regimentais, que se oficie o DER - DEPARTAMENTO DE ESTRADAS E RODAGEM - DR 12 - Presidente Prudente, Diretora Regional Dra. Helena de Souza Aguiar, que solicite ao Departamento Técnico deste órgão visita na SP 272 — Rodovia Olímpio Ferreira da Silva — KM O"
+      },
+      {
+        "titulo": "Requerimento Nº 070-2025",
+        "data": "05/05/2025",
+        "autor": "Claudinei Dinello",
+        "categoria": "cobranca",
+        "ementa": "REQUEREMOS À Mesa satisfeitas as formalidades regimentais, que se oficie o DER - DEPARTAMENTO DE ESTRADAS E RODAGEM — DR 12 — Presidente Prudente, solicitação de estudo de melhorias de acesso, no Km 1+ 950 metros na Rodovia Olímpio Ferreira da Silva, (cruzamento do bairro Barreirinho), implementando"
+      },
+      {
+        "titulo": "Requerimento Nº 212-2025",
+        "data": "01/12/2025",
+        "autor": "Tatiana Rosa Bernardo",
+        "categoria": "melhoria",
+        "ementa": "REQUEREMOS À Mesa, satisfeitas as formalidades i entais, que seja oficiado ao Departamento de Estradas de Rodagem do Esta de São Paulo — DER, solicitando a instalação de placa de sinalização turística na Rodovia Olímpio Ferreira da Silva, na altura do km 4, no Bairro do Barreiro, em Pirapozinho/SP, "
+      },
+      {
+        "titulo": "Requerimento Nº 066-2026",
+        "data": "04/05/2026",
+        "autor": "Claudinei Dinello",
+        "categoria": "cobranca",
+        "ementa": "REQUEREMOS À Mesa satisfeitas as formalidades regimentais, que se oficie 0 DER - DEPARTAMENTO DE ESTRADAS E RODAGEM — DR 12 — Presidente Prudente, solicitação de estudo de melhorias de acesso KM 1+ 950 mt, SP 272 — Rodovia Olímpio Ferreira da Silva, dispositivo de segurança, perímetro de Pirapozinho"
+      }
+    ]
+  },
+  {
+    "local": "Rua Tiradentes",
+    "quantidade": 4,
+    "datas": [
+      "02/06/2025",
+      "08/04/2025",
+      "18/05/2026",
+      "26/06/2025"
+    ],
+    "por_categoria": {
+      "cobranca": 1,
+      "melhoria": 3
+    },
+    "autores": [
+      "Antonio Aparecido Escola junior",
+      "Cristiano Oikawa Gregório dos Santos",
+      "Tatiana Rosa Bernardo"
+    ],
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 055-2025",
+        "data": "08/04/2025",
+        "autor": "Tatiana Rosa Bernardo",
+        "categoria": "cobranca",
+        "ementa": "CONSIDERANDO que em uma das administrações anteriores, promoveu-se o serviço de alargamento da rua Tiradentes, no trecho compreendido entre as ruas Marechal Floriano Peixoto e Oscar Toledo César, contribuindo para com a redução do grave problema viário representado pelo estrangulamento do trânsito, "
+      },
+      {
+        "titulo": "Indicação Nº 104-2025",
+        "data": "02/06/2025",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "categoria": "melhoria",
+        "ementa": "INDICO À Mesa, que se oficie ao Senhor Prefeito Municipal, que seja providenciada a implantação de faixas de pedestres nos seguintes locais: 1. Na via ao lado da Rua Airton Orlando, em local de grande circulação de pedestres; 2. Na Rua Tiradentes, em frente ao número 1325, no município de Pirapozinh"
+      },
+      {
+        "titulo": "Indicação Nº 111-2025",
+        "data": "26/06/2025",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "categoria": "melhoria",
+        "ementa": "INDICO À Mesa, que seja oficiado ao Excelentíssimo Senhor Prefeito Municipal, para que, por meio do setor competente, realize estudos técnicos de mobilidade urbana e trânsito na Rua Tiradentes, no trecho compreendido entre os números 379 a 595, visando propor melhorias no fluxo de veículos, seguranç"
+      },
+      {
+        "titulo": "Indicação Nº 075-2026",
+        "data": "18/05/2026",
+        "autor": "Antonio Aparecido Escola junior",
+        "categoria": "melhoria",
+        "ementa": "INDICO À Mesa que se oficie ao Senhor Prefeito M unicipal, solicitando que, por intermédio do órgão competente de trânsito, seja autorizada a breve interrupção do tráfego de veículos durante a realização de cortejos fúnebres, no trecho compreendido entre o Velório Interplan e a entrada principal do "
+      }
+    ]
+  },
+  {
+    "local": "Avenida José Gomes Mendes",
+    "quantidade": 4,
+    "datas": [
+      "02/02/2026",
+      "02/06/2025",
+      "22/04/2026",
+      "22/09/2025"
+    ],
+    "por_categoria": {
+      "melhoria": 4
+    },
+    "autores": [
+      "Dulcemara Lúcio",
+      "Severino Julio da Silva"
+    ],
+    "itens": [
+      {
+        "titulo": "Indicação Nº 109-2025",
+        "data": "02/06/2025",
+        "autor": "Severino Julio da Silva",
+        "categoria": "melhoria",
+        "ementa": "INDICO À Mesa, que se oficie ao Prefeito Municipal, solicitando que seja procedida a designação de varredores para exercerem serviços de limpeza na Avenida José Gomes Mendes, na Vila Santa Rosa. Trata-se de medida das mais urgentes, tendo em vista que a inexistência de servidor para exercer referida"
+      },
+      {
+        "titulo": "Indicação Nº 140-2025",
+        "data": "22/09/2025",
+        "autor": "Severino Julio da Silva",
+        "categoria": "melhoria",
+        "ementa": "INDICO À Mesa, que seja oficiado ao excelentíssimo Senhor Prefeito Municipal, para que estude a possibilidade de implantar um alambrado margeando a Avenida José Gomes Mendes, que dá acesso à empresa Danisco, com a finalidade de inibir o lançamento, pela população, de lixo, entulhos e até mesmo anima"
+      },
+      {
+        "titulo": "Indicação Nº 008-2026",
+        "data": "02/02/2026",
+        "autor": "Dulcemara Lúcio",
+        "categoria": "melhoria",
+        "ementa": "Indico À mesa, que se oficie ao Chefe do Poder Executivo Municipal, solicitando a realização de amplos serviços de poda de árvores e limpeza em geral na Avenida José Gomes Mendes, popularmente conhecida como Via Danisco, com o objetivo de melhorar as condições urbanísticas daquela importante artéria"
+      },
+      {
+        "titulo": "Indicação Nº 058-2026",
+        "data": "22/04/2026",
+        "autor": "Dulcemara Lúcio",
+        "categoria": "melhoria",
+        "ementa": "INDICO À Mesa, satisfeitas as formalidades egimentais, que se oficie ao Prefeito Municipal, solicitando que seja determinado ao setor competente desta Prefeitura a adoção das providências necessárias para proceder à notificação dos proprietários elou responsáveis pela área correspondente à antiga Br"
+      }
+    ]
+  },
+  {
+    "local": "Avenida Bertasso",
+    "quantidade": 4,
+    "datas": [
+      "03/11/2025",
+      "18/05/2026",
+      "23/03/2026"
+    ],
+    "por_categoria": {
+      "melhoria": 2,
+      "homenagem": 1,
+      "cobranca": 1
+    },
+    "autores": [
+      "Fábio Del Monte Sobrinho",
+      "Marlon Campos De Souza",
+      "Tatiana Rosa Bernardo"
+    ],
+    "itens": [
+      {
+        "titulo": "Indicação Nº 160-2025",
+        "data": "03/11/2025",
+        "autor": "Fábio Del Monte Sobrinho",
+        "categoria": "melhoria",
+        "ementa": "INDICO À Mesa, que seja oficiado ao Senhor Prefeito M nicipal, solicitando que através da Divisão Municipal de Trânsito, viabilize a implantação de um redutor de velocidade (quebra-molas) na Avenida Bertasso, na altura do n o 1772, sentido Centro—Bairro."
+      },
+      {
+        "titulo": "Requerimento Nº 043-2026",
+        "data": "23/03/2026",
+        "autor": "Fábio Del Monte Sobrinho",
+        "categoria": "homenagem",
+        "ementa": "CONSIDERANDO a existência de monumentos ocalizados ao longo da extensão da Avenida Bertasso, os quais foram implantados como forma de homenagem à cultura japonesa, importante e marcante na formação histórica e cultural de nosso município;"
+      },
+      {
+        "titulo": "Requerimento Nº 046-2026",
+        "data": "23/03/2026",
+        "autor": "Tatiana Rosa Bernardo",
+        "categoria": "cobranca",
+        "ementa": "IREQUEREMOS À Mesa, satisfeitas as formalidades eg• entais, ouvido o Douto Plenário, que seja oficiado ao setor responsável p Io sistema de trânsito do Município, solicitando que informe a esta Casa de eis acerca da possibilidade de implantação de radares eletrônicos de controle de velocidade na Ave"
+      },
+      {
+        "titulo": "Indicação Nº 078-2026",
+        "data": "18/05/2026",
+        "autor": "Marlon Campos De Souza",
+        "categoria": "melhoria",
+        "ementa": "INDICO ao Senhor Prefeito Municipal, na forma r gimental, que determine ao setor competente a realização de estudos para Implantação URGENTE de faixa de pedestres em frente ao imóvel localizado na Avenida Bertasso, no 2241."
+      }
+    ]
+  },
+  {
+    "local": "Bairro Morada do Sol",
+    "quantidade": 3,
+    "datas": [
+      "05/03/2025",
+      "18/08/2025",
+      "22/04/2026"
+    ],
+    "por_categoria": {
+      "melhoria": 2,
+      "cobranca": 1
+    },
+    "autores": [
+      "Cristiano Oikawa Gregório dos Santos",
+      "Fábio Del Monte Sobrinho"
+    ],
+    "itens": [
+      {
+        "titulo": "Indicação Nº 064-2025",
+        "data": "05/03/2025",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "categoria": "melhoria",
+        "ementa": "INDICO À Mesa, que se oficie ao Prefeito Municipal, que sejam realizadas melhorias no Centro Comunitário do bairro Morada do Sol, contemplando os seguintes serviços:"
+      },
+      {
+        "titulo": "Requerimento Nº 139-2025",
+        "data": "18/08/2025",
+        "autor": "Fábio Del Monte Sobrinho",
+        "categoria": "cobranca",
+        "ementa": "REQUEREMOS À Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que oficiado seja ao Prefeito Municipal, solicitando que se informe a este Legislativo, sobre eventuais projetos visando a implantação de tabelas para a prática de basquetebol, bem como de sistema de iluminação na qu"
+      },
+      {
+        "titulo": "Indicação Nº 62-2026",
+        "data": "22/04/2026",
+        "autor": "Fábio Del Monte Sobrinho",
+        "categoria": "melhoria",
+        "ementa": "INDICO À Mesa, que se oficie ao Prefeito, solicitando providê cias urgentes com relação aos bueiros localizados na Rua José Cândido da Silva, no Bairro Morada do Sol, especialmente nas proximidades da quadra de esportes e da cozinha piloto."
+      }
+    ]
+  },
+  {
+    "local": "estrada municipal",
+    "quantidade": 3,
+    "datas": [
+      "08/04/2025",
+      "08/09/2025",
+      "23/03/2026"
+    ],
+    "por_categoria": {
+      "cobranca": 1,
+      "homenagem": 1,
+      "melhoria": 1
+    },
+    "autores": [
+      "Erika Carolina Dias",
+      "Odilo Antônio Da Silva"
+    ],
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 051-2025",
+        "data": "08/04/2025",
+        "autor": "Odilo Antônio Da Silva",
+        "categoria": "cobranca",
+        "ementa": "REQUEREMOS À Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie ao Prefeito Municipal, solicitando que se informe a esta Casa Legislativa, sobre eventuais gestões administrativas, tendo por objeto, a viabilização de recursos, com vistas a construção de ponte de conc"
+      },
+      {
+        "titulo": "Projeto de Lei Nº 4763-2025",
+        "data": "08/09/2025",
+        "autor": "Odilo Antônio Da Silva",
+        "categoria": "homenagem",
+        "ementa": "DENOMINA DISPOSITIVO LOCALIZADO NA ESTRADA MUNICIPAL, E DÁ OUTRAS PROVIDÊNCIAS."
+      },
+      {
+        "titulo": "Indicação Nº 044-2026",
+        "data": "23/03/2026",
+        "autor": "Erika Carolina Dias",
+        "categoria": "melhoria",
+        "ementa": "INDICO À Mesa, na forma regimental, que se oficie ao Senhor Prefeito Municipal, solicitando que determine ao setor competente desta municipalidade a realização dos serviços de recuperação e manutenção da Estrada Municipal, que cruza com a Rodovia Assis Chateaubriand, na altura do km 479, entre nossa"
+      }
+    ]
+  },
+  {
+    "local": "rodovia Assis Chateaubriand-SP-425",
+    "quantidade": 3,
+    "datas": [
+      "04/08/2025",
+      "08/09/2026"
+    ],
+    "por_categoria": {
+      "melhoria": 3
+    },
+    "autores": [
+      "Antonio Aparecido Escola junior",
+      "Regina Alves da Silva Caetano",
+      "Tatiana Rosa Bernardo"
+    ],
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 132-2025",
+        "data": "04/08/2025",
+        "autor": "Tatiana Rosa Bernardo",
+        "categoria": "melhoria",
+        "ementa": "REQUEREMOS À Mesa, satisfeitas as formalidades e mentais, em caráter de urgência, que se consigne em Ata, VOTO DE A ADECIMENTO, a Diretoria do Escritório Regional do Departamento de Estradas de Rodagem-DER-12, em Presidente Prudente, pelo rápido e eficiente atendimento prestado, em face de reivindic"
+      },
+      {
+        "titulo": "Requerimento Nº 106-2026",
+        "data": "08/09/2026",
+        "autor": "Antonio Aparecido Escola junior",
+        "categoria": "melhoria",
+        "ementa": "REQUEREMOS À Mesa, satisfeitas as formalidades regimentais, que se oficie ao Escritório Regional do Departamento de Estradas de Rodagem — DER, em Presidente Prudente, solicitando que seja viabilizada a implantação de um redutor de velocidade na alça do dispositivo Luiz Carlos Brambilla, de acesso à "
+      },
+      {
+        "titulo": "Requerimento Nº 109-2026",
+        "data": "08/09/2026",
+        "autor": "Regina Alves da Silva Caetano",
+        "categoria": "melhoria",
+        "ementa": "REQUEREMOS À Mesa, satisfeitas as formalidades regimentais, que se oficie ao Escritório Regional do Departamento de Estradas de Rodagem — DER, em Presidente Prudente, solicitando que seja viabilizada a implantação de um redutor de velocidade na alça do dispositivo Luiz Carlos Brambilla, de acesso à "
+      }
+    ]
+  },
+  {
+    "local": "Avenida Pedro Casseze",
+    "quantidade": 3,
+    "datas": [
+      "01/09/2025",
+      "04/05/2026",
+      "17/11/2025"
+    ],
+    "por_categoria": {
+      "melhoria": 3
+    },
+    "autores": [
+      "Antonio Aparecido Escola junior",
+      "Erika Carolina Dias",
+      "Tatiana Rosa Bernardo"
+    ],
+    "itens": [
+      {
+        "titulo": "Indicação Nº 133-2025",
+        "data": "01/09/2025",
+        "autor": "Erika Carolina Dias",
+        "categoria": "melhoria",
+        "ementa": "INDICO À Mesa, que seja oficiado ao Municipal, no sentido da inclusão no cronograma de recuperação de vias desta administração, a realização dos serviços de recapeamento asfáltico na Avenida Pedro Casseze, no Residencial Natal Marafon, bem como na rua José Domingos, no Jardim Morada do Sol."
+      },
+      {
+        "titulo": "Indicação Nº 162-2025",
+        "data": "17/11/2025",
+        "autor": "Tatiana Rosa Bernardo",
+        "categoria": "melhoria",
+        "ementa": "INDICO À Mesa, satisfeitas as formalidades, que se oficie ao Senhor Prefeito Municipal, solicitando: 1 . O desentupimento da boca de lobo localizada na Avenida Pedro Casseze, altura do no 670; 2. A realização de operação completa de limpeza e manutenção preventiva em todos os bueiros daquela região,"
+      },
+      {
+        "titulo": "Indicação Nº 064-2026",
+        "data": "04/05/2026",
+        "autor": "Antonio Aparecido Escola junior",
+        "categoria": "melhoria",
+        "ementa": "INDICO À Mesa, satisfeitas as formalidades regi entais, que seja oficiado ao Senhor Prefeito Municipal, solicitando que determine ao setor competente da Administração a realização de serviços de manutenção nos bueiros localizados ao longo da Avenida Pedro Casseze, bem como a instalação de grades de "
+      }
+    ]
+  },
+  {
+    "local": "Parque do Povo",
+    "quantidade": 3,
+    "datas": [
+      "22/04/2026",
+      "23/02/2026",
+      "24/08/2026"
+    ],
+    "por_categoria": {
+      "melhoria": 2,
+      "cobranca": 1
+    },
+    "autores": [
+      "Claudinei Dinello",
+      "Fábio Del Monte Sobrinho",
+      "Regina Alves da Silva Caetano"
+    ],
+    "itens": [
+      {
+        "titulo": "Indicação Nº 028-2026",
+        "data": "23/02/2026",
+        "autor": "Regina Alves da Silva Caetano",
+        "categoria": "melhoria",
+        "ementa": "INDICO À Mesa, que se oficie Prefeito Municipal e determine aos órgãos competentes da Administração Pública a instalação de bebedouro com água gelada e potável no Parque do Povo, em Pirapozinho/SP, destinado ao atendimento da população que utiliza o espaço para caminhadas, corridas e demais práticas"
+      },
+      {
+        "titulo": "Requerimento Nº 059-2026",
+        "data": "22/04/2026",
+        "autor": "Fábio Del Monte Sobrinho",
+        "categoria": "cobranca",
+        "ementa": "REQUEREMOS À Mesa, satisfeitas as formalidades re • entais, em caráter de urgência, que se oficie ao Prefeito Municipal, solicitando e se informe a este Legislativo, sobre a realização de eventuais estudos técnicos e administrativos visando a contratação de vigia(s) para atuação no Parque do Povo, c"
+      },
+      {
+        "titulo": "Indicação Nº 107-2026",
+        "data": "24/08/2026",
+        "autor": "Claudinei Dinello",
+        "categoria": "melhoria",
+        "ementa": "INDICO À Mesa, que se oficie o Chefe do solicite a Secretaria Municipal de Obras e Serviços Públicos eparo na academia Academia da Terceira Idade instalada no parque do povo."
+      }
+    ]
+  },
+  {
+    "local": "rua João Martins Filho",
+    "quantidade": 2,
+    "datas": [
+      "03/02/2025",
+      "17/11/2025"
+    ],
+    "por_categoria": {
+      "melhoria": 2
+    },
+    "autores": [
+      "Severino Julio da Silva"
+    ],
+    "itens": [
+      {
+        "titulo": "Indicação Nº 024-2025",
+        "data": "03/02/2025",
+        "autor": "Severino Julio da Silva",
+        "categoria": "melhoria",
+        "ementa": "INDICO À Mesa, que se oficie ao Prefeito unicipal, que seja incluído no cronograma de serviços dessa Prefeitura, a realização dos serviços de pavimentação asfáltica da Viela localizada na rua João Martins Filho, localizada na Vila Santa Rosa."
+      },
+      {
+        "titulo": "Indicação Nº 161-2025",
+        "data": "17/11/2025",
+        "autor": "Severino Julio da Silva",
+        "categoria": "melhoria",
+        "ementa": "INDICO, À Mesa, satisfeitas as formalidades regimentais, que se oficie ao Senhor Prefeito Municipal de Pirapozinho, solicitando a realização de serviços de recapeamento asfáltico na Viela localizada na Rua João Martins Filho, na altura do número 30, no bairro Vila Santa Rosa."
+      }
+    ]
+  },
+  {
+    "local": "bairro Vantini",
+    "quantidade": 2,
+    "datas": [
+      "17/02/2025",
+      "23/04/2026"
+    ],
+    "por_categoria": {
+      "melhoria": 2
+    },
+    "autores": [
+      "Marlon Campos De Souza",
+      "Tatiana Rosa Bernardo"
+    ],
+    "itens": [
+      {
+        "titulo": "Indicação Nº 049-2025",
+        "data": "17/02/2025",
+        "autor": "Marlon Campos De Souza",
+        "categoria": "melhoria",
+        "ementa": "INDICO À Mesa, que se oficie ao Prefeito Municipal, cobertura da academia da Saúde, localizado no bairro Vantini, bem como promova a extensão do horário de funcionamento da mesma, por oito horas diárias, designando um educador físico ‘in loco‘, para acompanhamento das atividades."
+      },
+      {
+        "titulo": "Indicação Nº 050-2026",
+        "data": "23/04/2026",
+        "autor": "Tatiana Rosa Bernardo",
+        "categoria": "melhoria",
+        "ementa": "INDICO À Mesa, satisfeitas as formalidades regimentais, que seja oficiado ao Executivo Municipal, para que determine ao setor competente a urgente realização de serviços de poda de árvores localizadas em Áreas de Preservação Permanente (APPs), nos seguintes locais: Bairro Vantini, na Rua Luiz Martin"
+      }
+    ]
+  },
+  {
+    "local": "bairro Noite Negra",
+    "quantidade": 2,
+    "datas": [
+      "05/03/2025",
+      "23/03/2026"
+    ],
+    "por_categoria": {
+      "melhoria": 2
+    },
+    "autores": [
+      "Claudinei Dinello",
+      "Cristiano Oikawa Gregório dos Santos"
+    ],
+    "itens": [
+      {
+        "titulo": "Indicação Nº 062-2025",
+        "data": "05/03/2025",
+        "autor": "Claudinei Dinello",
+        "categoria": "melhoria",
+        "ementa": "INDICO À Mesa, que se oficie o Chefe do Executivo que solicite a Divisão Municipal de meio ambiente a regularização do setor de coleta no bairro Noite Negra no local antes da igreja na curva, onde e depositado em tubos."
+      },
+      {
+        "titulo": "Indicação Nº 043-2026",
+        "data": "23/03/2026",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "categoria": "melhoria",
+        "ementa": "INDICO À Mesa, que seja oficiado ao Prefeito Municipal, solicitando que determine ao setor competente a realização dos serviços de pavimentação asfáltica da Estrada Municipal Manoel Faustino Vasconcelos, localizada no Bairro Noite Negra, neste município."
+      }
+    ]
+  },
+  {
+    "local": "rua Machado de Assis",
+    "quantidade": 2,
+    "datas": [
+      "02/06/2025",
+      "08/04/2025"
+    ],
+    "por_categoria": {
+      "cobranca": 2
+    },
+    "autores": [
+      "Claudinei Dinello",
+      "Tatiana Rosa Bernardo"
+    ],
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 052-2025",
+        "data": "08/04/2025",
+        "autor": "Tatiana Rosa Bernardo",
+        "categoria": "cobranca",
+        "ementa": "REQUEREMOS À Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, após ouvido o Douto Plenário, que se oficie ao Diretor da Divisão Municipal de Trânsito, solicitando que se informe a este Legislativo, sobre a possibilidade da implantação de uma FAIXA ELEVADA DE PEDESTRES, na rua M"
+      },
+      {
+        "titulo": "Requerimento Nº 095-2025",
+        "data": "02/06/2025",
+        "autor": "Claudinei Dinello",
+        "categoria": "cobranca",
+        "ementa": "REQUEREMOS À Mesa, satisfeitas as formalidades regimentais, que se consigne em Ata VOTO DE AGRADECIMENTO ao Deputado Federal Fernando Marangoni, pela destinação de Emenda Parlamentar no valor de R$. 50.000,00 (cinquenta mil reais), para auxilio nos custeios da entidade ASSOCIAÇÃO DO ASILO VICENTINO "
+      }
+    ]
+  },
+  {
+    "local": "bairro Barreirinho",
+    "quantidade": 2,
+    "datas": [
+      "04/05/2026",
+      "05/05/2025"
+    ],
+    "por_categoria": {
+      "cobranca": 2
+    },
+    "autores": [
+      "Claudinei Dinello"
+    ],
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 070-2025",
+        "data": "05/05/2025",
+        "autor": "Claudinei Dinello",
+        "categoria": "cobranca",
+        "ementa": "REQUEREMOS À Mesa satisfeitas as formalidades regimentais, que se oficie o DER - DEPARTAMENTO DE ESTRADAS E RODAGEM — DR 12 — Presidente Prudente, solicitação de estudo de melhorias de acesso, no Km 1+ 950 metros na Rodovia Olímpio Ferreira da Silva, (cruzamento do bairro Barreirinho), implementando"
+      },
+      {
+        "titulo": "Requerimento Nº 066-2026",
+        "data": "04/05/2026",
+        "autor": "Claudinei Dinello",
+        "categoria": "cobranca",
+        "ementa": "REQUEREMOS À Mesa satisfeitas as formalidades regimentais, que se oficie 0 DER - DEPARTAMENTO DE ESTRADAS E RODAGEM — DR 12 — Presidente Prudente, solicitação de estudo de melhorias de acesso KM 1+ 950 mt, SP 272 — Rodovia Olímpio Ferreira da Silva, dispositivo de segurança, perímetro de Pirapozinho"
+      }
+    ]
+  },
+  {
+    "local": "Rua Euclides da Cunha",
+    "quantidade": 2,
+    "datas": [
+      "04/08/2025",
+      "23/03/2026"
+    ],
+    "por_categoria": {
+      "cobranca": 2
+    },
+    "autores": [
+      "Claudinei Dinello",
+      "Fábio Del Monte Sobrinho"
+    ],
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 121-2025",
+        "data": "04/08/2025",
+        "autor": "Claudinei Dinello",
+        "categoria": "cobranca",
+        "ementa": "REQUEREMOS À Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie o Prefeito Municipal, solicitando que se informe a este Legislativo, sobre a possibilidade da edificação de prédio estudo para abrigar as atividades de uma creche no terreno localizado na Rua Euclides d"
+      },
+      {
+        "titulo": "Requerimento Nº 028-2026",
+        "data": "23/03/2026",
+        "autor": "Fábio Del Monte Sobrinho",
+        "categoria": "cobranca",
+        "ementa": "REQUEREMOS A MESA, SATISFEITAS AS FORMALIDADES REGIMENTAIS, QUE SEJA OFICIADO AO SENHOR PRFEITO MUNICIPAL, SOLICITANDO INFORMACOES OFICIAIS E ATUALIZADAS ACERCA DAS UNIDADES BÁSICA DE SAÚDE, LOCALIZADA NA RUA EUCLIDES DA CUNHA, NO RESIDENCIAL RUSTIKA."
+      }
+    ]
+  },
+  {
+    "local": "Jardim Morada do Sol",
+    "quantidade": 2,
+    "datas": [
+      "01/09/2025",
+      "06/04/2026"
+    ],
+    "por_categoria": {
+      "melhoria": 2
+    },
+    "autores": [
+      "Cristiano Oikawa Gregório dos Santos",
+      "Erika Carolina Dias"
+    ],
+    "itens": [
+      {
+        "titulo": "Indicação Nº 133-2025",
+        "data": "01/09/2025",
+        "autor": "Erika Carolina Dias",
+        "categoria": "melhoria",
+        "ementa": "INDICO À Mesa, que seja oficiado ao Municipal, no sentido da inclusão no cronograma de recuperação de vias desta administração, a realização dos serviços de recapeamento asfáltico na Avenida Pedro Casseze, no Residencial Natal Marafon, bem como na rua José Domingos, no Jardim Morada do Sol."
+      },
+      {
+        "titulo": "Indicação Nº 051-2026",
+        "data": "06/04/2026",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "categoria": "melhoria",
+        "ementa": "INDICO À Mesa, que se oficie ao Senhor Prefeito licitando a implantação, em caráter de urgência, de cobertura tipo toldo efronte ao prédio da Unidade do Programa de Saúde da Família, loc lizada no Jardim Morada do Sol"
+      }
+    ]
+  },
+  {
+    "local": "Rua Atílio Cavali",
+    "quantidade": 2,
+    "datas": [
+      "22/09/2025",
+      "24/02/2026"
+    ],
+    "por_categoria": {
+      "melhoria": 2
+    },
+    "autores": [
+      "Cristiano Oikawa Gregório dos Santos"
+    ],
+    "itens": [
+      {
+        "titulo": "Indicação Nº 138-2025",
+        "data": "22/09/2025",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "categoria": "melhoria",
+        "ementa": "INDICO À Mesa, que seja oficiado ao Excelentíssimo Prefeito Municipal, para que determine ao setor competente a instalação de uma lombada (tartaruga) na Rua Atílio Cavali, no 460."
+      },
+      {
+        "titulo": "Indicação Nº 021-2026",
+        "data": "24/02/2026",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "categoria": "melhoria",
+        "ementa": "INDICO À Mesa, que seja oficiado ao Prefeito Municipal, para que determine ao setor competente a instalação de uma lombada (tartaruga) na Rua Atílio Cavali, no 460."
+      }
+    ]
+  },
+  {
+    "local": "Rua Maria das Dores Silveira",
+    "quantidade": 2,
+    "datas": [
+      "03/08/2026",
+      "20/10/2025"
+    ],
+    "por_categoria": {
+      "melhoria": 2
+    },
+    "autores": [
+      "Severino Julio da Silva",
+      "Tatiana Rosa Bernardo"
+    ],
+    "itens": [
+      {
+        "titulo": "Indicação Nº 158-2025",
+        "data": "20/10/2025",
+        "autor": "Severino Julio da Silva",
+        "categoria": "melhoria",
+        "ementa": "INDICO À Mesa, que se oficie ao Senhor Prefeito u • ipal que determine ao setor competente a implantação urgente de luminária em poste localizado na Rua Maria das Dores Silveira, Bairro Panorama, neste Município."
+      },
+      {
+        "titulo": "Indicação Nº 106-2026",
+        "data": "03/08/2026",
+        "autor": "Tatiana Rosa Bernardo",
+        "categoria": "melhoria",
+        "ementa": "INDICO À Mesa, na forma regimental, que seja Prefeito Municipal, solicitando a implantação elou reforço da iluminação pública na Rua Maria das Dores Silveira, no Jardim Panorama, visando proporcionar mais segurança e melhores condições de mobilidade aos moradores e demais usuários da via."
+      }
+    ]
+  },
+  {
+    "local": "Rua Orestes Magro",
+    "quantidade": 2,
+    "datas": [
+      "08/09/2026",
+      "23/02/2026"
+    ],
+    "por_categoria": {
+      "melhoria": 2
+    },
+    "autores": [
+      "Cristiano Oikawa Gregório dos Santos"
+    ],
+    "itens": [
+      {
+        "titulo": "Indicação Nº 020-2026",
+        "data": "23/02/2026",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "categoria": "melhoria",
+        "ementa": "INDICO À Mesa, que se oficie ao Prefeito Municipal, solicitando seja realizada a instalação de uma lombada (quebra-molas) na Rua Orestes Magro, no 81, nas proximidades do frigorífico Navi Carnes."
+      },
+      {
+        "titulo": "Indicação Nº 116-2026",
+        "data": "08/09/2026",
+        "autor": "Cristiano Oikawa Gregório dos Santos",
+        "categoria": "melhoria",
+        "ementa": "INDICO À Mesa, satisfeitas as formalidades regimentais, que se oficie ao Executivo Municipal, para que, por intermédio do setor competente, seja estudada a possibilidade de implantação de uma lombada (tartaruga) na Rua Orestes Magro, nas proximidades do frigorífico."
+      }
+    ]
+  },
+  {
+    "local": "Rodovia Assis Chateaubriand",
+    "quantidade": 2,
+    "datas": [
+      "01/06/2026",
+      "23/03/2026"
+    ],
+    "por_categoria": {
+      "melhoria": 2
+    },
+    "autores": [
+      "Claudinei Dinello",
+      "Erika Carolina Dias"
+    ],
+    "itens": [
+      {
+        "titulo": "Indicação Nº 044-2026",
+        "data": "23/03/2026",
+        "autor": "Erika Carolina Dias",
+        "categoria": "melhoria",
+        "ementa": "INDICO À Mesa, na forma regimental, que se oficie ao Senhor Prefeito Municipal, solicitando que determine ao setor competente desta municipalidade a realização dos serviços de recuperação e manutenção da Estrada Municipal, que cruza com a Rodovia Assis Chateaubriand, na altura do km 479, entre nossa"
+      },
+      {
+        "titulo": "Requerimento Nº 073-2026",
+        "data": "01/06/2026",
+        "autor": "Claudinei Dinello",
+        "categoria": "melhoria",
+        "ementa": "REQUEREMOS À Mesa, satisfeitas as formalidades regimentais, que se oficie a Dra. Helena de Souza Aguiar, Diretora Regional do Departamento de Estradas de Rodagem — DR 12, em Presidente Prudente, que determine ao Departamento Técnico deste órgão, que seja realizada visita ao KM 475 — Rodovia Assis Ch"
+      }
+    ]
+  },
+  {
+    "local": "RESIDENCIAL RUSTIKA",
+    "quantidade": 2,
+    "datas": [
+      "22/04/2026",
+      "23/03/2026"
+    ],
+    "por_categoria": {
+      "cobranca": 2
+    },
+    "autores": [
+      "Fábio Del Monte Sobrinho"
+    ],
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 028-2026",
+        "data": "23/03/2026",
+        "autor": "Fábio Del Monte Sobrinho",
+        "categoria": "cobranca",
+        "ementa": "REQUEREMOS A MESA, SATISFEITAS AS FORMALIDADES REGIMENTAIS, QUE SEJA OFICIADO AO SENHOR PRFEITO MUNICIPAL, SOLICITANDO INFORMACOES OFICIAIS E ATUALIZADAS ACERCA DAS UNIDADES BÁSICA DE SAÚDE, LOCALIZADA NA RUA EUCLIDES DA CUNHA, NO RESIDENCIAL RUSTIKA."
+      },
+      {
+        "titulo": "Requerimento Nº 058-2026",
+        "data": "22/04/2026",
+        "autor": "Fábio Del Monte Sobrinho",
+        "categoria": "cobranca",
+        "ementa": "REQUEREMOS À Mesa, satisfeitas as formalidades regimentais, que se oficie ao Senhor Prefeito Municipal, solicitando que informe a este Legislativo o que abaixo se segue: 1. Qual a situação atual da obra de construção da Unidade Básica de Saúde (UBS) do Residencial Rustika; 3. Qual a empresa responsá"
+      }
+    ]
+  },
+  {
+    "local": "Rua Vicente Molina",
+    "quantidade": 2,
+    "datas": [
+      "04/05/2026",
+      "06/04/2026"
+    ],
+    "por_categoria": {
+      "melhoria": 2
+    },
+    "autores": [
+      "Antonio Aparecido Escola junior",
+      "Tatiana Rosa Bernardo"
+    ],
+    "itens": [
+      {
+        "titulo": "Indicação Nº 056-2026",
+        "data": "06/04/2026",
+        "autor": "Tatiana Rosa Bernardo",
+        "categoria": "melhoria",
+        "ementa": "INDICO À Mesa, que se oficie ao Senhor Prefeito Municipal, solicitando que seja incluída no cronograma dessa Municipalidade a realização de recapeamento asfáltico, em caráter de urgência, na Rua Vicente Molina, localizada no Bloco 2 do Conjunto Habitacional Antônio Bento Pimentel."
+      },
+      {
+        "titulo": "Indicação Nº 066-2026",
+        "data": "04/05/2026",
+        "autor": "Antonio Aparecido Escola junior",
+        "categoria": "melhoria",
+        "ementa": "INDICO À Mesa, satisfeitas as formalidades re imentais, que se oficie ao Senhor Prefeito Municipal, solicitando a r lização de serviços de manutenção do piso asfáltico da Rua Vicente Molina, no Conjunto Habitacional Antônio Bento Pimentel, especialmente por meio de operação tapa-buracos."
+      }
+    ]
+  },
+  {
+    "local": "Jardim Panorama",
+    "quantidade": 2,
+    "datas": [
+      "03/08/2026",
+      "22/06/2026"
+    ],
+    "por_categoria": {
+      "melhoria": 2
+    },
+    "autores": [
+      "Fábio Del Monte Sobrinho",
+      "Tatiana Rosa Bernardo"
+    ],
+    "itens": [
+      {
+        "titulo": "Indicação Nº 095-2026",
+        "data": "22/06/2026",
+        "autor": "Fábio Del Monte Sobrinho",
+        "categoria": "melhoria",
+        "ementa": "INDICO À Mesa, que se oficie ao Prefeito u icipal, solicitando providências urgentes visando à melhoria da in aestrutura urbana na Rua Maria das Dores Gonçalves Silveira, n o 205, Jardim Panorama, consistentes em serviços de iluminação pública, limpeza e conservação da via e regularização da coleta "
+      },
+      {
+        "titulo": "Indicação Nº 106-2026",
+        "data": "03/08/2026",
+        "autor": "Tatiana Rosa Bernardo",
+        "categoria": "melhoria",
+        "ementa": "INDICO À Mesa, na forma regimental, que seja Prefeito Municipal, solicitando a implantação elou reforço da iluminação pública na Rua Maria das Dores Silveira, no Jardim Panorama, visando proporcionar mais segurança e melhores condições de mobilidade aos moradores e demais usuários da via."
+      }
+    ]
+  },
+  {
+    "local": "Conjunto Habitacional Jorge Assef",
+    "quantidade": 2,
+    "datas": [
+      "08/09/2026"
+    ],
+    "por_categoria": {
+      "melhoria": 2
+    },
+    "autores": [
+      "Antonio Aparecido Escola junior",
+      "Regina Alves da Silva Caetano"
+    ],
+    "itens": [
+      {
+        "titulo": "Requerimento Nº 106-2026",
+        "data": "08/09/2026",
+        "autor": "Antonio Aparecido Escola junior",
+        "categoria": "melhoria",
+        "ementa": "REQUEREMOS À Mesa, satisfeitas as formalidades regimentais, que se oficie ao Escritório Regional do Departamento de Estradas de Rodagem — DER, em Presidente Prudente, solicitando que seja viabilizada a implantação de um redutor de velocidade na alça do dispositivo Luiz Carlos Brambilla, de acesso à "
+      },
+      {
+        "titulo": "Requerimento Nº 109-2026",
+        "data": "08/09/2026",
+        "autor": "Regina Alves da Silva Caetano",
+        "categoria": "melhoria",
+        "ementa": "REQUEREMOS À Mesa, satisfeitas as formalidades regimentais, que se oficie ao Escritório Regional do Departamento de Estradas de Rodagem — DER, em Presidente Prudente, solicitando que seja viabilizada a implantação de um redutor de velocidade na alça do dispositivo Luiz Carlos Brambilla, de acesso à "
+      }
+    ]
+  }
+]

@@ -68,6 +68,9 @@ PAG = {
     "frequencia": "T0RjPU9UVT1PRGc9T1RZPU9XRT1PR009T1RVPU9HTT1PVEk9T0dNPU9HRT1ZVE09T1RJPVlURT1PVFE9T1RJPU9UVT1ZVEk9WVRVPU9XRT1ZVGc9T1RZPU9UZz1ZVGM9WVRnPQ==",
     "tipos_tramitados": "T1RVPU9HTT1PVE09T1RRPU9UZz1PVGM9T1RrPU9UZz1PVE09T1RBPU9XWT1PV009WVRBPVlUTT1ZVEU9T1RJPU9XVT1PV009WVRjPU9UWT1PVGs9WVRZPVlXRT0=",
     "projetos_tramitacao": "T1RFPU9UVT1PVEk9T0dZPU9HRT1PV0k9T1RZPU9XTT1PV1E9T1dRPU9HTT1PV0U9T1RZPVlUTT1PVEE9T1RRPU9UST1ZVEk9",
+    # página "Projetos em Tramitação" (seletor de ano): slug curto testado
+    # em 2026-12-05 — retorna os anos disponíveis e os projetos de cada ano
+    "em_tramitacao": "T1RFPU9UVT1PVEk9T0dZPU9HRT1PV0k9T1RZPQ==",
 }
 
 
@@ -209,6 +212,27 @@ def documentos(tp, ano):
         if pg >= paginas(html):
             break
         pg += 1
+    return rows
+
+
+def projetos_em_tramitacao(tp):
+    """Projetos em tramitação (todos os anos): tp 1=Projeto de Lei,
+    4=Projeto de Decreto Legislativo. A página é um seletor de ano."""
+    html = get(f"/?pag={PAG['em_tramitacao']}",
+               {"view": "getTPT", "emtramitacao": "em_tramitacao", "tp": tp})
+    anos = sorted(set(re.findall(r"ano=(\d{4})", html)), reverse=True)
+    rows = []
+    for ano in anos:
+        pg = 1
+        while True:
+            h2 = get(f"/?pag={PAG['em_tramitacao']}",
+                     {"view": "getTPT", "emtramitacao": "em_tramitacao",
+                      "tp": tp, "codAutor": "", "ano": ano, "notid": "",
+                      "notIn": "", "tc": "", "tcNot": "", "sit": "", "pg": pg})
+            rows += parse_documentos(h2)
+            if pg >= paginas(h2):
+                break
+            pg += 1
     return rows
 
 

@@ -15,7 +15,12 @@ O que coleta:
     Requerimentos (tp=3) — 2025 e 2026
   - Projetos Tramitados por ano: Projeto de Lei (tp=1) e Projeto de
     Decreto Legislativo (tp=4) — 2025 e 2026
+  - Projetos em Tramitação (todos os anos): PL e PDL
   - Frequência por ano — 2025 e 2026
+
+No final, valida a coleta contra os mínimos conhecidos (2026-12-05) e
+sai com código 1 se estiver incompleta — o robô do GitHub Actions só
+publica se a coleta vier completa.
 
 Uso: python3 -u coleta_completa.py
 Saída: dados/*.json + coleta_completa_resumo.json
@@ -193,11 +198,56 @@ def main():
                 resumo["erros"].append(f"frequencia {ano}: {e!r}")
                 print(f"   ERRO frequência {ano}: {e!r}", flush=True)
 
+    # 6) Projetos em Tramitação (todos os anos) — PL e PDL
+    print("6) projetos em tramitação...", flush=True)
+    for tp, base in ((1, "projetos_em_tramitacao_pl"),
+                     (4, "projetos_em_tramitacao_pdl")):
+        try:
+            rows = s.projetos_em_tramitacao(tp)
+            save_json(f"{OUT}/{base}.json", rows)
+            print(f"   {base}: {len(rows)}", flush=True)
+            resumo.setdefault("projetos_em_tramitacao", {})[base] = len(rows)
+        except Exception as e:
+            resumo["erros"].append(f"em tramitacao tp={tp}: {e!r}")
+            print(f"   ERRO em tramitacao tp={tp}: {e!r}", flush=True)
+
     save_json(os.path.join(os.path.dirname(os.path.abspath(__file__)),
                            "coleta_completa_resumo.json"), resumo)
     print("OK. Erros:", len(resumo["erros"]), flush=True)
     for e in resumo["erros"]:
         print("  -", e, flush=True)
+
+    # Validação: só publica se a coleta estiver completa.
+    minimos = {
+        "vereadores": 11,
+        "listas_gerais/indicacoes_2025": 143,
+        "listas_gerais/indicacoes_2026": 100,
+        "listas_gerais/requerimentos_2025": 189,
+        "listas_gerais/requerimentos_2026": 90,
+        "projetos_tramitados/projetos_lei_tramitados_2025": 16,
+        "projetos_tramitados/projetos_decreto_tramitados_2025": 11,
+        "projetos_em_tramitacao/projetos_em_tramitacao_pl": 20,
+        "frequencia/2025/sessoes": 19,
+        "frequencia/2026/sessoes": 18,
+    }
+
+    def valor(chave):
+        partes = chave.split("/")
+        v = resumo
+        for p in partes:
+            v = v.get(p, {}) if isinstance(v, dict) else {}
+        return v if isinstance(v, int) else 0
+
+    falhas = [f"{k}: {valor(k)} < {m}" for k, m in minimos.items()
+              if valor(k) < m]
+    if resumo["erros"]:
+        falhas.append(f"{len(resumo['erros'])} erro(s) na coleta")
+    if falhas:
+        print("COLETA INCOMPLETA — não publicar:", flush=True)
+        for f in falhas:
+            print("  -", f, flush=True)
+        sys.exit(1)
+    print("Coleta completa e validada.", flush=True)
 
 
 if __name__ == "__main__":

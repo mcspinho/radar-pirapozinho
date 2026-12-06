@@ -43,9 +43,9 @@
       "indicacao": 103
     },
     "Odilo Antônio Da Silva": {
-      "requerimento": 16,
       "indicacao": 21,
-      "leis": 6
+      "leis": 6,
+      "requerimento": 16
     },
     "Regina Alves da Silva Caetano": {
       "requerimento": 2,
@@ -128,9 +128,9 @@
   },
   "projetos_tramitados": {
     "projetos_lei_tramitados_2026": 0,
-    "projetos_lei_tramitados_2025": 16,
     "projetos_decreto_tramitados_2026": 1,
-    "projetos_decreto_tramitados_2025": 11
+    "projetos_decreto_tramitados_2025": 11,
+    "projetos_lei_tramitados_2025": 16
   },
   "frequencia": {
     "2025": {

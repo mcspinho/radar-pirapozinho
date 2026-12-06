@@ -143,7 +143,7 @@ function vereadoresHTML(){
       + (p.bruto_mensal!=null
           ? '<h3>Quanto custa</h3><div class="nums"><span>Subsídio mensal (bruto): <b>'+brl(p.bruto_mensal)+'</b>'+(p.cargo==='Presidente da Câmara'?' (presidente)':'')+'</span>'
           + '<span>Líquido em nov/2026: <b>'+brl(p.liquido_nov_2026)+'</b></span>'
-          + '<span>Total bruto recebido até nov/2026: <b>'+brl(p.total_bruto_acumulado)+'</b> ('+p.meses_em_exercicio+' meses'+(p.faltas_sem_justificativa?'; '+p.faltas_sem_justificativa+' falta(s) sem justificativa, com desconto de 20% por sessão':'')+')</span></div>'
+          + '<span>Total bruto recebido até nov/2026: <b>'+brl(p.total_bruto_acumulado)+'</b> ('+p.meses_em_exercicio+' meses'+(p.faltas_sem_justificativa?'; '+p.faltas_sem_justificativa+' falta(s) sem justificativa em sessão':'')+')</span></div>'
           + (p.observacao?'<p class="meta">'+esc(p.observacao)+'</p>':'')
           : '<p class="meta">Sem dados de remuneração publicados para este vereador.</p>')
       + (v.perfil ? '<p style="margin:8px 0 0">'+link(v.perfil, "Ver a ficha oficial deste vereador na Câmara")+'</p>' : '')
@@ -169,13 +169,16 @@ function custoHTML(){
     h += '<tr><td>'+esc(p.nome)+(p.cargo==='Presidente da Câmara'?' <span class="selo">presidente</span>':'')+'</td><td class="num">'+brl(p.bruto_mensal)+'</td><td class="num">'+brl(p.liquido_nov_2026)+'</td><td class="num">'+brl(p.total_bruto_acumulado)+'</td></tr>';
   }
   h += '</table></div>'
-    + '<p class="meta">Total acumulado = subsídio mensal × meses em exercício, menos 20% por falta sem justificativa (art. 2º da Lei 4.691/2024). É um valor bruto, calculado a partir da lei e da frequência oficial. O líquido acumulado por vereador não é publicado: o Portal da Transparência mostra a folha mês a mês.</p>'
+    + '<p class="meta">Total acumulado = subsídio mensal × meses em exercício. A lei prevê desconto de 20% por falta sem justificativa (art. 2º da Lei 4.691/2024), mas a remuneração paga informada pela Controladoria em 2025 (R$ 804.494,64) é igual ao subsídio cheio de 12 meses, sem abater os descontos — o site mostra o valor cheio e registra as faltas ao lado de cada vereador. O líquido acumulado por vereador não é publicado: o Portal da Transparência mostra a folha mês a mês.</p>'
     + '<p>Em novembro de 2026, os 11 vereadores receberam <b>'+brl(T.folha_mensal_vereadores_bruto_nov_2026)+'</b> brutos e <b>'+brl(T.folha_mensal_vereadores_liquido_nov_2026)+'</b> líquidos, somados.</p>'
     + '<h3>E a Câmara inteira?</h3>'
+    + '<p>Todo mês a Prefeitura repassa à Câmara o duodécimo: <b>'+brl(T.duodecimo_mensal)+'</b> por mês ('+brl(T.duodecimo_2025_total_transferido)+' no ano de 2025). Em 2025 a Câmara devolveu <b>'+brl(T.duodecimo_2025_devolvido)+'</b> que não gastou. De janeiro a agosto de 2026, foram repassados <b>'+brl(T.duodecimo_2026_jan_ago_transferido)+'</b>.</p>'
     + '<div class="nums"><span>Folha de toda a Câmara em nov/2026 ('+T.servidores_camara_nov_2026+' servidores): <b>'+brl(T.folha_total_camara_bruto_nov_2026)+'</b> bruta · <b>'+brl(T.folha_total_camara_liquido_nov_2026)+'</b> líquida</span></div>'
+    + '<p>Despesa total da Câmara em 2025: <b>'+brl(T.despesa_total_camara_2025)+'</b> (90,22% do orçamento de '+brl(3400000)+'), dos quais <b>'+brl(T.folha_camara_2025)+'</b> foram com folha de pagamento. De janeiro a agosto de 2026, a despesa empenhada foi de <b>'+brl(T.despesa_total_camara_jan_ago_2026_empenhada)+'</b> (58,58% do orçamento), com <b>'+brl(T.folha_camara_jan_ago_2026)+'</b> de folha.</p>'
+    + '<p>A remuneração paga aos vereadores foi de <b>'+brl(T.remuneracao_paga_vereadores_2025)+'</b> em 2025 e <b>'+brl(T.remuneracao_paga_vereadores_jan_ago_2026)+'</b> de janeiro a agosto de 2026 — 0,84% e 0,78% da receita do município, respectivamente (o limite da Constituição é 5%).</p>'
     + '<p>Despesa com pessoal da Câmara (servidores, vereadores e inativos), de set/2025 a ago/2026: <b>'+brl(G.despesa_liquida_com_pessoal)+'</b> — 1,87% da receita corrente líquida do município ('+brl(G.receita_corrente_liquida)+'). O limite máximo da lei é 6%.</p>'
-    + '<p>Diárias: a Câmara não trabalha com sistema de diárias. Cota de atividade parlamentar / verba indenizatória: não há neste exercício. Fontes: '+link(D.fontes.subsidio_lei, "Lei 4.691/2024")+' · '+link(D.fontes.subsidio_tabela, "tabela de subsídios da Câmara")+' · '+link(D.fontes.portal_transparencia, "Portal da Transparência — Servidores")+' · '+link(D.fontes.rgf_pessoal, "Relatório de Gestão Fiscal")+' · '+link(D.fontes.diarias_2026, "Diárias 2026")+' · '+link(D.fontes.cota_2026, "Cota/verba 2026")+'.</p>'
-    + '<p class="meta">O que não foi possível levantar: o valor líquido acumulado por vereador no mandato e o duodécimo (repasse da Prefeitura para a Câmara) de 2025 e 2026 — veja os detalhes em “De onde vêm os números”.</p></section>';
+    + '<p>Diárias: a Câmara não trabalha com sistema de diárias. Cota de atividade parlamentar / verba indenizatória: não há neste exercício. Fontes: '+link(D.fontes.subsidio_lei, "Lei 4.691/2024")+' · '+link(D.fontes.subsidio_tabela, "tabela de subsídios da Câmara")+' · '+link(D.fontes.portal_transparencia, "Portal da Transparência — Servidores")+' · '+link(D.fontes.rgf_pessoal, "Relatório de Gestão Fiscal")+' · '+link(D.fontes.controle_interno_2025, "Controle Interno 2025")+' · '+link(D.fontes.controle_interno_2026, "Controle Interno jan–ago/2026")+' · '+link(D.fontes.diarias_2026, "Diárias 2026")+' · '+link(D.fontes.cota_2026, "Cota/verba 2026")+'.</p>'
+    + '<p class="meta">O que não foi possível levantar: o valor líquido acumulado por vereador no mandato e a despesa total da Câmara de setembro a novembro de 2026 — veja os detalhes em “De onde vêm os números”.</p></section>';
   return h;
 }
 
@@ -263,6 +266,7 @@ function fontesHTML(){
     + '<li>'+link(D.fontes.subsidio_lei, "Lei 4.691/2024 — subsídios 2025–2028")+' · '+link(D.fontes.subsidio_tabela, "Tabela de subsídios da Câmara")+'</li>'
     + '<li>'+link(D.fontes.portal_transparencia, "Portal da Transparência — Servidores (folha mensal)")+'</li>'
     + '<li>'+link(D.fontes.rgf_pessoal, "Relatório de Gestão Fiscal — despesa com pessoal")+'</li>'
+    + '<li>'+link(D.fontes.controle_interno_2025, "Relatório de Controle Interno 2025")+' · '+link(D.fontes.controle_interno_2026, "Relatório de Controle Interno jan–ago/2026")+'</li>'
     + '<li>'+link(D.fontes.diarias_2026, "Diárias 2026")+' · '+link(D.fontes.cota_2026, "Cota/verba indenizatória 2026")+'</li></ul>';
   if ((R.nao_encontrado||[]).length){
     h += '<p><b>O que não foi possível levantar:</b></p><ul>';

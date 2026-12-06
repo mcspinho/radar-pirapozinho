@@ -55,13 +55,20 @@ manuais de fim de semana, com até 3 requisições em paralelo) e até
   mão em 05/12/2026: subsídio fixado pela Lei 4.691/2024 (vereador
   R$ 5.966,67; presidente R$ 7.374,52), folha de novembro de 2026 por
   vereador (bruto e líquido, do Portal da Transparência da Câmara),
-  total bruto acumulado de jan/2025 a nov/2026 (R$ 1.534.788,08),
-  despesa com pessoal da Câmara (RGF set/2025–ago/2026:
-  R$ 2.743.247,67), diárias (a Câmara não trabalha com diárias) e cota
-  parlamentar (não há). O robô diário NÃO atualiza este arquivo: o
-  Portal da Transparência só mostra a folha mês a mês, sem exportação
-  automática — para atualizar, baixar o CSV de Servidores do mês novo
-  em http://186.227.40.108:8079/transparencia/ e refazer os totais.
+  total bruto acumulado de jan/2025 a nov/2026 (R$ 1.541.948,06),
+  despesa total da Câmara em 2025 (R$ 3.067.535,34) e de jan a ago/2026
+  (R$ 1.991.793,32 empenhados), duodécimo (R$ 283.333,00/mês; 2025
+  total R$ 3.400.000,00, com devolução de R$ 332.464,66), despesa com
+  pessoal da Câmara (RGF set/2025–ago/2026: R$ 2.743.247,67), diárias
+  (a Câmara não trabalha com diárias) e cota parlamentar (não há).
+  Atenção: a Lei 4.691/2024 prevê 20% de desconto por falta sem
+  justificativa, mas a remuneração paga informada pela Controladoria em
+  2025 (R$ 804.494,64) é igual ao subsídio cheio — por isso o site
+  mostra o valor cheio e registra as faltas. O robô diário NÃO atualiza
+  este arquivo: o Portal da Transparência só mostra a folha mês a mês,
+  sem exportação automática — para atualizar, baixar o CSV de
+  Servidores do mês novo em
+  http://186.227.40.108:8079/transparencia/ e refazer os totais.
 - `dados/` — dados coletados em JSON: vereadores, proposições por
   vereador, indicações, moções e requerimentos por ano (com contagem por
   autor), projetos de lei e de decreto legislativo tramitados e em

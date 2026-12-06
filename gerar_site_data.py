@@ -164,6 +164,8 @@ def main():
             "rgf_pessoal": (remuneracao.get("rgf_pessoal") or {}).get("fonte_url", ""),
             "diarias_2026": (remuneracao.get("diarias") or {}).get("fonte_2026", ""),
             "cota_2026": (remuneracao.get("cota_atividade_parlamentar") or {}).get("fonte_2026", ""),
+            "controle_interno_2025": ((remuneracao.get("despesa_total_camara") or {}).get("fonte_2025_url", "")),
+            "controle_interno_2026": ((remuneracao.get("despesa_total_camara") or {}).get("fonte_2026_url", "")),
         },
         "avisos": [
             "A Câmara não publica o voto nominal de cada vereador no site: o relatório de votação por projeto veio vazio nos testes e a página 'Votações Nominais' só tem 1 arquivo em 2026. Por isso este Radar não mostra 'como votou'.",
@@ -172,7 +174,7 @@ def main():
             "Pedido repetido não prova que a Prefeitura ignorou o pedido.",
             "Falta justificada não é falta: o site distingue 'Falta Justificada' de 'Ausente'.",
             "9 propostas ficaram em 'outros' porque a ementa publicada no site veio vazia ou cortada, sem texto suficiente para classificar.",
-            "O subsídio mensal é fixado em lei: vereador R$ 5.966,67 e presidente da Câmara R$ 7.374,52 (Lei 4.691/2024, em vigor desde 01/01/2025). O valor líquido de novembro de 2026 é o que caiu na conta de cada um, depois de INSS, imposto de renda e descontos pessoais — por isso é diferente de um vereador para outro. O total acumulado é bruto, calculado a partir da lei, dos meses em exercício e do desconto de 20% por falta sem justificativa.",
+            "O subsídio mensal é fixado em lei: vereador R$ 5.966,67 e presidente da Câmara R$ 7.374,52 (Lei 4.691/2024, em vigor desde 01/01/2025). O valor líquido de novembro de 2026 é o que caiu na conta de cada um, depois de INSS, imposto de renda e descontos pessoais — por isso é diferente de um vereador para outro. O total acumulado é bruto, calculado a partir da lei e dos meses em exercício. A lei prevê desconto de 20% por falta sem justificativa, mas a remuneração paga informada pela Controladoria em 2025 (R$ 804.494,64) é igual ao subsídio cheio de 12 meses — o site mostra o valor cheio e registra as faltas.",
             "A Câmara não trabalha com diárias e não tem cota de atividade parlamentar/verba indenizatória, segundo os documentos oficiais de 2025 e 2026.",
             "Severino Julio da Silva foi titular em 2025; Regina Alves da Silva Caetano foi admitida em 09/01/2026, conforme o Portal da Transparência. O painel de frequência registra 1 presença de Severino na sessão de 23/02/2026, sem explicação no site.",
         ],

@@ -11040,7 +11040,7 @@
       "fonte_2026": "https://www.camarapirapozinho.sp.gov.br/financeiro/arquivos/financeiro/1562/Cota-Verba%20Indenizat%C3%B3ria.pdf",
       "valor": "Não há cota para exercício da atividade parlamentar/verba indenizatória neste exercício."
     },
-    "desconto_falta": "20% do subsídio mensal por sessão sem justificativa (art. 2º da Lei 4.691/2024). Falta justificada não tem desconto.",
+    "desconto_falta": "A Lei 4.691/2024 (art. 2º) prevê 20% de desconto no subsídio mensal por sessão sem justificativa (R$ 1.193,33 por falta). Falta justificada não tem desconto. Em 2025 foram 5 faltas sem justificativa (Marlon 3, Erika 1, Severino 1) e em 2026, 1 (Erika, em 06/04/2026). Mas a remuneração paga informada pela Controladoria em 2025 (R$ 804.494,64) é igual ao subsídio cheio de 12 meses, sem abater esses descontos — o site mostra o valor cheio e registra as faltas, sem inventar o desconto.",
     "diarias": {
       "fonte_2025": "https://www.camarapirapozinho.sp.gov.br/financeiro/arquivos/financeiro/1500/DI%C3%81RIAS.pdf",
       "fonte_2026": "https://www.camarapirapozinho.sp.gov.br/financeiro/arquivos/financeiro/1549/Di%C3%A1rias%202026.pdf",
@@ -11058,11 +11058,11 @@
       "vice_presidente": "Marlon Campos De Souza"
     },
     "mesa_diretora_url": "https://www.camarapirapozinho.sp.gov.br/?pag=T0dVPU9EZz1PVFk9T0RZPU9EUT1PR0k9T1RBPU9XST1PR1U9T1dZPU9XRT1PV1k9T0dVPQ==",
-    "metodo_total_acumulado": "Total bruto acumulado = subsídio mensal da Lei 4.691/2024 × meses em exercício (jan/2025–nov/2026), menos 20% do subsídio por cada falta sem justificativa registrada no painel de frequência da Câmara. É um cálculo a partir da lei e da frequência oficial — não é o valor líquido pago, que varia mês a mês com INSS, imposto de renda e descontos pessoais de cada um. O Portal da Transparência só publica a folha mês a mês, sem total acumulado por pessoa.",
+    "metodo_total_acumulado": "Total bruto acumulado = subsídio mensal da Lei 4.691/2024 × meses em exercício (jan/2025–nov/2026). A lei prevê desconto de 20% por sessão sem justificativa (art. 2º), mas os relatórios oficiais de Controle Interno informam a remuneração paga aos vereadores em 2025 (R$ 804.494,64) e de jan a ago/2026 (R$ 536.329,76) — valores iguais ao subsídio cheio, sem abater os descontos. Por isso o site mostra o subsídio cheio e registra as faltas sem justificativa ao lado de cada vereador. O líquido acumulado por vereador não é publicado: o Portal da Transparência mostra a folha mês a mês.",
     "nao_encontrado": [
-      "Valor líquido acumulado por vereador no mandato: o Portal da Transparência publica a folha mês a mês, sem total acumulado por pessoa. Por isso o site mostra o líquido só de novembro de 2026 e o total acumulado em valor bruto, calculado a partir da lei.",
-      "Despesa total da Câmara (tudo, não só pessoal) em 2025 e 2026: o Portal da Transparência da Câmara não devolveu o total de despesas gerais na consulta feita em 05/12/2026, e os relatórios da Controladoria são PDFs escaneados sem texto pesquisável. O que está publicado e conferido é a despesa com pessoal (RGF) e a folha mensal de novembro de 2026.",
-      "Duodécimo (repasse mensal da Prefeitura para a Câmara) de 2025 e 2026: não encontrado um valor publicado para esses anos no site da Câmara. Em 2024 era de R$ 283.333,00 por mês (repasse previsto de R$ 3.400.000,00 no ano), segundo o Relatório de Controle Interno de março de 2024."
+      "Valor líquido acumulado por vereador no mandato: o Portal da Transparência publica a folha mês a mês, sem total acumulado por pessoa. Por isso o site mostra o líquido só de novembro de 2026 e o total acumulado em valor bruto.",
+      "Despesa total da Câmara de setembro a novembro de 2026: o relatório de Controle Interno mais recente cobre até agosto de 2026. A despesa total de 2025 foi R$ 3.067.535,34 e, de janeiro a agosto de 2026, R$ 1.991.793,32 empenhados.",
+      "Se o desconto de 20% por falta sem justificativa foi de fato aplicado na folha de algum vereador: a lei prevê o desconto, mas os totais pagos informados pela Controladoria são iguais ao subsídio cheio. O site mostra o valor cheio e registra as faltas."
     ],
     "por_vereador": [
       {
@@ -11108,7 +11108,7 @@
         "liquido_nov_2026": 3531.06,
         "meses_em_exercicio": 23,
         "nome": "Erika Carolina Dias",
-        "total_bruto_acumulado": 134846.75
+        "total_bruto_acumulado": 137233.41
       },
       {
         "bruto_mensal": 5966.67,
@@ -11135,7 +11135,7 @@
         "liquido_nov_2026": 4957.05,
         "meses_em_exercicio": 23,
         "nome": "Marlon Campos De Souza",
-        "total_bruto_acumulado": 133653.42
+        "total_bruto_acumulado": 137233.41
       },
       {
         "bruto_mensal": 7374.52,
@@ -11173,7 +11173,7 @@
         "meses_em_exercicio": 12,
         "nome": "Severino Julio da Silva",
         "observacao": "Titular em 2025 (jan–dez/2025). Não aparece na folha de novembro de 2026. O painel de frequência registra 1 presença dele na sessão de 23/02/2026, sem explicação no site.",
-        "total_bruto_acumulado": 70406.71
+        "total_bruto_acumulado": 71600.04
       }
     ],
     "presidente_2025_2026": "Odilo Antônio Da Silva",
@@ -11201,9 +11201,50 @@
       "folha_total_camara_bruto_nov_2026": 169425.98,
       "folha_total_camara_liquido_nov_2026": 121113.47,
       "servidores_camara_nov_2026": 21,
-      "total_2025_bruto": 798527.99,
-      "total_2026_jan_nov_bruto": 736260.09,
-      "total_bruto_acumulado_vereadores_jan2025_nov2026": 1534788.08
+      "total_2025_bruto": 804494.64,
+      "total_2026_jan_nov_bruto": 737453.42,
+      "total_bruto_acumulado_vereadores_jan2025_nov2026": 1541948.06,
+      "remuneracao_paga_vereadores_2025": 804494.64,
+      "remuneracao_paga_vereadores_jan_ago_2026": 536329.76,
+      "despesa_total_camara_2025": 3067535.34,
+      "despesa_total_camara_jan_ago_2026_empenhada": 1991793.32,
+      "despesa_total_camara_jan_ago_2026_liquidada": 1964550.31,
+      "despesa_total_camara_jan_ago_2026_paga": 1962465.96,
+      "folha_camara_2025": 2258501.78,
+      "folha_camara_jan_ago_2026": 1503507.64,
+      "duodecimo_mensal": 283333.0,
+      "duodecimo_2025_total_transferido": 3400000.0,
+      "duodecimo_2025_devolvido": 332464.66,
+      "duodecimo_2026_jan_ago_transferido": 2266664.0
+    },
+    "despesa_total_camara": {
+      "fonte_2025": "Relatório de Controle Interno — janeiro a dezembro/2025 (3º Quadrimestre 2025), Câmara Municipal de Pirapozinho",
+      "fonte_2025_url": "https://www.camarapirapozinho.sp.gov.br/financeiro/arquivos/financeiro/1495/Relat%C3%B3rio%203%C2%BA%20Quadrimestre%202025.pdf",
+      "fonte_2026": "Relatório de Controle Interno — janeiro a agosto/2026 (2º Quadrimestre 2026), Câmara Municipal de Pirapozinho",
+      "fonte_2026_url": "https://www.camarapirapozinho.sp.gov.br/financeiro/arquivos/financeiro/1553/Relat%C3%B3rio%202%C2%BA%20Quadrimestre.pdf",
+      "orcado_anual": 3400000.0,
+      "despesa_total_2025": 3067535.34,
+      "despesa_total_2025_percentual_orcado": 90.22,
+      "despesa_total_2025_percentual_receita": 3.21,
+      "folha_2025": 2258501.78,
+      "folha_2025_percentual_receita_legislativa": 66.42,
+      "empenhada_jan_ago_2026": 1991793.32,
+      "empenhada_jan_ago_2026_percentual": 58.58,
+      "liquidada_jan_ago_2026": 1964550.31,
+      "paga_jan_ago_2026": 1962465.96,
+      "paga_jan_ago_2026_percentual": 57.72,
+      "folha_jan_ago_2026": 1503507.64,
+      "folha_jan_ago_2026_percentual_receita_legislativa": 66.33
+    },
+    "duodecimo": {
+      "mensal_previsto": 283333.33,
+      "mensal_transferido": 283333.0,
+      "total_previsto_anual": 3400000.0,
+      "transferido_2025": 3400000.0,
+      "devolvido_2025": 332464.66,
+      "transferido_jan_ago_2026": 2266664.0,
+      "fonte_2025_url": "https://www.camarapirapozinho.sp.gov.br/financeiro/arquivos/financeiro/1495/Relat%C3%B3rio%203%C2%BA%20Quadrimestre%202025.pdf",
+      "fonte_2026_url": "https://www.camarapirapozinho.sp.gov.br/financeiro/arquivos/financeiro/1553/Relat%C3%B3rio%202%C2%BA%20Quadrimestre.pdf"
     }
   },
   "fontes": {
@@ -11219,7 +11260,9 @@
     "portal_transparencia": "http://186.227.40.108:8079/transparencia/",
     "rgf_pessoal": "https://www.camarapirapozinho.sp.gov.br/financeiro/arquivos/financeiro/1553/RGF%20C%C3%A2mara%20agosto-2026.pdf",
     "diarias_2026": "https://www.camarapirapozinho.sp.gov.br/financeiro/arquivos/financeiro/1549/Di%C3%A1rias%202026.pdf",
-    "cota_2026": "https://www.camarapirapozinho.sp.gov.br/financeiro/arquivos/financeiro/1562/Cota-Verba%20Indenizat%C3%B3ria.pdf"
+    "cota_2026": "https://www.camarapirapozinho.sp.gov.br/financeiro/arquivos/financeiro/1562/Cota-Verba%20Indenizat%C3%B3ria.pdf",
+    "controle_interno_2025": "https://www.camarapirapozinho.sp.gov.br/financeiro/arquivos/financeiro/1495/Relat%C3%B3rio%203%C2%BA%20Quadrimestre%202025.pdf",
+    "controle_interno_2026": "https://www.camarapirapozinho.sp.gov.br/financeiro/arquivos/financeiro/1553/Relat%C3%B3rio%202%C2%BA%20Quadrimestre.pdf"
   },
   "avisos": [
     "A Câmara não publica o voto nominal de cada vereador no site: o relatório de votação por projeto veio vazio nos testes e a página 'Votações Nominais' só tem 1 arquivo em 2026. Por isso este Radar não mostra 'como votou'.",
@@ -11228,7 +11271,7 @@
     "Pedido repetido não prova que a Prefeitura ignorou o pedido.",
     "Falta justificada não é falta: o site distingue 'Falta Justificada' de 'Ausente'.",
     "9 propostas ficaram em 'outros' porque a ementa publicada no site veio vazia ou cortada, sem texto suficiente para classificar.",
-    "O subsídio mensal é fixado em lei: vereador R$ 5.966,67 e presidente da Câmara R$ 7.374,52 (Lei 4.691/2024, em vigor desde 01/01/2025). O valor líquido de novembro de 2026 é o que caiu na conta de cada um, depois de INSS, imposto de renda e descontos pessoais — por isso é diferente de um vereador para outro. O total acumulado é bruto, calculado a partir da lei, dos meses em exercício e do desconto de 20% por falta sem justificativa.",
+    "O subsídio mensal é fixado em lei: vereador R$ 5.966,67 e presidente da Câmara R$ 7.374,52 (Lei 4.691/2024, em vigor desde 01/01/2025). O valor líquido de novembro de 2026 é o que caiu na conta de cada um, depois de INSS, imposto de renda e descontos pessoais — por isso é diferente de um vereador para outro. O total acumulado é bruto, calculado a partir da lei e dos meses em exercício. A lei prevê desconto de 20% por falta sem justificativa, mas a remuneração paga informada pela Controladoria em 2025 (R$ 804.494,64) é igual ao subsídio cheio de 12 meses — o site mostra o valor cheio e registra as faltas.",
     "A Câmara não trabalha com diárias e não tem cota de atividade parlamentar/verba indenizatória, segundo os documentos oficiais de 2025 e 2026.",
     "Severino Julio da Silva foi titular em 2025; Regina Alves da Silva Caetano foi admitida em 09/01/2026, conforme o Portal da Transparência. O painel de frequência registra 1 presença de Severino na sessão de 23/02/2026, sem explicação no site."
   ]

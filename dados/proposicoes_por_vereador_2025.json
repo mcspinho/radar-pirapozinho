@@ -1020,6 +1020,36 @@
         "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que seja elaborado e encaminhado nesta Casa de Leis, projeto de lei, alterando o Estatuto do Servidor Municipal, de forma que todos os servidores municipais, possam usufruir do benefício do abono de falta, decorrente do aniversário."
       }
     ],
+    "leis": [
+      {
+        "titulo": "Lei Ordinária Nº 4781",
+        "data": "14/11/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: A INSTITUIÃ‡ÃƒO DO PROGRAMA DE PREVENÃ‡ÃƒO E COMBATE AO CÃ‚NCER DE MAMA VOLTADO Ã€S SERVIDORAS PÃšBLICAS MUNICIPAIS, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VERª. DULCEMARA LÃšCIO)."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 012/25",
+        "data": "25/11/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: CONCEDE TÃ�TULO DE HONRA AO MÃ‰RITO, AO SENHOR MARCOS FERREIRA, NA FORMA QUE ESPECIFICA, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. DULCEMARA LÃšCIO)."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 011/25",
+        "data": "10/11/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: CONCEDE O TÃ�TULO DE HONRA AO MÃ‰RITO AO ILUSTRÃ�SSIMO SENHOR INÃ�CIO LONCHIATTI, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VERª. DULCEMARA LÃšCIO)."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 007/25",
+        "data": "08/08/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: CONCEDE MEDALHA DE MÃ‰RITO, AO SENHOR MARCOS FERREIRA, NA FORMA QUE ESPECIFICA, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. DULCEMARA LÃšCIO)"
+      }
+    ],
     "requerimento": [
       {
         "titulo": "Requerimento Nº 207-2025",
@@ -1083,36 +1113,6 @@
         "situacao": "APROVADO",
         "autor": "Dulcemara Lúcio",
         "ementa": "CONSIDERANDO que, diante da reação popular, em face do abrupto aumento dos valores tributários insertos nos carnês encaminhados aos contribuintes, necessário se faz a reavaliação dos critérios que embasaram os cálculos ora vergastados, por nossa população:"
-      }
-    ],
-    "leis": [
-      {
-        "titulo": "Lei Ordinária Nº 4781",
-        "data": "14/11/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: A INSTITUIÃ‡ÃƒO DO PROGRAMA DE PREVENÃ‡ÃƒO E COMBATE AO CÃ‚NCER DE MAMA VOLTADO Ã€S SERVIDORAS PÃšBLICAS MUNICIPAIS, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VERª. DULCEMARA LÃšCIO)."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 012/25",
-        "data": "25/11/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: CONCEDE TÃ�TULO DE HONRA AO MÃ‰RITO, AO SENHOR MARCOS FERREIRA, NA FORMA QUE ESPECIFICA, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. DULCEMARA LÃšCIO)."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 011/25",
-        "data": "10/11/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: CONCEDE O TÃ�TULO DE HONRA AO MÃ‰RITO AO ILUSTRÃ�SSIMO SENHOR INÃ�CIO LONCHIATTI, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VERª. DULCEMARA LÃšCIO)."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 007/25",
-        "data": "08/08/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: CONCEDE MEDALHA DE MÃ‰RITO, AO SENHOR MARCOS FERREIRA, NA FORMA QUE ESPECIFICA, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. DULCEMARA LÃšCIO)"
       }
     ]
   },
@@ -2219,6 +2219,29 @@
     ]
   },
   "Odilo Antônio Da Silva": {
+    "requerimento": [
+      {
+        "titulo": "Requerimento Nº 078-2025",
+        "data": "05/05/2025",
+        "situacao": "APROVADO",
+        "autor": "Odilo Antônio Da Silva",
+        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades imentais em caráter de urgência, que se oficie ao Prefeito Municipal, solicitando que seja editado Ato Administrativo, tendo por objeto a imediata suspensão dos recebimentos, por parte do erário público, de pagamentos referentes ao IPT U, relativo ao presente exercício."
+      },
+      {
+        "titulo": "Requerimento Nº 073-2025",
+        "data": "05/05/2025",
+        "situacao": "APROVADO",
+        "autor": "Odilo Antônio Da Silva",
+        "ementa": "CONSIDERANDO que, diante da reação popular, em face do abrupto aumento dos valores tributários insertos nos carnês encaminhados aos contribuintes, necessário se faz a reavaliação dos critérios que embasaram os cálculos ora vergastados, por nossa população:"
+      },
+      {
+        "titulo": "Requerimento Nº 051-2025",
+        "data": "08/04/2025",
+        "situacao": "APROVADO",
+        "autor": "Odilo Antônio Da Silva",
+        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie ao Prefeito Municipal, solicitando que se informe a esta Casa Legislativa, sobre eventuais gestões administrativas, tendo por objeto, a viabilização de recursos, com vistas a construção de ponte de concreto sobre o rio Pirapó, na estrada municipal (estrada do Clube dos 30)) que demanda ao Bairro Lusitana."
+      }
+    ],
     "indicacao": [
       {
         "titulo": "Indicação Nº 124-2025",
@@ -2242,29 +2265,6 @@
         "situacao": "",
         "autor": "",
         "ementa": "DISPÃ•E SOBRE: DENOMINA DISPOSITIVO LOCALIZADO NA ESTRADA MUNICIPAL, PZH-159, NO MUNICÃ�PIO DE PIRAPOZINHO-SP, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. ODILO ANTONIO DA SILVA)."
-      }
-    ],
-    "requerimento": [
-      {
-        "titulo": "Requerimento Nº 078-2025",
-        "data": "05/05/2025",
-        "situacao": "APROVADO",
-        "autor": "Odilo Antônio Da Silva",
-        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades imentais em caráter de urgência, que se oficie ao Prefeito Municipal, solicitando que seja editado Ato Administrativo, tendo por objeto a imediata suspensão dos recebimentos, por parte do erário público, de pagamentos referentes ao IPT U, relativo ao presente exercício."
-      },
-      {
-        "titulo": "Requerimento Nº 073-2025",
-        "data": "05/05/2025",
-        "situacao": "APROVADO",
-        "autor": "Odilo Antônio Da Silva",
-        "ementa": "CONSIDERANDO que, diante da reação popular, em face do abrupto aumento dos valores tributários insertos nos carnês encaminhados aos contribuintes, necessário se faz a reavaliação dos critérios que embasaram os cálculos ora vergastados, por nossa população:"
-      },
-      {
-        "titulo": "Requerimento Nº 051-2025",
-        "data": "08/04/2025",
-        "situacao": "APROVADO",
-        "autor": "Odilo Antônio Da Silva",
-        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie ao Prefeito Municipal, solicitando que se informe a esta Casa Legislativa, sobre eventuais gestões administrativas, tendo por objeto, a viabilização de recursos, com vistas a construção de ponte de concreto sobre o rio Pirapó, na estrada municipal (estrada do Clube dos 30)) que demanda ao Bairro Lusitana."
       }
     ]
   },

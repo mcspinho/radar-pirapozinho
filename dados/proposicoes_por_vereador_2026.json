@@ -584,6 +584,22 @@
         "ementa": "Indico Ã mesa, que se oficie ao Prefeito Municipal, que avalie a possibilidade de adequação da legislação municipal referente ás faltas abonadas do servidor público municipal, de modo a equiparar o direito atualmente conferido aos servidores municipais aquele assegurado aos servidores públicos do Estado de São Paulo."
       }
     ],
+    "leis": [
+      {
+        "titulo": "Decreto Legislativo Nº 002/26",
+        "data": "30/03/2026",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: CONCEDE HONRARIA MUNICIPAL NA FORMA QUE ESPECIFICA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 001/26",
+        "data": "26/02/2026",
+        "situacao": "",
+        "autor": "",
+        "ementa": "CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO EXCELENTÃ�SSIMO SENHOR GUILHERME PIAI SILVA FILIZZOLA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      }
+    ],
     "requerimento": [
       {
         "titulo": "Requerimento Nº 88-2026",
@@ -612,22 +628,6 @@
         "situacao": "APROVADO",
         "autor": "Dulcemara Lúcio",
         "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, ouvido o Douto Plenário, em caráter de urgência, que seja o Ã empresa TecBan â€” Tecnologia Bancária SIA, responsável pela rede Banc024Horas, solicitando que informe a esta Casa de Leis acerca da viabilidade de reativação do terminal de autoatendimento Banc024Horas, anteriormente instalado no recinto do estacionamento do Supermercado Avenida, no município de Pirapozinho/SP."
-      }
-    ],
-    "leis": [
-      {
-        "titulo": "Decreto Legislativo Nº 002/26",
-        "data": "30/03/2026",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: CONCEDE HONRARIA MUNICIPAL NA FORMA QUE ESPECIFICA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 001/26",
-        "data": "26/02/2026",
-        "situacao": "",
-        "autor": "",
-        "ementa": "CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO EXCELENTÃ�SSIMO SENHOR GUILHERME PIAI SILVA FILIZZOLA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
       }
     ]
   },
@@ -1256,9 +1256,9 @@
     ]
   },
   "Odilo Antônio Da Silva": {
+    "requerimento": [],
     "indicacao": [],
-    "leis": [],
-    "requerimento": []
+    "leis": []
   },
   "Regina Alves da Silva Caetano": {
     "requerimento": [

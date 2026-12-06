@@ -10,6 +10,13 @@ O site público do Radar é gerado a partir dos dados deste repositório
 (`index.html` + `dados/site_data.json`) e publicado pelo GitHub Pages.
 Endereço: **https://mcspinho.github.io/radar-pirapozinho/**
 
+O site é compacto e dinâmico: atalhos no topo (bairro, vereadores,
+custo, presença, propostas, repetidos, fontes), busca por bairro logo
+no começo, fichas de vereadores que abrem e fecham, com busca por nome,
+filtro por partido e ordenação. Modelo de apresentação: Radar PTlândia
+(radarptlandia.org) — só a forma de apresentar; textos, nomes e dados
+são todos de Pirapozinho.
+
 Todo dia de madrugada um robô do GitHub Actions roda o scraper, classifica
 as propostas e republica o site — mas só publica se a coleta vier completa
 (`.github/workflows/atualizar.yml`). Se a coleta vier incompleta, a última
@@ -42,7 +49,19 @@ manuais de fim de semana, com até 3 requisições em paralelo) e até
   `dados/classificacao_2025_2026.json`, `dados/pedidos_repetidos.json`,
   `dados/busca_bairros.json`
 - `gerar_site_data.py` — junta tudo em `dados/site_data.json`, o arquivo
-  que o site lê.
+  que o site lê. Inclui `dados/remuneracao.json` (subsídio, folha e
+  totais de custo).
+- `dados/remuneracao.json` — remuneração dos vereadores, levantada à
+  mão em 05/12/2026: subsídio fixado pela Lei 4.691/2024 (vereador
+  R$ 5.966,67; presidente R$ 7.374,52), folha de novembro de 2026 por
+  vereador (bruto e líquido, do Portal da Transparência da Câmara),
+  total bruto acumulado de jan/2025 a nov/2026 (R$ 1.534.788,08),
+  despesa com pessoal da Câmara (RGF set/2025–ago/2026:
+  R$ 2.743.247,67), diárias (a Câmara não trabalha com diárias) e cota
+  parlamentar (não há). O robô diário NÃO atualiza este arquivo: o
+  Portal da Transparência só mostra a folha mês a mês, sem exportação
+  automática — para atualizar, baixar o CSV de Servidores do mês novo
+  em http://186.227.40.108:8079/transparencia/ e refazer os totais.
 - `dados/` — dados coletados em JSON: vereadores, proposições por
   vereador, indicações, moções e requerimentos por ano (com contagem por
   autor), projetos de lei e de decreto legislativo tramitados e em

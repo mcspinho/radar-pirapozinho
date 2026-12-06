@@ -11034,13 +11034,192 @@
       ]
     }
   ],
+  "remuneracao": {
+    "cota_atividade_parlamentar": {
+      "fonte_2025": "https://www.camarapirapozinho.sp.gov.br/financeiro/arquivos/financeiro/1529/COTA%20ATIVIDADE%20PARLAMENTAR.pdf",
+      "fonte_2026": "https://www.camarapirapozinho.sp.gov.br/financeiro/arquivos/financeiro/1562/Cota-Verba%20Indenizat%C3%B3ria.pdf",
+      "valor": "Não há cota para exercício da atividade parlamentar/verba indenizatória neste exercício."
+    },
+    "desconto_falta": "20% do subsídio mensal por sessão sem justificativa (art. 2º da Lei 4.691/2024). Falta justificada não tem desconto.",
+    "diarias": {
+      "fonte_2025": "https://www.camarapirapozinho.sp.gov.br/financeiro/arquivos/financeiro/1500/DI%C3%81RIAS.pdf",
+      "fonte_2026": "https://www.camarapirapozinho.sp.gov.br/financeiro/arquivos/financeiro/1549/Di%C3%A1rias%202026.pdf",
+      "valor": "Este órgão não trabalha com sistema de diárias."
+    },
+    "folha_fonte": "Portal da Transparência da Câmara Municipal de Pirapozinho-SP (SCPI Transparência) — Servidores — Folha Mensal — Novembro de 2026, exportação CSV em 05/12/2026",
+    "folha_fonte_url": "http://186.227.40.108:8079/transparencia/",
+    "folha_referencia": "novembro de 2026",
+    "lei": "Lei Municipal nº 4.691, de 06/05/2024 (Diário Oficial do Município, ed. 752, 07/05/2024), com efeitos a partir de 01/01/2025, para a 19ª Legislatura (2025–2028)",
+    "lei_url": "https://dosp.com.br/exibe_do.php?i=NDkyMTg5",
+    "mesa_diretora": {
+      "presidente": "Odilo Antônio Da Silva",
+      "primeira_secretaria": "Tatiana Rosa Bernardo",
+      "segunda_secretaria": "Dulcemara Lúcio",
+      "vice_presidente": "Marlon Campos De Souza"
+    },
+    "mesa_diretora_url": "https://www.camarapirapozinho.sp.gov.br/?pag=T0dVPU9EZz1PVFk9T0RZPU9EUT1PR0k9T1RBPU9XST1PR1U9T1dZPU9XRT1PV1k9T0dVPQ==",
+    "metodo_total_acumulado": "Total bruto acumulado = subsídio mensal da Lei 4.691/2024 × meses em exercício (jan/2025–nov/2026), menos 20% do subsídio por cada falta sem justificativa registrada no painel de frequência da Câmara. É um cálculo a partir da lei e da frequência oficial — não é o valor líquido pago, que varia mês a mês com INSS, imposto de renda e descontos pessoais de cada um. O Portal da Transparência só publica a folha mês a mês, sem total acumulado por pessoa.",
+    "nao_encontrado": [
+      "Valor líquido acumulado por vereador no mandato: o Portal da Transparência publica a folha mês a mês, sem total acumulado por pessoa. Por isso o site mostra o líquido só de novembro de 2026 e o total acumulado em valor bruto, calculado a partir da lei.",
+      "Despesa total da Câmara (tudo, não só pessoal) em 2025 e 2026: o Portal da Transparência da Câmara não devolveu o total de despesas gerais na consulta feita em 05/12/2026, e os relatórios da Controladoria são PDFs escaneados sem texto pesquisável. O que está publicado e conferido é a despesa com pessoal (RGF) e a folha mensal de novembro de 2026.",
+      "Duodécimo (repasse mensal da Prefeitura para a Câmara) de 2025 e 2026: não encontrado um valor publicado para esses anos no site da Câmara. Em 2024 era de R$ 283.333,00 por mês (repasse previsto de R$ 3.400.000,00 no ano), segundo o Relatório de Controle Interno de março de 2024."
+    ],
+    "por_vereador": [
+      {
+        "bruto_mensal": 5966.67,
+        "cargo": "Vereador",
+        "faltas_sem_justificativa": 0,
+        "liquido_nov_2026": 3533.05,
+        "meses_em_exercicio": 23,
+        "nome": "Antonio Aparecido Escola junior",
+        "total_bruto_acumulado": 137233.41
+      },
+      {
+        "bruto_mensal": 5966.67,
+        "cargo": "Vereador",
+        "faltas_sem_justificativa": 0,
+        "liquido_nov_2026": 4957.05,
+        "meses_em_exercicio": 23,
+        "nome": "Claudinei Dinello",
+        "total_bruto_acumulado": 137233.41
+      },
+      {
+        "bruto_mensal": 5966.67,
+        "cargo": "Vereador",
+        "faltas_sem_justificativa": 0,
+        "liquido_nov_2026": 4957.05,
+        "meses_em_exercicio": 23,
+        "nome": "Cristiano Oikawa Gregório dos Santos",
+        "total_bruto_acumulado": 137233.41
+      },
+      {
+        "bruto_mensal": 5966.67,
+        "cargo": "Vereadora",
+        "faltas_sem_justificativa": 0,
+        "liquido_nov_2026": 3418.4,
+        "meses_em_exercicio": 23,
+        "nome": "Dulcemara Lúcio",
+        "total_bruto_acumulado": 137233.41
+      },
+      {
+        "bruto_mensal": 5966.67,
+        "cargo": "Vereadora",
+        "faltas_sem_justificativa": 2,
+        "liquido_nov_2026": 3531.06,
+        "meses_em_exercicio": 23,
+        "nome": "Erika Carolina Dias",
+        "total_bruto_acumulado": 134846.75
+      },
+      {
+        "bruto_mensal": 5966.67,
+        "cargo": "Vereador",
+        "faltas_sem_justificativa": 0,
+        "liquido_nov_2026": 4862.89,
+        "meses_em_exercicio": 23,
+        "nome": "Fábio Del Monte Sobrinho",
+        "total_bruto_acumulado": 137233.41
+      },
+      {
+        "bruto_mensal": 5966.67,
+        "cargo": "Vereador",
+        "faltas_sem_justificativa": 0,
+        "liquido_nov_2026": 5585.74,
+        "meses_em_exercicio": 23,
+        "nome": "Lucas Fernando Vitale",
+        "total_bruto_acumulado": 137233.41
+      },
+      {
+        "bruto_mensal": 5966.67,
+        "cargo": "Vereador",
+        "faltas_sem_justificativa": 3,
+        "liquido_nov_2026": 4957.05,
+        "meses_em_exercicio": 23,
+        "nome": "Marlon Campos De Souza",
+        "total_bruto_acumulado": 133653.42
+      },
+      {
+        "bruto_mensal": 7374.52,
+        "cargo": "Presidente da Câmara",
+        "faltas_sem_justificativa": 0,
+        "liquido_nov_2026": 6422.24,
+        "meses_em_exercicio": 23,
+        "nome": "Odilo Antônio Da Silva",
+        "total_bruto_acumulado": 169613.96
+      },
+      {
+        "bruto_mensal": 5966.67,
+        "cargo": "Vereadora (suplente)",
+        "faltas_sem_justificativa": 0,
+        "liquido_nov_2026": 3469.95,
+        "meses_em_exercicio": 11,
+        "nome": "Regina Alves da Silva Caetano",
+        "observacao": "Admissão em 09/01/2026, conforme o Portal da Transparência. Assumiu a cadeira de Severino Julio da Silva.",
+        "total_bruto_acumulado": 65633.37
+      },
+      {
+        "bruto_mensal": 5966.67,
+        "cargo": "Vereadora",
+        "faltas_sem_justificativa": 0,
+        "liquido_nov_2026": 3481.24,
+        "meses_em_exercicio": 23,
+        "nome": "Tatiana Rosa Bernardo",
+        "total_bruto_acumulado": 137233.41
+      },
+      {
+        "bruto_mensal": 5966.67,
+        "cargo": "Vereador (titular em 2025)",
+        "faltas_sem_justificativa": 1,
+        "liquido_nov_2026": null,
+        "meses_em_exercicio": 12,
+        "nome": "Severino Julio da Silva",
+        "observacao": "Titular em 2025 (jan–dez/2025). Não aparece na folha de novembro de 2026. O painel de frequência registra 1 presença dele na sessão de 23/02/2026, sem explicação no site.",
+        "total_bruto_acumulado": 70406.71
+      }
+    ],
+    "presidente_2025_2026": "Odilo Antônio Da Silva",
+    "rgf_pessoal": {
+      "despesa_bruta_com_pessoal": 2743247.67,
+      "despesa_liquida_com_pessoal": 2743247.67,
+      "despesa_total_com_pessoal_percentual_rcl": 1.87,
+      "fonte": "Relatório de Gestão Fiscal — Anexo 1 (LRF, art. 55, inciso I, alínea 'a'), Demonstrativo da Despesa com Pessoal — Poder Legislativo, Câmara Municipal de Pirapozinho, Diário Oficial do Município, 24/09/2026, Edição nº 1299, p. 35",
+      "fonte_url": "https://www.camarapirapozinho.sp.gov.br/financeiro/arquivos/financeiro/1553/RGF%20C%C3%A2mara%20agosto-2026.pdf",
+      "limite_maximo_6_porcento": 8779803.63,
+      "periodo": "setembro de 2025 a agosto de 2026 (últimos 12 meses)",
+      "pessoal_ativo": 2565556.08,
+      "pessoal_inativo_pensionistas": 177691.59,
+      "receita_corrente_liquida": 146330060.46
+    },
+    "subsidio_mensal_bruto": {
+      "presidente_da_camara": 7374.52,
+      "vereador": 5966.67
+    },
+    "subsidio_pdf_2025": "https://www.camarapirapozinho.sp.gov.br/financeiro/arquivos/financeiro/1536/Subs%C3%ADdio%202025-2028.pdf",
+    "subsidio_pdf_2026": "https://www.camarapirapozinho.sp.gov.br/financeiro/arquivos/financeiro/1561/Subs%C3%ADdio.pdf",
+    "totais": {
+      "folha_mensal_vereadores_bruto_nov_2026": 67041.22,
+      "folha_mensal_vereadores_liquido_nov_2026": 49175.72,
+      "folha_total_camara_bruto_nov_2026": 169425.98,
+      "folha_total_camara_liquido_nov_2026": 121113.47,
+      "servidores_camara_nov_2026": 21,
+      "total_2025_bruto": 798527.99,
+      "total_2026_jan_nov_bruto": 736260.09,
+      "total_bruto_acumulado_vereadores_jan2025_nov2026": 1534788.08
+    }
+  },
   "fontes": {
     "vereadores": "https://www.camarapirapozinho.sp.gov.br/?pag=T1RjPU9EZz1PVFU9T0dFPU9EWT1PR0k9T1RZPU9XST1PR1U9T1dVPQ==",
     "indicacoes": "https://www.camarapirapozinho.sp.gov.br/?pag=T0RVPU9UST1PRFk9T1dFPU9UST1PR009T1RVPU9XUT1PVGc9T1dVPQ==&&tp=1",
     "mocoes": "https://www.camarapirapozinho.sp.gov.br/?pag=T0RVPU9UST1PRFk9T1dFPU9UST1PR009T1RVPU9XUT1PVGc9T1dVPQ==&&tp=2",
     "requerimentos": "https://www.camarapirapozinho.sp.gov.br/?pag=T0RVPU9UST1PRFk9T1dFPU9UST1PR009T1RVPU9XUT1PVGc9T1dVPQ==&&tp=3",
     "frequencia_2026": "https://www.camarapirapozinho.sp.gov.br/?pag=T0RjPU9UVT1PRGc9T1RZPU9XRT1PR009T1RVPU9HTT1PVEk9T0dNPU9HRT1ZVE09T1RJPVlURT1PVFE9T1RJPU9UVT1ZVEk9WVRVPU9XRT1ZVGc9&ano=2026&pg=1",
-    "projetos_tramitados": "https://www.camarapirapozinho.sp.gov.br/?pag=T1RVPU9HTT1PVE09T1RRPU9UZz1PVGM9T1RrPU9UZz1PVE09T1RBPU9XWT1PV009WVRBPVlUTT1ZVEU9T1RJPU9XVT1PV009WVRjPU9UWT1PVGs9WVRZPVlXRT0="
+    "projetos_tramitados": "https://www.camarapirapozinho.sp.gov.br/?pag=T1RVPU9HTT1PVE09T1RRPU9UZz1PVGM9T1RrPU9UZz1PVE09T1RBPU9XWT1PV009WVRBPVlUTT1ZVEU9T1RJPU9XVT1PV009WVRjPU9UWT1PVGs9WVRZPVlXRT0=",
+    "subsidio_lei": "https://dosp.com.br/exibe_do.php?i=NDkyMTg5",
+    "subsidio_tabela": "https://www.camarapirapozinho.sp.gov.br/financeiro/arquivos/financeiro/1561/Subs%C3%ADdio.pdf",
+    "mesa_diretora": "https://www.camarapirapozinho.sp.gov.br/?pag=T0dVPU9EZz1PVFk9T0RZPU9EUT1PR0k9T1RBPU9XST1PR1U9T1dZPU9XRT1PV1k9T0dVPQ==",
+    "portal_transparencia": "http://186.227.40.108:8079/transparencia/",
+    "rgf_pessoal": "https://www.camarapirapozinho.sp.gov.br/financeiro/arquivos/financeiro/1553/RGF%20C%C3%A2mara%20agosto-2026.pdf",
+    "diarias_2026": "https://www.camarapirapozinho.sp.gov.br/financeiro/arquivos/financeiro/1549/Di%C3%A1rias%202026.pdf",
+    "cota_2026": "https://www.camarapirapozinho.sp.gov.br/financeiro/arquivos/financeiro/1562/Cota-Verba%20Indenizat%C3%B3ria.pdf"
   },
   "avisos": [
     "A Câmara não publica o voto nominal de cada vereador no site: o relatório de votação por projeto veio vazio nos testes e a página 'Votações Nominais' só tem 1 arquivo em 2026. Por isso este Radar não mostra 'como votou'.",
@@ -11048,6 +11227,9 @@
     "Em 2026 o site da Câmara não registra nenhum projeto de lei — nem tramitado, nem em tramitação (a lista de anos 'em tramitação' vai de 2014 a 2025, sem 2026). Só há 1 Projeto de Decreto Legislativo tramitado em 2026.",
     "Pedido repetido não prova que a Prefeitura ignorou o pedido.",
     "Falta justificada não é falta: o site distingue 'Falta Justificada' de 'Ausente'.",
-    "9 propostas ficaram em 'outros' porque a ementa publicada no site veio vazia ou cortada, sem texto suficiente para classificar."
+    "9 propostas ficaram em 'outros' porque a ementa publicada no site veio vazia ou cortada, sem texto suficiente para classificar.",
+    "O subsídio mensal é fixado em lei: vereador R$ 5.966,67 e presidente da Câmara R$ 7.374,52 (Lei 4.691/2024, em vigor desde 01/01/2025). O valor líquido de novembro de 2026 é o que caiu na conta de cada um, depois de INSS, imposto de renda e descontos pessoais — por isso é diferente de um vereador para outro. O total acumulado é bruto, calculado a partir da lei, dos meses em exercício e do desconto de 20% por falta sem justificativa.",
+    "A Câmara não trabalha com diárias e não tem cota de atividade parlamentar/verba indenizatória, segundo os documentos oficiais de 2025 e 2026.",
+    "Severino Julio da Silva foi titular em 2025; Regina Alves da Silva Caetano foi admitida em 09/01/2026, conforme o Portal da Transparência. O painel de frequência registra 1 presença de Severino na sessão de 23/02/2026, sem explicação no site."
   ]
 }

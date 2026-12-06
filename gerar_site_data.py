@@ -66,6 +66,7 @@ def main():
     classificacao = carregar("classificacao_2025_2026.json", {})
     repetidos = carregar("pedidos_repetidos.json", [])
     busca = carregar("busca_bairros.json", [])
+    remuneracao = carregar("remuneracao.json", {})
 
     def totais(props, nome):
         p = props.get(nome, {})
@@ -148,6 +149,7 @@ def main():
         "itens": itens,
         "pedidos_repetidos": repetidos,
         "busca_bairros": busca,
+        "remuneracao": remuneracao,
         "fontes": {
             "vereadores": f"{CAMARA}/?pag={PAG_VEREADORES}",
             "indicacoes": f"{CAMARA}/?pag={PAG_DOCUMENTOS}&&tp=1",
@@ -155,6 +157,13 @@ def main():
             "requerimentos": f"{CAMARA}/?pag={PAG_DOCUMENTOS}&&tp=3",
             "frequencia_2026": f"{CAMARA}/?pag={PAG_FREQUENCIA}&ano=2026&pg=1",
             "projetos_tramitados": f"{CAMARA}/?pag={PAG_TRAMITADOS}",
+            "subsidio_lei": remuneracao.get("lei_url", ""),
+            "subsidio_tabela": remuneracao.get("subsidio_pdf_2026", ""),
+            "mesa_diretora": remuneracao.get("mesa_diretora_url", ""),
+            "portal_transparencia": remuneracao.get("folha_fonte_url", ""),
+            "rgf_pessoal": (remuneracao.get("rgf_pessoal") or {}).get("fonte_url", ""),
+            "diarias_2026": (remuneracao.get("diarias") or {}).get("fonte_2026", ""),
+            "cota_2026": (remuneracao.get("cota_atividade_parlamentar") or {}).get("fonte_2026", ""),
         },
         "avisos": [
             "A Câmara não publica o voto nominal de cada vereador no site: o relatório de votação por projeto veio vazio nos testes e a página 'Votações Nominais' só tem 1 arquivo em 2026. Por isso este Radar não mostra 'como votou'.",
@@ -163,6 +172,9 @@ def main():
             "Pedido repetido não prova que a Prefeitura ignorou o pedido.",
             "Falta justificada não é falta: o site distingue 'Falta Justificada' de 'Ausente'.",
             "9 propostas ficaram em 'outros' porque a ementa publicada no site veio vazia ou cortada, sem texto suficiente para classificar.",
+            "O subsídio mensal é fixado em lei: vereador R$ 5.966,67 e presidente da Câmara R$ 7.374,52 (Lei 4.691/2024, em vigor desde 01/01/2025). O valor líquido de novembro de 2026 é o que caiu na conta de cada um, depois de INSS, imposto de renda e descontos pessoais — por isso é diferente de um vereador para outro. O total acumulado é bruto, calculado a partir da lei, dos meses em exercício e do desconto de 20% por falta sem justificativa.",
+            "A Câmara não trabalha com diárias e não tem cota de atividade parlamentar/verba indenizatória, segundo os documentos oficiais de 2025 e 2026.",
+            "Severino Julio da Silva foi titular em 2025; Regina Alves da Silva Caetano foi admitida em 09/01/2026, conforme o Portal da Transparência. O painel de frequência registra 1 presença de Severino na sessão de 23/02/2026, sem explicação no site.",
         ],
     }
     with open(os.path.join(DADOS, "site_data.json"), "w", encoding="utf-8") as f:

@@ -10,7 +10,7 @@
     "Claudinei Dinello": {
       "leis": 81,
       "indicacao": 188,
-      "requerimento": 448
+      "requerimento": 160
     },
     "Cristiano Oikawa Gregório dos Santos": {
       "indicacao": 43,
@@ -18,14 +18,14 @@
       "leis": 2
     },
     "Dulcemara Lúcio": {
-      "indicacao": 93,
+      "indicacao": 0,
       "leis": 22,
       "requerimento": 115
     },
     "Erika Carolina Dias": {
       "requerimento": 41,
-      "leis": 12,
-      "indicacao": 98
+      "indicacao": 98,
+      "leis": 12
     },
     "Fábio Del Monte Sobrinho": {
       "indicacao": 42,
@@ -34,8 +34,8 @@
     },
     "Lucas Fernando Vitale": {
       "indicacao": 15,
-      "leis": 5,
-      "requerimento": 13
+      "requerimento": 13,
+      "leis": 5
     },
     "Marlon Campos De Souza": {
       "requerimento": 13,
@@ -43,14 +43,14 @@
       "indicacao": 103
     },
     "Odilo Antônio Da Silva": {
-      "requerimento": 16,
       "indicacao": 21,
-      "leis": 6
+      "leis": 6,
+      "requerimento": 16
     },
     "Regina Alves da Silva Caetano": {
       "requerimento": 2,
-      "indicacao": 16,
-      "leis": 2
+      "leis": 2,
+      "indicacao": 16
     },
     "Tatiana Rosa Bernardo": {
       "leis": 9,

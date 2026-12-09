@@ -816,6 +816,15 @@
         "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que seja elaborado um amplo programa de recuperação, alcançando todas as bocas de lobo, existentes em nossa zona urbana."
       }
     ],
+    "leis": [
+      {
+        "titulo": "Decreto Legislativo Nº 010/25",
+        "data": "05/09/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: CONCEDE HONRARIA MUNICIPAL, NA FORMA QUE ESPECIFICA, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. CRISTIANO OIKAWA G. DOS SANTOS)."
+      }
+    ],
     "requerimento": [
       {
         "titulo": "Requerimento Nº 206-2025",
@@ -879,15 +888,6 @@
         "situacao": "APROVADO",
         "autor": "Cristiano Oikawa Gregório dos Santos",
         "ementa": "REQUEREMOS, Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie ao Prefeito Municipal, solicitando que se informe a este Legislativo, sobre a possibilidade da criação de um grupo de batucada voltado para crianças e adolescentes com idades entre 10 e 16 anos, incluindo crianças com Transtorno do Espectro Autista (TEA), com o objetivo de promover o desenvolvimento motor, social e emocional dos participantes, através da prática da música, mais especificamente, no aprendizado e performance com instrumentos de percussão."
-      }
-    ],
-    "leis": [
-      {
-        "titulo": "Decreto Legislativo Nº 010/25",
-        "data": "05/09/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: CONCEDE HONRARIA MUNICIPAL, NA FORMA QUE ESPECIFICA, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. CRISTIANO OIKAWA G. DOS SANTOS)."
       }
     ]
   },
@@ -1196,22 +1196,6 @@
         "ementa": "CONSIDERANDO a importância de assegurar a observância dos patrimônios públicos e o respeito aos direitos dos cidadãos, conduzir ações de segurança urbana, priorizando aquelas de natureza preventiva e de repressão qualificada, com foco na manutenção da ordem pública, na solução pacífica de conflitos e no gerenciamento de riscos."
       }
     ],
-    "leis": [
-      {
-        "titulo": "Lei Ordinária Nº 4741",
-        "data": "08/05/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: INSTITUÃ� O DIA MUNICIPAL DE CONSCIENTIZAÃ‡ÃƒO DA APRAXIA DE FALA NA INFÃ‚NCIA (AFI), NO CALENDÃ�RIO OFICIAL, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Resolução Nº 348",
-        "data": "10/11/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: FIXA SUBSÃ�DIOS PARA OS EXERCENTES DE CARGOS ELETIVOS DO LEGISLATIVO DO MUNICÃ�PIO DE PIRAPOZINHO, PARA O QUADRIÃŠNIO DE 2.029/2.032, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VEREADORES ANTONIO AP. ESCOLA JÃšNIOR, CLAUDINEI DINELLO, ERIKA CAROLINA DIAS, FÃ�BIO DEL MONTE SOBRINHO, SEVERINO JÃšLIO DA SILVA E TATIANA ROSA BERNARDO."
-      }
-    ],
     "indicacao": [
       {
         "titulo": "Indicação Nº 154-2025",
@@ -1275,6 +1259,22 @@
         "situacao": "AGUARDANDO TRAMITAÃ‡ÃƒO",
         "autor": "Erika Carolina Dias",
         "ementa": "INDICO Ã Mesa, que se oficie o Chefe do Executivo, solicitando que sejam envidadas gestões junto Ã Divisão Municipal de Saúde, no sentido de implantar uma sala de vacina na Unidade Básica de Saúde do Distrito de Itororó do Paranapanema."
+      }
+    ],
+    "leis": [
+      {
+        "titulo": "Lei Ordinária Nº 4741",
+        "data": "08/05/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: INSTITUÃ� O DIA MUNICIPAL DE CONSCIENTIZAÃ‡ÃƒO DA APRAXIA DE FALA NA INFÃ‚NCIA (AFI), NO CALENDÃ�RIO OFICIAL, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Resolução Nº 348",
+        "data": "10/11/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: FIXA SUBSÃ�DIOS PARA OS EXERCENTES DE CARGOS ELETIVOS DO LEGISLATIVO DO MUNICÃ�PIO DE PIRAPOZINHO, PARA O QUADRIÃŠNIO DE 2.029/2.032, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VEREADORES ANTONIO AP. ESCOLA JÃšNIOR, CLAUDINEI DINELLO, ERIKA CAROLINA DIAS, FÃ�BIO DEL MONTE SOBRINHO, SEVERINO JÃšLIO DA SILVA E TATIANA ROSA BERNARDO."
       }
     ]
   },
@@ -2085,23 +2085,6 @@
     ]
   },
   "Lucas Fernando Vitale": {
-    "indicacao": [
-      {
-        "titulo": "Indicação Nº 157-2025",
-        "data": "20/10/2025",
-        "situacao": "APROVADO",
-        "autor": "Lucas Fernando Vitale",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Chefe do cutivo Municipal, solicitando que sejam tomadas as providências ecessárias para a implantação de cobertura no espaço localizado na Praça Manoel Marques Silva, tradicionalmente utilizado por pessoas adeptas a jogos de baralho e demais atividades recreativas e de lazer."
-      },
-      {
-        "titulo": "Indicação Nº 156-2025",
-        "data": "20/10/2025",
-        "situacao": "APROVADO",
-        "autor": "Lucas Fernando Vitale",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito unicipal, que sejam realizados estudos técnicos e providenciadas as medidas necessárias para a perfuração de poços artesianos nos seguintes locais: â€¢ Recinto do Estádio Municipal Pedro Leoncio Domingues; â€¢ Espaço Esportivo da Vila Santa Rosa."
-      }
-    ],
-    "leis": [],
     "requerimento": [
       {
         "titulo": "Requerimento Nº 078-2025",
@@ -2123,6 +2106,23 @@
         "situacao": "APROVADO",
         "autor": "Lucas Fernando Vitale",
         "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que seja constado nos anais dos trabalhos da presente Sessão, VOTO DE LOUVOR, a Professora VERA LÃšCIA FIORAVANTE CAVALLI, Diretora da Divisão Municipal de Educação pelos 50 anos de dedicação a nobre causa da Educação."
+      }
+    ],
+    "leis": [],
+    "indicacao": [
+      {
+        "titulo": "Indicação Nº 157-2025",
+        "data": "20/10/2025",
+        "situacao": "APROVADO",
+        "autor": "Lucas Fernando Vitale",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Chefe do cutivo Municipal, solicitando que sejam tomadas as providências ecessárias para a implantação de cobertura no espaço localizado na Praça Manoel Marques Silva, tradicionalmente utilizado por pessoas adeptas a jogos de baralho e demais atividades recreativas e de lazer."
+      },
+      {
+        "titulo": "Indicação Nº 156-2025",
+        "data": "20/10/2025",
+        "situacao": "APROVADO",
+        "autor": "Lucas Fernando Vitale",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito unicipal, que sejam realizados estudos técnicos e providenciadas as medidas necessárias para a perfuração de poços artesianos nos seguintes locais: â€¢ Recinto do Estádio Municipal Pedro Leoncio Domingues; â€¢ Espaço Esportivo da Vila Santa Rosa."
       }
     ]
   },

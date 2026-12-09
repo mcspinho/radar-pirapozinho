@@ -14,8 +14,8 @@
     },
     "Cristiano Oikawa Gregório dos Santos": {
       "indicacao": 43,
-      "requerimento": 13,
-      "leis": 2
+      "leis": 2,
+      "requerimento": 13
     },
     "Dulcemara Lúcio": {
       "indicacao": 93,
@@ -24,8 +24,8 @@
     },
     "Erika Carolina Dias": {
       "requerimento": 41,
-      "leis": 12,
-      "indicacao": 98
+      "indicacao": 98,
+      "leis": 12
     },
     "Fábio Del Monte Sobrinho": {
       "indicacao": 42,
@@ -33,9 +33,9 @@
       "requerimento": 119
     },
     "Lucas Fernando Vitale": {
-      "indicacao": 15,
+      "requerimento": 13,
       "leis": 5,
-      "requerimento": 13
+      "indicacao": 15
     },
     "Marlon Campos De Souza": {
       "requerimento": 13,
@@ -133,88 +133,6 @@
     "projetos_decreto_tramitados_2025": 11
   },
   "frequencia": {
-    "2025": {
-      "sessoes": 19,
-      "resumo": {
-        "Antonio Aparecido Escola junior": {
-          "Presente": 19,
-          "Falta Justificada": 0,
-          "Ausente": 0,
-          "Falta": 0,
-          "sessoes": 19
-        },
-        "Claudinei Dinello": {
-          "Presente": 19,
-          "Falta Justificada": 0,
-          "Ausente": 0,
-          "Falta": 0,
-          "sessoes": 19
-        },
-        "Cristiano Oikawa Gregório dos Santos": {
-          "Presente": 19,
-          "Falta Justificada": 0,
-          "Ausente": 0,
-          "Falta": 0,
-          "sessoes": 19
-        },
-        "Dulcemara Lúcio": {
-          "Presente": 19,
-          "Falta Justificada": 0,
-          "Ausente": 0,
-          "Falta": 0,
-          "sessoes": 19
-        },
-        "Erika Carolina Dias": {
-          "Presente": 17,
-          "Falta Justificada": 1,
-          "Ausente": 1,
-          "Falta": 0,
-          "sessoes": 19
-        },
-        "Fábio Del Monte Sobrinho": {
-          "Presente": 19,
-          "Falta Justificada": 0,
-          "Ausente": 0,
-          "Falta": 0,
-          "sessoes": 19
-        },
-        "Lucas Fernando Vitale": {
-          "Presente": 19,
-          "Falta Justificada": 0,
-          "Ausente": 0,
-          "Falta": 0,
-          "sessoes": 19
-        },
-        "Marlon Campos De Souza": {
-          "Presente": 16,
-          "Falta Justificada": 0,
-          "Ausente": 3,
-          "Falta": 0,
-          "sessoes": 19
-        },
-        "Odilo Antônio Da Silva": {
-          "Presente": 19,
-          "Falta Justificada": 0,
-          "Ausente": 0,
-          "Falta": 0,
-          "sessoes": 19
-        },
-        "Severino Julio da Silva": {
-          "Presente": 17,
-          "Falta Justificada": 1,
-          "Ausente": 1,
-          "Falta": 0,
-          "sessoes": 19
-        },
-        "Tatiana Rosa Bernardo": {
-          "Presente": 18,
-          "Falta Justificada": 1,
-          "Ausente": 0,
-          "Falta": 0,
-          "sessoes": 19
-        }
-      }
-    },
     "2026": {
       "sessoes": 18,
       "resumo": {
@@ -301,6 +219,88 @@
           "Ausente": 0,
           "Falta": 0,
           "sessoes": 1
+        }
+      }
+    },
+    "2025": {
+      "sessoes": 19,
+      "resumo": {
+        "Antonio Aparecido Escola junior": {
+          "Presente": 19,
+          "Falta Justificada": 0,
+          "Ausente": 0,
+          "Falta": 0,
+          "sessoes": 19
+        },
+        "Claudinei Dinello": {
+          "Presente": 19,
+          "Falta Justificada": 0,
+          "Ausente": 0,
+          "Falta": 0,
+          "sessoes": 19
+        },
+        "Cristiano Oikawa Gregório dos Santos": {
+          "Presente": 19,
+          "Falta Justificada": 0,
+          "Ausente": 0,
+          "Falta": 0,
+          "sessoes": 19
+        },
+        "Dulcemara Lúcio": {
+          "Presente": 19,
+          "Falta Justificada": 0,
+          "Ausente": 0,
+          "Falta": 0,
+          "sessoes": 19
+        },
+        "Erika Carolina Dias": {
+          "Presente": 17,
+          "Falta Justificada": 1,
+          "Ausente": 1,
+          "Falta": 0,
+          "sessoes": 19
+        },
+        "Fábio Del Monte Sobrinho": {
+          "Presente": 19,
+          "Falta Justificada": 0,
+          "Ausente": 0,
+          "Falta": 0,
+          "sessoes": 19
+        },
+        "Lucas Fernando Vitale": {
+          "Presente": 19,
+          "Falta Justificada": 0,
+          "Ausente": 0,
+          "Falta": 0,
+          "sessoes": 19
+        },
+        "Marlon Campos De Souza": {
+          "Presente": 16,
+          "Falta Justificada": 0,
+          "Ausente": 3,
+          "Falta": 0,
+          "sessoes": 19
+        },
+        "Odilo Antônio Da Silva": {
+          "Presente": 19,
+          "Falta Justificada": 0,
+          "Ausente": 0,
+          "Falta": 0,
+          "sessoes": 19
+        },
+        "Severino Julio da Silva": {
+          "Presente": 17,
+          "Falta Justificada": 1,
+          "Ausente": 1,
+          "Falta": 0,
+          "sessoes": 19
+        },
+        "Tatiana Rosa Bernardo": {
+          "Presente": 18,
+          "Falta Justificada": 1,
+          "Ausente": 0,
+          "Falta": 0,
+          "sessoes": 19
         }
       }
     }

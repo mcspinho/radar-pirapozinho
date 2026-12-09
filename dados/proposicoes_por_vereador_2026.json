@@ -479,6 +479,7 @@
         "ementa": "Indico Ã mesa, que se oficie ao Prefeito Municipal, solicitando que determine ao setor responsável pelo Transporte Escolar, que seja avaliada a inclusão no itinerário dos ônibus de estudantes dos bairros próximos Ã Igreja Dom Bosco, Vantini II, Vantini III e Vale dos Lagos, atendendo solicitação expressa dos morados dessas localidades."
       }
     ],
+    "leis": [],
     "requerimento": [
       {
         "titulo": "Requerimento Nº 099-2026",
@@ -508,8 +509,7 @@
         "autor": "Cristiano Oikawa Gregório dos Santos",
         "ementa": "REQUEREMOS A MESA, SATISFEITAS AS FORMALIDADES REGIMENTAIS, QUE SEJA OFICIADO Ã� EMPRESA TECBAN- TECNOLOGIA BANCÃ�RIA S.A, RESPONSÃ�VEL PELA REDE BANCO 24HORAS, SOLICITANDO ESTUDOS DE VIABILIDADE PARA A INSTALAÃ‡ÃƒO DE TERMINAL AUTO ATENDIMENTO BANCO 24 HORAS NO MUNICÃ�PIO DE PIRAPOZINHO/SP, SUGERINDO COMO LOCAL ESTRATÃ‰GICO E SHOPPING PLAZA REAL."
       }
-    ],
-    "leis": []
+    ]
   },
   "Dulcemara Lúcio": {
     "indicacao": [
@@ -655,7 +655,6 @@
         "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que seja oficiado ao Prefeito Municipal, para que, por meio do setor competente, preste as seguintes informações acerca da área correspondente ao antigo leito da via férrea localizada no território do Município:"
       }
     ],
-    "leis": [],
     "indicacao": [
       {
         "titulo": "Indicação Nº 086-2026",
@@ -713,7 +712,8 @@
         "autor": "Erika Carolina Dias",
         "ementa": "INDICO a Mesa, que se oficie ao Senhor Prefeito unicipal que determine ao setor competente a realização de estudos técnicos de engenharia, objetivando o alargamento do leito carroçável, com a finalidade de melhorar a fluidez do tráfego de veículos e ampliar as condições de segurança viária, nos seguintes trechos:"
       }
-    ]
+    ],
+    "leis": []
   },
   "Fábio Del Monte Sobrinho": {
     "indicacao": [
@@ -1165,7 +1165,7 @@
     ]
   },
   "Lucas Fernando Vitale": {
-    "indicacao": [],
+    "requerimento": [],
     "leis": [
       {
         "titulo": "Decreto Legislativo Nº 004/26",
@@ -1175,7 +1175,7 @@
         "ementa": "DISPÃ•E SOBRE: CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO ILUSTRÃ�SSIMO SENHOR â€œJORGE BEZERRA GUEDESâ€�, E DÃ� OUTRAS PROVIDÃŠNCIAS."
       }
     ],
-    "requerimento": []
+    "indicacao": []
   },
   "Marlon Campos De Souza": {
     "requerimento": [

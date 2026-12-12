@@ -18,9 +18,9 @@
       "leis": 2
     },
     "Dulcemara Lúcio": {
-      "indicacao": 93,
+      "requerimento": 115,
       "leis": 22,
-      "requerimento": 115
+      "indicacao": 93
     },
     "Erika Carolina Dias": {
       "requerimento": 41,
@@ -49,8 +49,8 @@
     },
     "Regina Alves da Silva Caetano": {
       "requerimento": 2,
-      "indicacao": 16,
-      "leis": 2
+      "leis": 2,
+      "indicacao": 16
     },
     "Tatiana Rosa Bernardo": {
       "leis": 9,

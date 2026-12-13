@@ -584,22 +584,6 @@
         "ementa": "Indico Ã mesa, que se oficie ao Prefeito Municipal, que avalie a possibilidade de adequação da legislação municipal referente ás faltas abonadas do servidor público municipal, de modo a equiparar o direito atualmente conferido aos servidores municipais aquele assegurado aos servidores públicos do Estado de São Paulo."
       }
     ],
-    "leis": [
-      {
-        "titulo": "Decreto Legislativo Nº 002/26",
-        "data": "30/03/2026",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: CONCEDE HONRARIA MUNICIPAL NA FORMA QUE ESPECIFICA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 001/26",
-        "data": "26/02/2026",
-        "situacao": "",
-        "autor": "",
-        "ementa": "CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO EXCELENTÃ�SSIMO SENHOR GUILHERME PIAI SILVA FILIZZOLA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      }
-    ],
     "requerimento": [
       {
         "titulo": "Requerimento Nº 88-2026",
@@ -628,6 +612,22 @@
         "situacao": "APROVADO",
         "autor": "Dulcemara Lúcio",
         "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, ouvido o Douto Plenário, em caráter de urgência, que seja o Ã empresa TecBan â€” Tecnologia Bancária SIA, responsável pela rede Banc024Horas, solicitando que informe a esta Casa de Leis acerca da viabilidade de reativação do terminal de autoatendimento Banc024Horas, anteriormente instalado no recinto do estacionamento do Supermercado Avenida, no município de Pirapozinho/SP."
+      }
+    ],
+    "leis": [
+      {
+        "titulo": "Decreto Legislativo Nº 002/26",
+        "data": "30/03/2026",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: CONCEDE HONRARIA MUNICIPAL NA FORMA QUE ESPECIFICA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 001/26",
+        "data": "26/02/2026",
+        "situacao": "",
+        "autor": "",
+        "ementa": "CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO EXCELENTÃ�SSIMO SENHOR GUILHERME PIAI SILVA FILIZZOLA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
       }
     ]
   },
@@ -1166,6 +1166,7 @@
   },
   "Lucas Fernando Vitale": {
     "indicacao": [],
+    "requerimento": [],
     "leis": [
       {
         "titulo": "Decreto Legislativo Nº 004/26",
@@ -1174,8 +1175,7 @@
         "autor": "",
         "ementa": "DISPÃ•E SOBRE: CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO ILUSTRÃ�SSIMO SENHOR â€œJORGE BEZERRA GUEDESâ€�, E DÃ� OUTRAS PROVIDÃŠNCIAS."
       }
-    ],
-    "requerimento": []
+    ]
   },
   "Marlon Campos De Souza": {
     "requerimento": [
@@ -1256,27 +1256,11 @@
     ]
   },
   "Odilo Antônio Da Silva": {
-    "requerimento": [],
     "indicacao": [],
+    "requerimento": [],
     "leis": []
   },
   "Regina Alves da Silva Caetano": {
-    "requerimento": [
-      {
-        "titulo": "Requerimento Nº 109-2026",
-        "data": "08/09/2026",
-        "situacao": "APROVADO",
-        "autor": "Regina Alves da Silva Caetano",
-        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, que se oficie ao Escritório Regional do Departamento de Estradas de Rodagem â€” DER, em Presidente Prudente, solicitando que seja viabilizada a implantação de um redutor de velocidade na alça do dispositivo Luiz Carlos Brambilla, de acesso Ã zona urbana de nossa cidade, localizado na altura do km-474/Sul, da rodovia Assis Chateaubriand-SP-425 (trevo da Charqueada/Conjunto Habitacional Jorge Assef), conforme imagem anexa."
-      },
-      {
-        "titulo": "Requerimento Nº 030-2026",
-        "data": "23/03/2026",
-        "situacao": "APROVADO",
-        "autor": "Regina Alves da Silva Caetano",
-        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que seja oficiado ao Senhor Prefeito Municipal para que determine Ã Secretaria Municipal de Educação (SEDUC) o encaminhamento das seguintes informações:"
-      }
-    ],
     "indicacao": [
       {
         "titulo": "Indicação Nº 125-2026",
@@ -1391,6 +1375,22 @@
         "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que sejam envidados esforços administrativos e técnicos para a implantação de sistema de avaliação em tempo real dos serviços públicos municipais, permitindo o acompanhamento das demandas pelas Secretarias e pelos setores responsáveis, bem como a avaliação do atendimento pelos munícipes."
       }
     ],
+    "requerimento": [
+      {
+        "titulo": "Requerimento Nº 109-2026",
+        "data": "08/09/2026",
+        "situacao": "APROVADO",
+        "autor": "Regina Alves da Silva Caetano",
+        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, que se oficie ao Escritório Regional do Departamento de Estradas de Rodagem â€” DER, em Presidente Prudente, solicitando que seja viabilizada a implantação de um redutor de velocidade na alça do dispositivo Luiz Carlos Brambilla, de acesso Ã zona urbana de nossa cidade, localizado na altura do km-474/Sul, da rodovia Assis Chateaubriand-SP-425 (trevo da Charqueada/Conjunto Habitacional Jorge Assef), conforme imagem anexa."
+      },
+      {
+        "titulo": "Requerimento Nº 030-2026",
+        "data": "23/03/2026",
+        "situacao": "APROVADO",
+        "autor": "Regina Alves da Silva Caetano",
+        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que seja oficiado ao Senhor Prefeito Municipal para que determine Ã Secretaria Municipal de Educação (SEDUC) o encaminhamento das seguintes informações:"
+      }
+    ],
     "leis": [
       {
         "titulo": "Lei Ordinária Nº 4826",
@@ -1410,120 +1410,6 @@
   },
   "Tatiana Rosa Bernardo": {
     "leis": [],
-    "indicacao": [
-      {
-        "titulo": "Indicação Nº 133-2026",
-        "data": "19/10/2026",
-        "situacao": "APROVADO",
-        "autor": "Tatiana Rosa Bernardo",
-        "ementa": "INDICO Ã Mesa, satisfeitas as formalidades regimentais, que se oficie ao Executivo Municipal, para que, por intermédio do setor competente, sejam realizados estudos e adotadas as providências necessárias para a construção de calçadas nas áreas verdes localizadas nos bairros Porto Seguro e Aquiles Vantini."
-      },
-      {
-        "titulo": "Indicação Nº 132-2026",
-        "data": "19/10/2026",
-        "situacao": "APROVADO",
-        "autor": "Tatiana Rosa Bernardo",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Executivo municipal, para que sejam realizados estudos visando Ã contratação ou disponibilização de serviço de ronda noturna para a vigilância das repartições e demais prédios públicos municipais."
-      },
-      {
-        "titulo": "Indicação Nº 114-2026",
-        "data": "24/08/2026",
-        "situacao": "APROVADO",
-        "autor": "Tatiana Rosa Bernardo",
-        "ementa": "INDICO Ã Mesa, ouvido o Douto Plenário e c pridas as formalidades regimentais, seja oficiado ao Prefeito Municipal de Pirapozinho, solicitando-lhe que determine aos setores competentes da Administração Municipal a realização de limpeza periódica dos bueiros e galerias de águas pluviais existentes no Município, especialmente daqueles localizados próximos aos pontos suscetíveis a alagamentos, aproveitando-se o período de estiagem para a execução de uma limpeza mais profunda, com a retirada de terra, resíduos, folhas e demais materiais que possam obstruir o adequado escoamento das águas pluviais."
-      },
-      {
-        "titulo": "Indicação Nº 106-2026",
-        "data": "03/08/2026",
-        "situacao": "APROVADO",
-        "autor": "Tatiana Rosa Bernardo",
-        "ementa": "INDICO Ã Mesa, na forma regimental, que seja Prefeito Municipal, solicitando a implantação elou reforço da iluminação pública na Rua Maria das Dores Silveira, no Jardim Panorama, visando proporcionar mais segurança e melhores condições de mobilidade aos moradores e demais usuários da via."
-      },
-      {
-        "titulo": "Indicação Nº 105-2026",
-        "data": "03/08/2026",
-        "situacao": "APROVADO",
-        "autor": "Tatiana Rosa Bernardo",
-        "ementa": "INDICO Ã Mesa, na forma regimental, que seja oficiado ao Excelentíssimo Senhor Prefeito Municipal, solicitando a implantação de um painel eletrônico informativo no Pronto-Socorro Municipal, integrado ao sistema CROSS, para disponibilizar, em tempo real, informações sobre a fila de espera por vagas de internação e transferências, contendo, sempre que tecnicamente possível, o número de pacientes aguardando, o tempo de espera de cada solicitação e a situação das vagas."
-      },
-      {
-        "titulo": "Indicação Nº 074-2026",
-        "data": "04/05/2026",
-        "situacao": "APROVADO",
-        "autor": "Tatiana Rosa Bernardo",
-        "ementa": "INDICO Ã Mesa, satisfeitas as formalidades regimentais, que se oficie ao Senhor Prefeito Municipal, solicitando que sejam promovidos estudos técnicos e administrativos, objetivando a concessão de bonificação no valor do ticket alimentação a todos os servidores públicos municipais, por ocasião das seguintes datas comemorativas:"
-      },
-      {
-        "titulo": "Indicação Nº 061-2026",
-        "data": "23/04/2026",
-        "situacao": "APROVADO",
-        "autor": "Tatiana Rosa Bernardo",
-        "ementa": "CONSIDERANDO que a Lei Municipal no 3.835 dispóe sobre a isenção do Imposto Predial e Territorial Urbano (IPTU), bem como das Taxas de Conservação de Vias e Logradouros Públicos e de Limpeza Pública, incidente sobre imóveis pertencentes a aposentados, pensionistas e beneficiários de renda mensal vitalícia;"
-      },
-      {
-        "titulo": "Indicação Nº 057-2026",
-        "data": "06/04/2026",
-        "situacao": "APROVADO",
-        "autor": "Tatiana Rosa Bernardo",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito, solicitando que se inclua no cronograma da Administração Municipal a instalação de um toldo ao longo de todo o corrimão de entrada da Farmácia Municipal."
-      },
-      {
-        "titulo": "Indicação Nº 056-2026",
-        "data": "06/04/2026",
-        "situacao": "APROVADO",
-        "autor": "Tatiana Rosa Bernardo",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Senhor Prefeito Municipal, solicitando que seja incluída no cronograma dessa Municipalidade a realização de recapeamento asfáltico, em caráter de urgência, na Rua Vicente Molina, localizada no Bloco 2 do Conjunto Habitacional Antônio Bento Pimentel."
-      },
-      {
-        "titulo": "Indicação Nº 050-2026",
-        "data": "23/04/2026",
-        "situacao": "APROVADO",
-        "autor": "Tatiana Rosa Bernardo",
-        "ementa": "INDICO Ã Mesa, satisfeitas as formalidades regimentais, que seja oficiado ao Executivo Municipal, para que determine ao setor competente a urgente realização de serviços de poda de árvores localizadas em Ã�reas de Preservação Permanente (APPs), nos seguintes locais: Bairro Vantini, na Rua Luiz Martins de Residencial Porto Seguro."
-      },
-      {
-        "titulo": "Indicação Nº 032-2026",
-        "data": "23/02/2026",
-        "situacao": "APROVADO",
-        "autor": "Tatiana Rosa Bernardo",
-        "ementa": "INDICO Ã Mesa, que seja oficiado ao Senhor Prefeito Municipal, para que determine ao setor competente a substituição urgente das cadeiras do saguão de espera da Farmácia Municipal, tendo em vista que as mesmas se encontram quebradas e em precárias condições de uso."
-      },
-      {
-        "titulo": "Indicação Nº 031-2026",
-        "data": "23/02/2026",
-        "situacao": "APROVADO",
-        "autor": "Tatiana Rosa Bernardo",
-        "ementa": "INDICO Ã Mesa, satisfeitas as formalidades regimentais, que seja oficiado ao Senhor Prefeito Municipal para que inclua no cronograma de obras da Prefeitura a realização dos serviços de recapeamento asfáltico da Rua Anerço Ferreira Rosa."
-      },
-      {
-        "titulo": "Indicação Nº 030-2026",
-        "data": "23/02/2026",
-        "situacao": "APROVADO",
-        "autor": "Tatiana Rosa Bernardo",
-        "ementa": "INDICO Ã Mesa, satisfeitas as formalidades regimentais, que seja oficiado ao Senhor Prefeito Municipal, para que determine ao setor competente a realização de estudos e posterior viabilização da instalação de bueiros (bocas de lobo) nos seguintes locais:"
-      },
-      {
-        "titulo": "Indicação Nº 017-2026",
-        "data": "02/02/2026",
-        "situacao": "APROVADO",
-        "autor": "Tatiana Rosa Bernardo",
-        "ementa": "INDICO a Mesa, que se oficie ao chefe do Poder xecutivo unicipal, que sejam realizados estudos técnicos, por meio dos órgãos mpetentes, com o objetivo de elaborar texto legal dispondo sobre norma para a circulação viária de patinetes no âmbito do Município de Pirap zinho, encaminhando-o para apreciação nesta Casa Legislativa."
-      },
-      {
-        "titulo": "Indicação Nº 016-2026",
-        "data": "02/02/2026",
-        "situacao": "APROVADO",
-        "autor": "Tatiana Rosa Bernardo",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municip l, que determine aos órgãos competentes, a intensificação da fiscaliz ção quanto Ã utilização irregular das calçadas (passeio público) no Município de Pirapozinho, em estrito cumprimento ao disposto nos artigos 118 e 119 da Lei Complementar no 011, de 2007 â€” Código de Posturas do Município."
-      },
-      {
-        "titulo": "Indicação Nº 015-2026",
-        "data": "02/02/2026",
-        "situacao": "APROVADO",
-        "autor": "Tatiana Rosa Bernardo",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Senhor Prefeito Municipal, que determine ao setor competente a implantação de uma Praça Sensorial no Município, destinada Ã estimulação dos cinco sentidos â€” visão, audição, tato, olfato e paladar â€” com foco na inclusão social, acessibilidade universal e promoção do bem-estar da população."
-      }
-    ],
     "requerimento": [
       {
         "titulo": "Requerimento Nº 111-2026",
@@ -1664,6 +1550,120 @@
         "situacao": "APROVADO",
         "autor": "Tatiana Rosa Bernardo",
         "ementa": "REQUEREMOS Ã Mesa, após ouvido o Plenário, que seja encaminhado ofício ao Escritório Regional do Departamento de Estradas de Rodagem â€” DER, em Presidente Prudente, solicitando providências no sentido do recuo do ponto de ônibus, sentido bairroâ€”centro, localizado defronte ao estabelecimento comercial denominado Supermercado Avenida."
+      }
+    ],
+    "indicacao": [
+      {
+        "titulo": "Indicação Nº 133-2026",
+        "data": "19/10/2026",
+        "situacao": "APROVADO",
+        "autor": "Tatiana Rosa Bernardo",
+        "ementa": "INDICO Ã Mesa, satisfeitas as formalidades regimentais, que se oficie ao Executivo Municipal, para que, por intermédio do setor competente, sejam realizados estudos e adotadas as providências necessárias para a construção de calçadas nas áreas verdes localizadas nos bairros Porto Seguro e Aquiles Vantini."
+      },
+      {
+        "titulo": "Indicação Nº 132-2026",
+        "data": "19/10/2026",
+        "situacao": "APROVADO",
+        "autor": "Tatiana Rosa Bernardo",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Executivo municipal, para que sejam realizados estudos visando Ã contratação ou disponibilização de serviço de ronda noturna para a vigilância das repartições e demais prédios públicos municipais."
+      },
+      {
+        "titulo": "Indicação Nº 114-2026",
+        "data": "24/08/2026",
+        "situacao": "APROVADO",
+        "autor": "Tatiana Rosa Bernardo",
+        "ementa": "INDICO Ã Mesa, ouvido o Douto Plenário e c pridas as formalidades regimentais, seja oficiado ao Prefeito Municipal de Pirapozinho, solicitando-lhe que determine aos setores competentes da Administração Municipal a realização de limpeza periódica dos bueiros e galerias de águas pluviais existentes no Município, especialmente daqueles localizados próximos aos pontos suscetíveis a alagamentos, aproveitando-se o período de estiagem para a execução de uma limpeza mais profunda, com a retirada de terra, resíduos, folhas e demais materiais que possam obstruir o adequado escoamento das águas pluviais."
+      },
+      {
+        "titulo": "Indicação Nº 106-2026",
+        "data": "03/08/2026",
+        "situacao": "APROVADO",
+        "autor": "Tatiana Rosa Bernardo",
+        "ementa": "INDICO Ã Mesa, na forma regimental, que seja Prefeito Municipal, solicitando a implantação elou reforço da iluminação pública na Rua Maria das Dores Silveira, no Jardim Panorama, visando proporcionar mais segurança e melhores condições de mobilidade aos moradores e demais usuários da via."
+      },
+      {
+        "titulo": "Indicação Nº 105-2026",
+        "data": "03/08/2026",
+        "situacao": "APROVADO",
+        "autor": "Tatiana Rosa Bernardo",
+        "ementa": "INDICO Ã Mesa, na forma regimental, que seja oficiado ao Excelentíssimo Senhor Prefeito Municipal, solicitando a implantação de um painel eletrônico informativo no Pronto-Socorro Municipal, integrado ao sistema CROSS, para disponibilizar, em tempo real, informações sobre a fila de espera por vagas de internação e transferências, contendo, sempre que tecnicamente possível, o número de pacientes aguardando, o tempo de espera de cada solicitação e a situação das vagas."
+      },
+      {
+        "titulo": "Indicação Nº 074-2026",
+        "data": "04/05/2026",
+        "situacao": "APROVADO",
+        "autor": "Tatiana Rosa Bernardo",
+        "ementa": "INDICO Ã Mesa, satisfeitas as formalidades regimentais, que se oficie ao Senhor Prefeito Municipal, solicitando que sejam promovidos estudos técnicos e administrativos, objetivando a concessão de bonificação no valor do ticket alimentação a todos os servidores públicos municipais, por ocasião das seguintes datas comemorativas:"
+      },
+      {
+        "titulo": "Indicação Nº 061-2026",
+        "data": "23/04/2026",
+        "situacao": "APROVADO",
+        "autor": "Tatiana Rosa Bernardo",
+        "ementa": "CONSIDERANDO que a Lei Municipal no 3.835 dispóe sobre a isenção do Imposto Predial e Territorial Urbano (IPTU), bem como das Taxas de Conservação de Vias e Logradouros Públicos e de Limpeza Pública, incidente sobre imóveis pertencentes a aposentados, pensionistas e beneficiários de renda mensal vitalícia;"
+      },
+      {
+        "titulo": "Indicação Nº 057-2026",
+        "data": "06/04/2026",
+        "situacao": "APROVADO",
+        "autor": "Tatiana Rosa Bernardo",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito, solicitando que se inclua no cronograma da Administração Municipal a instalação de um toldo ao longo de todo o corrimão de entrada da Farmácia Municipal."
+      },
+      {
+        "titulo": "Indicação Nº 056-2026",
+        "data": "06/04/2026",
+        "situacao": "APROVADO",
+        "autor": "Tatiana Rosa Bernardo",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Senhor Prefeito Municipal, solicitando que seja incluída no cronograma dessa Municipalidade a realização de recapeamento asfáltico, em caráter de urgência, na Rua Vicente Molina, localizada no Bloco 2 do Conjunto Habitacional Antônio Bento Pimentel."
+      },
+      {
+        "titulo": "Indicação Nº 050-2026",
+        "data": "23/04/2026",
+        "situacao": "APROVADO",
+        "autor": "Tatiana Rosa Bernardo",
+        "ementa": "INDICO Ã Mesa, satisfeitas as formalidades regimentais, que seja oficiado ao Executivo Municipal, para que determine ao setor competente a urgente realização de serviços de poda de árvores localizadas em Ã�reas de Preservação Permanente (APPs), nos seguintes locais: Bairro Vantini, na Rua Luiz Martins de Residencial Porto Seguro."
+      },
+      {
+        "titulo": "Indicação Nº 032-2026",
+        "data": "23/02/2026",
+        "situacao": "APROVADO",
+        "autor": "Tatiana Rosa Bernardo",
+        "ementa": "INDICO Ã Mesa, que seja oficiado ao Senhor Prefeito Municipal, para que determine ao setor competente a substituição urgente das cadeiras do saguão de espera da Farmácia Municipal, tendo em vista que as mesmas se encontram quebradas e em precárias condições de uso."
+      },
+      {
+        "titulo": "Indicação Nº 031-2026",
+        "data": "23/02/2026",
+        "situacao": "APROVADO",
+        "autor": "Tatiana Rosa Bernardo",
+        "ementa": "INDICO Ã Mesa, satisfeitas as formalidades regimentais, que seja oficiado ao Senhor Prefeito Municipal para que inclua no cronograma de obras da Prefeitura a realização dos serviços de recapeamento asfáltico da Rua Anerço Ferreira Rosa."
+      },
+      {
+        "titulo": "Indicação Nº 030-2026",
+        "data": "23/02/2026",
+        "situacao": "APROVADO",
+        "autor": "Tatiana Rosa Bernardo",
+        "ementa": "INDICO Ã Mesa, satisfeitas as formalidades regimentais, que seja oficiado ao Senhor Prefeito Municipal, para que determine ao setor competente a realização de estudos e posterior viabilização da instalação de bueiros (bocas de lobo) nos seguintes locais:"
+      },
+      {
+        "titulo": "Indicação Nº 017-2026",
+        "data": "02/02/2026",
+        "situacao": "APROVADO",
+        "autor": "Tatiana Rosa Bernardo",
+        "ementa": "INDICO a Mesa, que se oficie ao chefe do Poder xecutivo unicipal, que sejam realizados estudos técnicos, por meio dos órgãos mpetentes, com o objetivo de elaborar texto legal dispondo sobre norma para a circulação viária de patinetes no âmbito do Município de Pirap zinho, encaminhando-o para apreciação nesta Casa Legislativa."
+      },
+      {
+        "titulo": "Indicação Nº 016-2026",
+        "data": "02/02/2026",
+        "situacao": "APROVADO",
+        "autor": "Tatiana Rosa Bernardo",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municip l, que determine aos órgãos competentes, a intensificação da fiscaliz ção quanto Ã utilização irregular das calçadas (passeio público) no Município de Pirapozinho, em estrito cumprimento ao disposto nos artigos 118 e 119 da Lei Complementar no 011, de 2007 â€” Código de Posturas do Município."
+      },
+      {
+        "titulo": "Indicação Nº 015-2026",
+        "data": "02/02/2026",
+        "situacao": "APROVADO",
+        "autor": "Tatiana Rosa Bernardo",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Senhor Prefeito Municipal, que determine ao setor competente a implantação de uma Praça Sensorial no Município, destinada Ã estimulação dos cinco sentidos â€” visão, audição, tato, olfato e paladar â€” com foco na inclusão social, acessibilidade universal e promoção do bem-estar da população."
       }
     ]
   }

@@ -19,8 +19,8 @@
     },
     "Dulcemara Lúcio": {
       "indicacao": 93,
-      "leis": 22,
-      "requerimento": 115
+      "requerimento": 115,
+      "leis": 22
     },
     "Erika Carolina Dias": {
       "requerimento": 41,
@@ -34,8 +34,8 @@
     },
     "Lucas Fernando Vitale": {
       "indicacao": 15,
-      "leis": 5,
-      "requerimento": 13
+      "requerimento": 13,
+      "leis": 5
     },
     "Marlon Campos De Souza": {
       "requerimento": 13,
@@ -43,19 +43,19 @@
       "indicacao": 103
     },
     "Odilo Antônio Da Silva": {
-      "requerimento": 16,
       "indicacao": 21,
+      "requerimento": 16,
       "leis": 6
     },
     "Regina Alves da Silva Caetano": {
-      "requerimento": 2,
       "indicacao": 16,
+      "requerimento": 2,
       "leis": 2
     },
     "Tatiana Rosa Bernardo": {
       "leis": 9,
-      "indicacao": 32,
-      "requerimento": 50
+      "requerimento": 50,
+      "indicacao": 32
     }
   },
   "listas_gerais": {
@@ -128,9 +128,9 @@
   },
   "projetos_tramitados": {
     "projetos_lei_tramitados_2026": 0,
+    "projetos_decreto_tramitados_2025": 11,
     "projetos_lei_tramitados_2025": 16,
-    "projetos_decreto_tramitados_2026": 1,
-    "projetos_decreto_tramitados_2025": 11
+    "projetos_decreto_tramitados_2026": 1
   },
   "frequencia": {
     "2025": {

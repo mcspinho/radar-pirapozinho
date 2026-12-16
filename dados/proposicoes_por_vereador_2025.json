@@ -1,5 +1,28 @@
 {
   "Antonio Aparecido Escola junior": {
+    "leis": [
+      {
+        "titulo": "Resolução Nº 348",
+        "data": "10/11/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: FIXA SUBSÃ�DIOS PARA OS EXERCENTES DE CARGOS ELETIVOS DO LEGISLATIVO DO MUNICÃ�PIO DE PIRAPOZINHO, PARA O QUADRIÃŠNIO DE 2.029/2.032, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VEREADORES ANTONIO AP. ESCOLA JÃšNIOR, CLAUDINEI DINELLO, ERIKA CAROLINA DIAS, FÃ�BIO DEL MONTE SOBRINHO, SEVERINO JÃšLIO DA SILVA E TATIANA ROSA BERNARDO."
+      },
+      {
+        "titulo": "Resolução Nº 344",
+        "data": "30/06/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: INSTITUI A CARTEIRA DE IDENTIDADE FUNCIONAL DOS VEREADORES E SERVIDORES DA CÃ‚MARA MUNICIPAL DE PIRAPOZINHO, E DÃ� OUTRAS PROVIDÃŠNCIAS. AUTORIA: ANTONIO AP. ESCOLA JÃšNIOR E OUTROS."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 014/25",
+        "data": "25/11/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO ILUSTRÃ�SSIMO SENHOR ANDREWS MARKUS BRATIFISCH, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. ANTONIO AP. ESCOLA JÃšNIOR)."
+      }
+    ],
     "requerimento": [
       {
         "titulo": "Requerimento Nº 183-2025",
@@ -56,29 +79,6 @@
         "situacao": "APROVADO",
         "autor": "Antonio Aparecido Escola junior",
         "ementa": "Diretor da Divisão Municipal de Trânsito, solicitando que sejam promovidos estudos objetivando viabilizar a implantação de rotatória na confluência das ruas José Geraldo Bomediano com Anésio Bistafa, no Residencial Vale dos Lagos."
-      }
-    ],
-    "leis": [
-      {
-        "titulo": "Resolução Nº 348",
-        "data": "10/11/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: FIXA SUBSÃ�DIOS PARA OS EXERCENTES DE CARGOS ELETIVOS DO LEGISLATIVO DO MUNICÃ�PIO DE PIRAPOZINHO, PARA O QUADRIÃŠNIO DE 2.029/2.032, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VEREADORES ANTONIO AP. ESCOLA JÃšNIOR, CLAUDINEI DINELLO, ERIKA CAROLINA DIAS, FÃ�BIO DEL MONTE SOBRINHO, SEVERINO JÃšLIO DA SILVA E TATIANA ROSA BERNARDO."
-      },
-      {
-        "titulo": "Resolução Nº 344",
-        "data": "30/06/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: INSTITUI A CARTEIRA DE IDENTIDADE FUNCIONAL DOS VEREADORES E SERVIDORES DA CÃ‚MARA MUNICIPAL DE PIRAPOZINHO, E DÃ� OUTRAS PROVIDÃŠNCIAS. AUTORIA: ANTONIO AP. ESCOLA JÃšNIOR E OUTROS."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 014/25",
-        "data": "25/11/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO ILUSTRÃ�SSIMO SENHOR ANDREWS MARKUS BRATIFISCH, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. ANTONIO AP. ESCOLA JÃšNIOR)."
       }
     ],
     "indicacao": [
@@ -1196,22 +1196,6 @@
         "ementa": "CONSIDERANDO a importância de assegurar a observância dos patrimônios públicos e o respeito aos direitos dos cidadãos, conduzir ações de segurança urbana, priorizando aquelas de natureza preventiva e de repressão qualificada, com foco na manutenção da ordem pública, na solução pacífica de conflitos e no gerenciamento de riscos."
       }
     ],
-    "leis": [
-      {
-        "titulo": "Lei Ordinária Nº 4741",
-        "data": "08/05/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: INSTITUÃ� O DIA MUNICIPAL DE CONSCIENTIZAÃ‡ÃƒO DA APRAXIA DE FALA NA INFÃ‚NCIA (AFI), NO CALENDÃ�RIO OFICIAL, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Resolução Nº 348",
-        "data": "10/11/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: FIXA SUBSÃ�DIOS PARA OS EXERCENTES DE CARGOS ELETIVOS DO LEGISLATIVO DO MUNICÃ�PIO DE PIRAPOZINHO, PARA O QUADRIÃŠNIO DE 2.029/2.032, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VEREADORES ANTONIO AP. ESCOLA JÃšNIOR, CLAUDINEI DINELLO, ERIKA CAROLINA DIAS, FÃ�BIO DEL MONTE SOBRINHO, SEVERINO JÃšLIO DA SILVA E TATIANA ROSA BERNARDO."
-      }
-    ],
     "indicacao": [
       {
         "titulo": "Indicação Nº 154-2025",
@@ -1275,6 +1259,22 @@
         "situacao": "AGUARDANDO TRAMITAÃ‡ÃƒO",
         "autor": "Erika Carolina Dias",
         "ementa": "INDICO Ã Mesa, que se oficie o Chefe do Executivo, solicitando que sejam envidadas gestões junto Ã Divisão Municipal de Saúde, no sentido de implantar uma sala de vacina na Unidade Básica de Saúde do Distrito de Itororó do Paranapanema."
+      }
+    ],
+    "leis": [
+      {
+        "titulo": "Lei Ordinária Nº 4741",
+        "data": "08/05/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: INSTITUÃ� O DIA MUNICIPAL DE CONSCIENTIZAÃ‡ÃƒO DA APRAXIA DE FALA NA INFÃ‚NCIA (AFI), NO CALENDÃ�RIO OFICIAL, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Resolução Nº 348",
+        "data": "10/11/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: FIXA SUBSÃ�DIOS PARA OS EXERCENTES DE CARGOS ELETIVOS DO LEGISLATIVO DO MUNICÃ�PIO DE PIRAPOZINHO, PARA O QUADRIÃŠNIO DE 2.029/2.032, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VEREADORES ANTONIO AP. ESCOLA JÃšNIOR, CLAUDINEI DINELLO, ERIKA CAROLINA DIAS, FÃ�BIO DEL MONTE SOBRINHO, SEVERINO JÃšLIO DA SILVA E TATIANA ROSA BERNARDO."
       }
     ]
   },
@@ -2101,6 +2101,7 @@
         "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito unicipal, que sejam realizados estudos técnicos e providenciadas as medidas necessárias para a perfuração de poços artesianos nos seguintes locais: â€¢ Recinto do Estádio Municipal Pedro Leoncio Domingues; â€¢ Espaço Esportivo da Vila Santa Rosa."
       }
     ],
+    "leis": [],
     "requerimento": [
       {
         "titulo": "Requerimento Nº 078-2025",
@@ -2123,8 +2124,7 @@
         "autor": "Lucas Fernando Vitale",
         "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que seja constado nos anais dos trabalhos da presente Sessão, VOTO DE LOUVOR, a Professora VERA LÃšCIA FIORAVANTE CAVALLI, Diretora da Divisão Municipal de Educação pelos 50 anos de dedicação a nobre causa da Educação."
       }
-    ],
-    "leis": []
+    ]
   },
   "Marlon Campos De Souza": {
     "requerimento": [
@@ -2219,6 +2219,31 @@
     ]
   },
   "Odilo Antônio Da Silva": {
+    "indicacao": [
+      {
+        "titulo": "Indicação Nº 124-2025",
+        "data": "04/08/2025",
+        "situacao": "APROVADO",
+        "autor": "Odilo Antônio Da Silva",
+        "ementa": "-"
+      },
+      {
+        "titulo": "Indicação Nº 123-2025",
+        "data": "04/08/2025",
+        "situacao": "APROVADO",
+        "autor": "Odilo Antônio Da Silva",
+        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito, solicitando que através da DIMUTRAN, sejam realizadas avaliações técnicas objetivando o alargamento do leito carroçável da rua Rui Barbosa, no trecho entre as ruas Mário Ã‚ngelo Sereghetti e Ã‚ngelo Salvatóri."
+      }
+    ],
+    "leis": [
+      {
+        "titulo": "Lei Ordinária Nº 4763",
+        "data": "15/09/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: DENOMINA DISPOSITIVO LOCALIZADO NA ESTRADA MUNICIPAL, PZH-159, NO MUNICÃ�PIO DE PIRAPOZINHO-SP, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. ODILO ANTONIO DA SILVA)."
+      }
+    ],
     "requerimento": [
       {
         "titulo": "Requerimento Nº 078-2025",
@@ -2241,37 +2266,12 @@
         "autor": "Odilo Antônio Da Silva",
         "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie ao Prefeito Municipal, solicitando que se informe a esta Casa Legislativa, sobre eventuais gestões administrativas, tendo por objeto, a viabilização de recursos, com vistas a construção de ponte de concreto sobre o rio Pirapó, na estrada municipal (estrada do Clube dos 30)) que demanda ao Bairro Lusitana."
       }
-    ],
-    "leis": [
-      {
-        "titulo": "Lei Ordinária Nº 4763",
-        "data": "15/09/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: DENOMINA DISPOSITIVO LOCALIZADO NA ESTRADA MUNICIPAL, PZH-159, NO MUNICÃ�PIO DE PIRAPOZINHO-SP, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. ODILO ANTONIO DA SILVA)."
-      }
-    ],
-    "indicacao": [
-      {
-        "titulo": "Indicação Nº 124-2025",
-        "data": "04/08/2025",
-        "situacao": "APROVADO",
-        "autor": "Odilo Antônio Da Silva",
-        "ementa": "-"
-      },
-      {
-        "titulo": "Indicação Nº 123-2025",
-        "data": "04/08/2025",
-        "situacao": "APROVADO",
-        "autor": "Odilo Antônio Da Silva",
-        "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito, solicitando que através da DIMUTRAN, sejam realizadas avaliações técnicas objetivando o alargamento do leito carroçável da rua Rui Barbosa, no trecho entre as ruas Mário Ã‚ngelo Sereghetti e Ã‚ngelo Salvatóri."
-      }
     ]
   },
   "Regina Alves da Silva Caetano": {
+    "requerimento": [],
     "indicacao": [],
-    "leis": [],
-    "requerimento": []
+    "leis": []
   },
   "Tatiana Rosa Bernardo": {
     "leis": [

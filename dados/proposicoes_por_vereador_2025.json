@@ -1,28 +1,5 @@
 {
   "Antonio Aparecido Escola junior": {
-    "leis": [
-      {
-        "titulo": "Resolução Nº 348",
-        "data": "10/11/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: FIXA SUBSÃ�DIOS PARA OS EXERCENTES DE CARGOS ELETIVOS DO LEGISLATIVO DO MUNICÃ�PIO DE PIRAPOZINHO, PARA O QUADRIÃŠNIO DE 2.029/2.032, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VEREADORES ANTONIO AP. ESCOLA JÃšNIOR, CLAUDINEI DINELLO, ERIKA CAROLINA DIAS, FÃ�BIO DEL MONTE SOBRINHO, SEVERINO JÃšLIO DA SILVA E TATIANA ROSA BERNARDO."
-      },
-      {
-        "titulo": "Resolução Nº 344",
-        "data": "30/06/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: INSTITUI A CARTEIRA DE IDENTIDADE FUNCIONAL DOS VEREADORES E SERVIDORES DA CÃ‚MARA MUNICIPAL DE PIRAPOZINHO, E DÃ� OUTRAS PROVIDÃŠNCIAS. AUTORIA: ANTONIO AP. ESCOLA JÃšNIOR E OUTROS."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 014/25",
-        "data": "25/11/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO ILUSTRÃ�SSIMO SENHOR ANDREWS MARKUS BRATIFISCH, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. ANTONIO AP. ESCOLA JÃšNIOR)."
-      }
-    ],
     "requerimento": [
       {
         "titulo": "Requerimento Nº 183-2025",
@@ -79,6 +56,29 @@
         "situacao": "APROVADO",
         "autor": "Antonio Aparecido Escola junior",
         "ementa": "Diretor da Divisão Municipal de Trânsito, solicitando que sejam promovidos estudos objetivando viabilizar a implantação de rotatória na confluência das ruas José Geraldo Bomediano com Anésio Bistafa, no Residencial Vale dos Lagos."
+      }
+    ],
+    "leis": [
+      {
+        "titulo": "Resolução Nº 348",
+        "data": "10/11/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: FIXA SUBSÃ�DIOS PARA OS EXERCENTES DE CARGOS ELETIVOS DO LEGISLATIVO DO MUNICÃ�PIO DE PIRAPOZINHO, PARA O QUADRIÃŠNIO DE 2.029/2.032, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VEREADORES ANTONIO AP. ESCOLA JÃšNIOR, CLAUDINEI DINELLO, ERIKA CAROLINA DIAS, FÃ�BIO DEL MONTE SOBRINHO, SEVERINO JÃšLIO DA SILVA E TATIANA ROSA BERNARDO."
+      },
+      {
+        "titulo": "Resolução Nº 344",
+        "data": "30/06/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: INSTITUI A CARTEIRA DE IDENTIDADE FUNCIONAL DOS VEREADORES E SERVIDORES DA CÃ‚MARA MUNICIPAL DE PIRAPOZINHO, E DÃ� OUTRAS PROVIDÃŠNCIAS. AUTORIA: ANTONIO AP. ESCOLA JÃšNIOR E OUTROS."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 014/25",
+        "data": "25/11/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO ILUSTRÃ�SSIMO SENHOR ANDREWS MARKUS BRATIFISCH, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. ANTONIO AP. ESCOLA JÃšNIOR)."
       }
     ],
     "indicacao": [
@@ -1020,6 +1020,36 @@
         "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que seja elaborado e encaminhado nesta Casa de Leis, projeto de lei, alterando o Estatuto do Servidor Municipal, de forma que todos os servidores municipais, possam usufruir do benefício do abono de falta, decorrente do aniversário."
       }
     ],
+    "leis": [
+      {
+        "titulo": "Lei Ordinária Nº 4781",
+        "data": "14/11/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: A INSTITUIÃ‡ÃƒO DO PROGRAMA DE PREVENÃ‡ÃƒO E COMBATE AO CÃ‚NCER DE MAMA VOLTADO Ã€S SERVIDORAS PÃšBLICAS MUNICIPAIS, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VERª. DULCEMARA LÃšCIO)."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 012/25",
+        "data": "25/11/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: CONCEDE TÃ�TULO DE HONRA AO MÃ‰RITO, AO SENHOR MARCOS FERREIRA, NA FORMA QUE ESPECIFICA, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. DULCEMARA LÃšCIO)."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 011/25",
+        "data": "10/11/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: CONCEDE O TÃ�TULO DE HONRA AO MÃ‰RITO AO ILUSTRÃ�SSIMO SENHOR INÃ�CIO LONCHIATTI, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VERª. DULCEMARA LÃšCIO)."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 007/25",
+        "data": "08/08/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: CONCEDE MEDALHA DE MÃ‰RITO, AO SENHOR MARCOS FERREIRA, NA FORMA QUE ESPECIFICA, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. DULCEMARA LÃšCIO)"
+      }
+    ],
     "requerimento": [
       {
         "titulo": "Requerimento Nº 207-2025",
@@ -1083,36 +1113,6 @@
         "situacao": "APROVADO",
         "autor": "Dulcemara Lúcio",
         "ementa": "CONSIDERANDO que, diante da reação popular, em face do abrupto aumento dos valores tributários insertos nos carnês encaminhados aos contribuintes, necessário se faz a reavaliação dos critérios que embasaram os cálculos ora vergastados, por nossa população:"
-      }
-    ],
-    "leis": [
-      {
-        "titulo": "Lei Ordinária Nº 4781",
-        "data": "14/11/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: A INSTITUIÃ‡ÃƒO DO PROGRAMA DE PREVENÃ‡ÃƒO E COMBATE AO CÃ‚NCER DE MAMA VOLTADO Ã€S SERVIDORAS PÃšBLICAS MUNICIPAIS, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VERª. DULCEMARA LÃšCIO)."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 012/25",
-        "data": "25/11/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: CONCEDE TÃ�TULO DE HONRA AO MÃ‰RITO, AO SENHOR MARCOS FERREIRA, NA FORMA QUE ESPECIFICA, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. DULCEMARA LÃšCIO)."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 011/25",
-        "data": "10/11/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: CONCEDE O TÃ�TULO DE HONRA AO MÃ‰RITO AO ILUSTRÃ�SSIMO SENHOR INÃ�CIO LONCHIATTI, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VERª. DULCEMARA LÃšCIO)."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 007/25",
-        "data": "08/08/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: CONCEDE MEDALHA DE MÃ‰RITO, AO SENHOR MARCOS FERREIRA, NA FORMA QUE ESPECIFICA, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. DULCEMARA LÃšCIO)"
       }
     ]
   },
@@ -2101,7 +2101,6 @@
         "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito unicipal, que sejam realizados estudos técnicos e providenciadas as medidas necessárias para a perfuração de poços artesianos nos seguintes locais: â€¢ Recinto do Estádio Municipal Pedro Leoncio Domingues; â€¢ Espaço Esportivo da Vila Santa Rosa."
       }
     ],
-    "leis": [],
     "requerimento": [
       {
         "titulo": "Requerimento Nº 078-2025",
@@ -2124,7 +2123,8 @@
         "autor": "Lucas Fernando Vitale",
         "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que seja constado nos anais dos trabalhos da presente Sessão, VOTO DE LOUVOR, a Professora VERA LÃšCIA FIORAVANTE CAVALLI, Diretora da Divisão Municipal de Educação pelos 50 anos de dedicação a nobre causa da Educação."
       }
-    ]
+    ],
+    "leis": []
   },
   "Marlon Campos De Souza": {
     "requerimento": [
@@ -2242,6 +2242,15 @@
         "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie ao Prefeito Municipal, solicitando que se informe a esta Casa Legislativa, sobre eventuais gestões administrativas, tendo por objeto, a viabilização de recursos, com vistas a construção de ponte de concreto sobre o rio Pirapó, na estrada municipal (estrada do Clube dos 30)) que demanda ao Bairro Lusitana."
       }
     ],
+    "leis": [
+      {
+        "titulo": "Lei Ordinária Nº 4763",
+        "data": "15/09/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: DENOMINA DISPOSITIVO LOCALIZADO NA ESTRADA MUNICIPAL, PZH-159, NO MUNICÃ�PIO DE PIRAPOZINHO-SP, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. ODILO ANTONIO DA SILVA)."
+      }
+    ],
     "indicacao": [
       {
         "titulo": "Indicação Nº 124-2025",
@@ -2257,21 +2266,12 @@
         "autor": "Odilo Antônio Da Silva",
         "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito, solicitando que através da DIMUTRAN, sejam realizadas avaliações técnicas objetivando o alargamento do leito carroçável da rua Rui Barbosa, no trecho entre as ruas Mário Ã‚ngelo Sereghetti e Ã‚ngelo Salvatóri."
       }
-    ],
-    "leis": [
-      {
-        "titulo": "Lei Ordinária Nº 4763",
-        "data": "15/09/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: DENOMINA DISPOSITIVO LOCALIZADO NA ESTRADA MUNICIPAL, PZH-159, NO MUNICÃ�PIO DE PIRAPOZINHO-SP, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. ODILO ANTONIO DA SILVA)."
-      }
     ]
   },
   "Regina Alves da Silva Caetano": {
-    "requerimento": [],
     "indicacao": [],
-    "leis": []
+    "leis": [],
+    "requerimento": []
   },
   "Tatiana Rosa Bernardo": {
     "leis": [

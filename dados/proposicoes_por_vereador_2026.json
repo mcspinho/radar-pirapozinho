@@ -1,14 +1,5 @@
 {
   "Antonio Aparecido Escola junior": {
-    "leis": [
-      {
-        "titulo": "Decreto Legislativo Nº 003/26",
-        "data": "06/03/2026",
-        "situacao": "",
-        "autor": "",
-        "ementa": "CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO REVERENDÃ�SSIMO PASTOR SAMUEL PADILHA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      }
-    ],
     "requerimento": [
       {
         "titulo": "Requerimento Nº 106-2026",
@@ -37,6 +28,15 @@
         "situacao": "APROVADO",
         "autor": "Antonio Aparecido Escola junior",
         "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regim tais, após ouvido o Douto Plenário, que se oficie ao Chefe do Poder Exec tivo Municipal, solicitando informações acerca da data prevista para a conc são das obras de reforma do Ginásio de Esportes do Município."
+      }
+    ],
+    "leis": [
+      {
+        "titulo": "Decreto Legislativo Nº 003/26",
+        "data": "06/03/2026",
+        "situacao": "",
+        "autor": "",
+        "ementa": "CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO REVERENDÃ�SSIMO PASTOR SAMUEL PADILHA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
       }
     ],
     "indicacao": [
@@ -584,6 +584,22 @@
         "ementa": "Indico Ã mesa, que se oficie ao Prefeito Municipal, que avalie a possibilidade de adequação da legislação municipal referente ás faltas abonadas do servidor público municipal, de modo a equiparar o direito atualmente conferido aos servidores municipais aquele assegurado aos servidores públicos do Estado de São Paulo."
       }
     ],
+    "leis": [
+      {
+        "titulo": "Decreto Legislativo Nº 002/26",
+        "data": "30/03/2026",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: CONCEDE HONRARIA MUNICIPAL NA FORMA QUE ESPECIFICA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 001/26",
+        "data": "26/02/2026",
+        "situacao": "",
+        "autor": "",
+        "ementa": "CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO EXCELENTÃ�SSIMO SENHOR GUILHERME PIAI SILVA FILIZZOLA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      }
+    ],
     "requerimento": [
       {
         "titulo": "Requerimento Nº 88-2026",
@@ -612,22 +628,6 @@
         "situacao": "APROVADO",
         "autor": "Dulcemara Lúcio",
         "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, ouvido o Douto Plenário, em caráter de urgência, que seja o Ã empresa TecBan â€” Tecnologia Bancária SIA, responsável pela rede Banc024Horas, solicitando que informe a esta Casa de Leis acerca da viabilidade de reativação do terminal de autoatendimento Banc024Horas, anteriormente instalado no recinto do estacionamento do Supermercado Avenida, no município de Pirapozinho/SP."
-      }
-    ],
-    "leis": [
-      {
-        "titulo": "Decreto Legislativo Nº 002/26",
-        "data": "30/03/2026",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: CONCEDE HONRARIA MUNICIPAL NA FORMA QUE ESPECIFICA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 001/26",
-        "data": "26/02/2026",
-        "situacao": "",
-        "autor": "",
-        "ementa": "CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO EXCELENTÃ�SSIMO SENHOR GUILHERME PIAI SILVA FILIZZOLA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
       }
     ]
   },
@@ -1166,6 +1166,7 @@
   },
   "Lucas Fernando Vitale": {
     "indicacao": [],
+    "requerimento": [],
     "leis": [
       {
         "titulo": "Decreto Legislativo Nº 004/26",
@@ -1174,8 +1175,7 @@
         "autor": "",
         "ementa": "DISPÃ•E SOBRE: CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO ILUSTRÃ�SSIMO SENHOR â€œJORGE BEZERRA GUEDESâ€�, E DÃ� OUTRAS PROVIDÃŠNCIAS."
       }
-    ],
-    "requerimento": []
+    ]
   },
   "Marlon Campos De Souza": {
     "requerimento": [
@@ -1257,26 +1257,10 @@
   },
   "Odilo Antônio Da Silva": {
     "requerimento": [],
-    "indicacao": [],
-    "leis": []
+    "leis": [],
+    "indicacao": []
   },
   "Regina Alves da Silva Caetano": {
-    "requerimento": [
-      {
-        "titulo": "Requerimento Nº 109-2026",
-        "data": "08/09/2026",
-        "situacao": "APROVADO",
-        "autor": "Regina Alves da Silva Caetano",
-        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, que se oficie ao Escritório Regional do Departamento de Estradas de Rodagem â€” DER, em Presidente Prudente, solicitando que seja viabilizada a implantação de um redutor de velocidade na alça do dispositivo Luiz Carlos Brambilla, de acesso Ã zona urbana de nossa cidade, localizado na altura do km-474/Sul, da rodovia Assis Chateaubriand-SP-425 (trevo da Charqueada/Conjunto Habitacional Jorge Assef), conforme imagem anexa."
-      },
-      {
-        "titulo": "Requerimento Nº 030-2026",
-        "data": "23/03/2026",
-        "situacao": "APROVADO",
-        "autor": "Regina Alves da Silva Caetano",
-        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que seja oficiado ao Senhor Prefeito Municipal para que determine Ã Secretaria Municipal de Educação (SEDUC) o encaminhamento das seguintes informações:"
-      }
-    ],
     "indicacao": [
       {
         "titulo": "Indicação Nº 125-2026",
@@ -1405,6 +1389,22 @@
         "situacao": "",
         "autor": "",
         "ementa": "A RESERVA DE 10% DAS UNIDADES HABITACIONAIS DE PROGRAMAS DE HABITAÃ‡ÃƒO POPULAR DO MUNICÃ�PIO PARA MÃƒES ATÃ�PICAS E MULHERES VÃ�TIMAS DE VIOLÃŠNCIA DOMÃ‰STICA E FAMILIAR, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      }
+    ],
+    "requerimento": [
+      {
+        "titulo": "Requerimento Nº 109-2026",
+        "data": "08/09/2026",
+        "situacao": "APROVADO",
+        "autor": "Regina Alves da Silva Caetano",
+        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, que se oficie ao Escritório Regional do Departamento de Estradas de Rodagem â€” DER, em Presidente Prudente, solicitando que seja viabilizada a implantação de um redutor de velocidade na alça do dispositivo Luiz Carlos Brambilla, de acesso Ã zona urbana de nossa cidade, localizado na altura do km-474/Sul, da rodovia Assis Chateaubriand-SP-425 (trevo da Charqueada/Conjunto Habitacional Jorge Assef), conforme imagem anexa."
+      },
+      {
+        "titulo": "Requerimento Nº 030-2026",
+        "data": "23/03/2026",
+        "situacao": "APROVADO",
+        "autor": "Regina Alves da Silva Caetano",
+        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que seja oficiado ao Senhor Prefeito Municipal para que determine Ã Secretaria Municipal de Educação (SEDUC) o encaminhamento das seguintes informações:"
       }
     ]
   },

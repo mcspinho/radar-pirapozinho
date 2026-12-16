@@ -1,49 +1,5 @@
 {
   "Antonio Aparecido Escola junior": {
-    "leis": [
-      {
-        "titulo": "Decreto Legislativo Nº 003/26",
-        "data": "06/03/2026",
-        "situacao": "",
-        "autor": "",
-        "ementa": "CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO REVERENDÃ�SSIMO PASTOR SAMUEL PADILHA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Resolução Nº 348",
-        "data": "10/11/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: FIXA SUBSÃ�DIOS PARA OS EXERCENTES DE CARGOS ELETIVOS DO LEGISLATIVO DO MUNICÃ�PIO DE PIRAPOZINHO, PARA O QUADRIÃŠNIO DE 2.029/2.032, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VEREADORES ANTONIO AP. ESCOLA JÃšNIOR, CLAUDINEI DINELLO, ERIKA CAROLINA DIAS, FÃ�BIO DEL MONTE SOBRINHO, SEVERINO JÃšLIO DA SILVA E TATIANA ROSA BERNARDO."
-      },
-      {
-        "titulo": "Resolução Nº 344",
-        "data": "30/06/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: INSTITUI A CARTEIRA DE IDENTIDADE FUNCIONAL DOS VEREADORES E SERVIDORES DA CÃ‚MARA MUNICIPAL DE PIRAPOZINHO, E DÃ� OUTRAS PROVIDÃŠNCIAS. AUTORIA: ANTONIO AP. ESCOLA JÃšNIOR E OUTROS."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 014/25",
-        "data": "25/11/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO ILUSTRÃ�SSIMO SENHOR ANDREWS MARKUS BRATIFISCH, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. ANTONIO AP. ESCOLA JÃšNIOR)."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 15 -2018",
-        "data": "02/10/2018",
-        "situacao": "",
-        "autor": "",
-        "ementa": "CONCEDE O TÃ�TULO DE HONRA AO MÃ‰RITO A ILUSTRÃ�SSIMA SENHORA MARIA DE LOURDES DA GRAÃ‡A, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 14 -2018",
-        "data": "04/09/2018",
-        "situacao": "",
-        "autor": "",
-        "ementa": "CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO ILUSTRÃ�SSIMO SENHOR CIRILO CÃ‰SAR DA SILVA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      }
-    ],
     "requerimento": [
       {
         "titulo": "Requerimento Nº 106-2026",
@@ -128,6 +84,50 @@
         "situacao": "APROVADO",
         "autor": "Antonio Aparecido Escola junior",
         "ementa": "Diretor da Divisão Municipal de Trânsito, solicitando que sejam promovidos estudos objetivando viabilizar a implantação de rotatória na confluência das ruas José Geraldo Bomediano com Anésio Bistafa, no Residencial Vale dos Lagos."
+      }
+    ],
+    "leis": [
+      {
+        "titulo": "Decreto Legislativo Nº 003/26",
+        "data": "06/03/2026",
+        "situacao": "",
+        "autor": "",
+        "ementa": "CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO REVERENDÃ�SSIMO PASTOR SAMUEL PADILHA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Resolução Nº 348",
+        "data": "10/11/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: FIXA SUBSÃ�DIOS PARA OS EXERCENTES DE CARGOS ELETIVOS DO LEGISLATIVO DO MUNICÃ�PIO DE PIRAPOZINHO, PARA O QUADRIÃŠNIO DE 2.029/2.032, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VEREADORES ANTONIO AP. ESCOLA JÃšNIOR, CLAUDINEI DINELLO, ERIKA CAROLINA DIAS, FÃ�BIO DEL MONTE SOBRINHO, SEVERINO JÃšLIO DA SILVA E TATIANA ROSA BERNARDO."
+      },
+      {
+        "titulo": "Resolução Nº 344",
+        "data": "30/06/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: INSTITUI A CARTEIRA DE IDENTIDADE FUNCIONAL DOS VEREADORES E SERVIDORES DA CÃ‚MARA MUNICIPAL DE PIRAPOZINHO, E DÃ� OUTRAS PROVIDÃŠNCIAS. AUTORIA: ANTONIO AP. ESCOLA JÃšNIOR E OUTROS."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 014/25",
+        "data": "25/11/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO ILUSTRÃ�SSIMO SENHOR ANDREWS MARKUS BRATIFISCH, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. ANTONIO AP. ESCOLA JÃšNIOR)."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 15 -2018",
+        "data": "02/10/2018",
+        "situacao": "",
+        "autor": "",
+        "ementa": "CONCEDE O TÃ�TULO DE HONRA AO MÃ‰RITO A ILUSTRÃ�SSIMA SENHORA MARIA DE LOURDES DA GRAÃ‡A, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 14 -2018",
+        "data": "04/09/2018",
+        "situacao": "",
+        "autor": "",
+        "ementa": "CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO ILUSTRÃ�SSIMO SENHOR CIRILO CÃ‰SAR DA SILVA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
       }
     ],
     "indicacao": [
@@ -6543,6 +6543,162 @@
         "ementa": "INDICAMOS Ã Mesa, que seja oficiado ao Executivo Municipal, solicitando, que se proceda a substituição do bebedouro instalado no recinto do Ginásio de Esportes, haja vista o mesmo não apresenta as indispensáveis condições de salubridade, expondo a riscos a saúde dos usuários daquela praça esportiva, ensejando assim, que com a maior celeridade possível, seja disponibilizado um novo equipamento para o local."
       }
     ],
+    "leis": [
+      {
+        "titulo": "Decreto Legislativo Nº 002/26",
+        "data": "30/03/2026",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: CONCEDE HONRARIA MUNICIPAL NA FORMA QUE ESPECIFICA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 001/26",
+        "data": "26/02/2026",
+        "situacao": "",
+        "autor": "",
+        "ementa": "CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO EXCELENTÃ�SSIMO SENHOR GUILHERME PIAI SILVA FILIZZOLA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Lei Ordinária Nº 4781",
+        "data": "14/11/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: A INSTITUIÃ‡ÃƒO DO PROGRAMA DE PREVENÃ‡ÃƒO E COMBATE AO CÃ‚NCER DE MAMA VOLTADO Ã€S SERVIDORAS PÃšBLICAS MUNICIPAIS, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VERª. DULCEMARA LÃšCIO)."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 012/25",
+        "data": "25/11/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: CONCEDE TÃ�TULO DE HONRA AO MÃ‰RITO, AO SENHOR MARCOS FERREIRA, NA FORMA QUE ESPECIFICA, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. DULCEMARA LÃšCIO)."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 011/25",
+        "data": "10/11/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: CONCEDE O TÃ�TULO DE HONRA AO MÃ‰RITO AO ILUSTRÃ�SSIMO SENHOR INÃ�CIO LONCHIATTI, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VERª. DULCEMARA LÃšCIO)."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 007/25",
+        "data": "08/08/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: CONCEDE MEDALHA DE MÃ‰RITO, AO SENHOR MARCOS FERREIRA, NA FORMA QUE ESPECIFICA, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. DULCEMARA LÃšCIO)"
+      },
+      {
+        "titulo": "Lei Ordinária Nº 4692",
+        "data": "06/05/2024",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: A RESPONSABILIDADE DO AGRESSOR PELO RESSARCIMENTO DOS CUSTOS RELACIONADOS AOS SERVIÃ‡OS DE SAÃšDE PRESTADOS PELO MUNICÃ�PIO, POR MEIO DE TRANSFERÃŠNCIAS DO FUNDO DE SAÃšDE â€“ SISTEMA ÃšNICO DE SAÃšDE (SUS) Ã€S VÃ�TIMAS DE VIOLÃŠNCIA DOMÃ‰STICA E FAMILIAR, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Lei Ordinária Nº 4632",
+        "data": "16/06/2023",
+        "situacao": "",
+        "autor": "",
+        "ementa": "ALTERA REDAÃ‡ÃƒO DO PARÃ�GRAFO 1º. DO ARTIGO 2º. DA LEI MUNICIPAL Nº. 3.333, DE 27 DE FEVEREIRO DE 2007, ALTERADA PELAS LEIS MUNICIPAIS Nº. 4.040/14 e 4.509/21 E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 13 -2023",
+        "data": "20/06/2023",
+        "situacao": "",
+        "autor": "",
+        "ementa": "CONCEDE HONRARIA MUNICIPAL CONFORME ESPECIFICA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 9 - 2023",
+        "data": "20/06/2023",
+        "situacao": "",
+        "autor": "",
+        "ementa": "CONCEDE O TÃ�TULO DE HONRA AO MÃ‰RITO A EMPRESA INTERNATIONAL FLAVORS & FRAGANCES â€“ IFF, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Lei Ordinária Nº 4568",
+        "data": "06/07/2022",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DENOMINA CASA DE CONVIVÃŠNCIA A SER IMPLANTADA EM PIRAPOZINHO-SP, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Lei Ordinária Nº 4555",
+        "data": "06/05/2022",
+        "situacao": "",
+        "autor": "",
+        "ementa": "A OBRIGATORIEDADE DA REALIZAÃ‡ÃƒO DE CURSOS DE PRIMEIROS SOCORROS AOS FUNCIONÃ�RIOS QUE POSSUEM CONTATO DIRETO COM OS ALUNOS E PROFESSORES DE CRECHES E ESCOLAS PÃšBLICA MUNICIPAL E PARTICULARES, INSTALADAS NO MUNICÃ�PIO DE PIRAPOZINHO, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Lei Ordinária Nº 4552",
+        "data": "14/04/2022",
+        "situacao": "",
+        "autor": "",
+        "ementa": "INSTITUI O PROGRAMA DE CRECHE PARA IDOSOS NO Ã‚MBITO DO MUNICÃ�PIO DE PIRAPOZINHO, ESTADO DE SÃƒO PAULO."
+      },
+      {
+        "titulo": "Lei Ordinária Nº 4506",
+        "data": "15/09/2021",
+        "situacao": "",
+        "autor": "",
+        "ementa": "A CONCESSÃƒO DE ISENÃ‡ÃƒO DE IMPOSTO PREDIAL TERRITORIAL URBANO â€“ IPTU, AOS PORTADORES DE CÃ‚NCER, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Lei Ordinária Nº 4489",
+        "data": "13/05/2021",
+        "situacao": "",
+        "autor": "",
+        "ementa": "ESTABELECE A POLÃ�TICA MUNICIPAL DE PROTEÃ‡ÃƒO DOS DIREITOS DA PESSOA COM TRANSTORNO DO ESPECTRO AUTISTA â€“ TEA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 16 -2021",
+        "data": "24/08/2021",
+        "situacao": "",
+        "autor": "",
+        "ementa": "CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO ILUSTRÃ�SSIMO SENHOR DOUTOR, RAFAEL GUERREIRO GALVÃƒO, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 14 -2021",
+        "data": "23/06/2021",
+        "situacao": "",
+        "autor": "",
+        "ementa": "CONCEDE HONRARIA E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 2 - 2019",
+        "data": "07/03/2019",
+        "situacao": "",
+        "autor": "",
+        "ementa": "CONCEDE O TITULO DE HONRA AO MÃ‰RITO AO CASAL ANTÃ”NIO VILHEGAS e MARIA DAS GRAÃ‡AS DOS SANTOS VILHEGAS E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Lei Ordinária Nº 4299",
+        "data": "05/03/2018",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DENOMINA VIA PÃšBLICA DO RESIDENCIAL DOM BOSCO EM PIRAPOZINHO, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 15 -2018",
+        "data": "02/10/2018",
+        "situacao": "",
+        "autor": "",
+        "ementa": "CONCEDE O TÃ�TULO DE HONRA AO MÃ‰RITO A ILUSTRÃ�SSIMA SENHORA MARIA DE LOURDES DA GRAÃ‡A, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 12 -2018",
+        "data": "22/08/2018",
+        "situacao": "",
+        "autor": "",
+        "ementa": "CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO ILUSTRÃ�SSIMO SENHOR ROGÃ‰RIO ANTÃ”NIO DOS SANTOS, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 11 - 2017",
+        "data": "07/11/2017",
+        "situacao": "",
+        "autor": "",
+        "ementa": "CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO REVERENÃ�SSIMO PADRE, BENJAMIM MONTEIRO DE ASSIS JÃšNIOR, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      }
+    ],
     "requerimento": [
       {
         "titulo": "Requerimento Nº 88-2026",
@@ -7348,162 +7504,6 @@
         "situacao": "-",
         "autor": "Dulcemara Lúcio",
         "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que oficie-se o Prefeito Municipal, solicitando informações referentes ao não cumprimento da equiparação salarial dos funcionário do Pronto Atendimento Municipal, que hoje recebem apenas 20% referente a insalubridade, sendo que o índice correto é de 40%."
-      }
-    ],
-    "leis": [
-      {
-        "titulo": "Decreto Legislativo Nº 002/26",
-        "data": "30/03/2026",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: CONCEDE HONRARIA MUNICIPAL NA FORMA QUE ESPECIFICA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 001/26",
-        "data": "26/02/2026",
-        "situacao": "",
-        "autor": "",
-        "ementa": "CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO EXCELENTÃ�SSIMO SENHOR GUILHERME PIAI SILVA FILIZZOLA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Lei Ordinária Nº 4781",
-        "data": "14/11/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: A INSTITUIÃ‡ÃƒO DO PROGRAMA DE PREVENÃ‡ÃƒO E COMBATE AO CÃ‚NCER DE MAMA VOLTADO Ã€S SERVIDORAS PÃšBLICAS MUNICIPAIS, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VERª. DULCEMARA LÃšCIO)."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 012/25",
-        "data": "25/11/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: CONCEDE TÃ�TULO DE HONRA AO MÃ‰RITO, AO SENHOR MARCOS FERREIRA, NA FORMA QUE ESPECIFICA, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. DULCEMARA LÃšCIO)."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 011/25",
-        "data": "10/11/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: CONCEDE O TÃ�TULO DE HONRA AO MÃ‰RITO AO ILUSTRÃ�SSIMO SENHOR INÃ�CIO LONCHIATTI, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VERª. DULCEMARA LÃšCIO)."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 007/25",
-        "data": "08/08/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: CONCEDE MEDALHA DE MÃ‰RITO, AO SENHOR MARCOS FERREIRA, NA FORMA QUE ESPECIFICA, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. DULCEMARA LÃšCIO)"
-      },
-      {
-        "titulo": "Lei Ordinária Nº 4692",
-        "data": "06/05/2024",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: A RESPONSABILIDADE DO AGRESSOR PELO RESSARCIMENTO DOS CUSTOS RELACIONADOS AOS SERVIÃ‡OS DE SAÃšDE PRESTADOS PELO MUNICÃ�PIO, POR MEIO DE TRANSFERÃŠNCIAS DO FUNDO DE SAÃšDE â€“ SISTEMA ÃšNICO DE SAÃšDE (SUS) Ã€S VÃ�TIMAS DE VIOLÃŠNCIA DOMÃ‰STICA E FAMILIAR, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Lei Ordinária Nº 4632",
-        "data": "16/06/2023",
-        "situacao": "",
-        "autor": "",
-        "ementa": "ALTERA REDAÃ‡ÃƒO DO PARÃ�GRAFO 1º. DO ARTIGO 2º. DA LEI MUNICIPAL Nº. 3.333, DE 27 DE FEVEREIRO DE 2007, ALTERADA PELAS LEIS MUNICIPAIS Nº. 4.040/14 e 4.509/21 E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 13 -2023",
-        "data": "20/06/2023",
-        "situacao": "",
-        "autor": "",
-        "ementa": "CONCEDE HONRARIA MUNICIPAL CONFORME ESPECIFICA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 9 - 2023",
-        "data": "20/06/2023",
-        "situacao": "",
-        "autor": "",
-        "ementa": "CONCEDE O TÃ�TULO DE HONRA AO MÃ‰RITO A EMPRESA INTERNATIONAL FLAVORS & FRAGANCES â€“ IFF, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Lei Ordinária Nº 4568",
-        "data": "06/07/2022",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DENOMINA CASA DE CONVIVÃŠNCIA A SER IMPLANTADA EM PIRAPOZINHO-SP, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Lei Ordinária Nº 4555",
-        "data": "06/05/2022",
-        "situacao": "",
-        "autor": "",
-        "ementa": "A OBRIGATORIEDADE DA REALIZAÃ‡ÃƒO DE CURSOS DE PRIMEIROS SOCORROS AOS FUNCIONÃ�RIOS QUE POSSUEM CONTATO DIRETO COM OS ALUNOS E PROFESSORES DE CRECHES E ESCOLAS PÃšBLICA MUNICIPAL E PARTICULARES, INSTALADAS NO MUNICÃ�PIO DE PIRAPOZINHO, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Lei Ordinária Nº 4552",
-        "data": "14/04/2022",
-        "situacao": "",
-        "autor": "",
-        "ementa": "INSTITUI O PROGRAMA DE CRECHE PARA IDOSOS NO Ã‚MBITO DO MUNICÃ�PIO DE PIRAPOZINHO, ESTADO DE SÃƒO PAULO."
-      },
-      {
-        "titulo": "Lei Ordinária Nº 4506",
-        "data": "15/09/2021",
-        "situacao": "",
-        "autor": "",
-        "ementa": "A CONCESSÃƒO DE ISENÃ‡ÃƒO DE IMPOSTO PREDIAL TERRITORIAL URBANO â€“ IPTU, AOS PORTADORES DE CÃ‚NCER, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Lei Ordinária Nº 4489",
-        "data": "13/05/2021",
-        "situacao": "",
-        "autor": "",
-        "ementa": "ESTABELECE A POLÃ�TICA MUNICIPAL DE PROTEÃ‡ÃƒO DOS DIREITOS DA PESSOA COM TRANSTORNO DO ESPECTRO AUTISTA â€“ TEA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 16 -2021",
-        "data": "24/08/2021",
-        "situacao": "",
-        "autor": "",
-        "ementa": "CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO ILUSTRÃ�SSIMO SENHOR DOUTOR, RAFAEL GUERREIRO GALVÃƒO, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 14 -2021",
-        "data": "23/06/2021",
-        "situacao": "",
-        "autor": "",
-        "ementa": "CONCEDE HONRARIA E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 2 - 2019",
-        "data": "07/03/2019",
-        "situacao": "",
-        "autor": "",
-        "ementa": "CONCEDE O TITULO DE HONRA AO MÃ‰RITO AO CASAL ANTÃ”NIO VILHEGAS e MARIA DAS GRAÃ‡AS DOS SANTOS VILHEGAS E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Lei Ordinária Nº 4299",
-        "data": "05/03/2018",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DENOMINA VIA PÃšBLICA DO RESIDENCIAL DOM BOSCO EM PIRAPOZINHO, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 15 -2018",
-        "data": "02/10/2018",
-        "situacao": "",
-        "autor": "",
-        "ementa": "CONCEDE O TÃ�TULO DE HONRA AO MÃ‰RITO A ILUSTRÃ�SSIMA SENHORA MARIA DE LOURDES DA GRAÃ‡A, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 12 -2018",
-        "data": "22/08/2018",
-        "situacao": "",
-        "autor": "",
-        "ementa": "CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO ILUSTRÃ�SSIMO SENHOR ROGÃ‰RIO ANTÃ”NIO DOS SANTOS, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 11 - 2017",
-        "data": "07/11/2017",
-        "situacao": "",
-        "autor": "",
-        "ementa": "CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO REVERENÃ�SSIMO PADRE, BENJAMIM MONTEIRO DE ASSIS JÃšNIOR, E DÃ� OUTRAS PROVIDÃŠNCIAS."
       }
     ]
   },
@@ -9948,43 +9948,6 @@
         "ementa": "INDICO a Mesa, que se oficie o Prefeito Municipal, solicitando que seja determinado ao setor de obras, que se promova solução ao problema de formação de poças dâ€™agua, decorrentes de chuvas ou de procedência domiciliar, no leito carroçável de nossas vias públicas."
       }
     ],
-    "leis": [
-      {
-        "titulo": "Decreto Legislativo Nº 004/26",
-        "data": "09/04/2026",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO ILUSTRÃ�SSIMO SENHOR â€œJORGE BEZERRA GUEDESâ€�, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 009 - 2024",
-        "data": "09/08/2024",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: CONCEDE HONRARIA MUNICIPAL, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 007 - 2024",
-        "data": "13/05/2024",
-        "situacao": "",
-        "autor": "",
-        "ementa": "CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO ILUSTRÃ�SSIMO SENHOR SEBASTIÃƒO LAMBER FILHO, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Lei Ordinária Nº 4656",
-        "data": "24/10/2023",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DENOMINA LOGRADOURO NO MUNICÃ�PIO DE PIRAPOZINHO, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Lei Ordinária Nº 4509",
-        "data": "22/09/2021",
-        "situacao": "",
-        "autor": "",
-        "ementa": "ACRESCENTA DISPOSITIVOS NA LEI MUNICIPAL Nº. 3.333/07, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      }
-    ],
     "requerimento": [
       {
         "titulo": "Requerimento Nº 078-2025",
@@ -10076,6 +10039,43 @@
         "situacao": "-",
         "autor": "Lucas Fernando Vitale",
         "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie ao Escritório da Companhia de Saneamento Básico do Estado de São Paulo â€“ SABESP, em nossa cidade, que se informe a este Legislativo, por quais razoes, os recapeamentos feitos após serviços de conserto da tubulação de água e esgoto, deixam o asfalto das ruas com rachaduras e desníveis formado pequenas lombadas ou buracos."
+      }
+    ],
+    "leis": [
+      {
+        "titulo": "Decreto Legislativo Nº 004/26",
+        "data": "09/04/2026",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO ILUSTRÃ�SSIMO SENHOR â€œJORGE BEZERRA GUEDESâ€�, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 009 - 2024",
+        "data": "09/08/2024",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: CONCEDE HONRARIA MUNICIPAL, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 007 - 2024",
+        "data": "13/05/2024",
+        "situacao": "",
+        "autor": "",
+        "ementa": "CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO ILUSTRÃ�SSIMO SENHOR SEBASTIÃƒO LAMBER FILHO, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Lei Ordinária Nº 4656",
+        "data": "24/10/2023",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DENOMINA LOGRADOURO NO MUNICÃ�PIO DE PIRAPOZINHO, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Lei Ordinária Nº 4509",
+        "data": "22/09/2021",
+        "situacao": "",
+        "autor": "",
+        "ementa": "ACRESCENTA DISPOSITIVOS NA LEI MUNICIPAL Nº. 3.333/07, E DÃ� OUTRAS PROVIDÃŠNCIAS."
       }
     ]
   },
@@ -11119,6 +11119,50 @@
         "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se oficie o Chefe do executivo Municipal, bem como o Escritório do Departamento de Estradas de Rodagem â€“ DER, em Presidente Prudente, objetivando que, em parceria, Município-DER, seja viabilizada obras que permitam a escoação das aguas superficiais que desembocam nas imediações da Igreja São Judas Tadeu, junto a pista de rolamento da Rodovia Assis Chateaubriand."
       }
     ],
+    "leis": [
+      {
+        "titulo": "Lei Ordinária Nº 4763",
+        "data": "15/09/2025",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: DENOMINA DISPOSITIVO LOCALIZADO NA ESTRADA MUNICIPAL, PZH-159, NO MUNICÃ�PIO DE PIRAPOZINHO-SP, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. ODILO ANTONIO DA SILVA)."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 005 - 2024",
+        "data": "19/03/2024",
+        "situacao": "",
+        "autor": "",
+        "ementa": "CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO ILUSTRÃ�SSIMO SENHOR MARLEI CRISTÃ“VAM DE ALMEIDA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 002 - 2024",
+        "data": "05/03/2024",
+        "situacao": "",
+        "autor": "",
+        "ementa": "CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO ILUSTRÃ�SSIMO SENHOR ANTÃ”NIO ADOLFO DA SILVA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Decreto Legislativo Nº 2 - 2021",
+        "data": "07/04/2021",
+        "situacao": "",
+        "autor": "",
+        "ementa": "CONCEDE HONRARIA MUNICIPAL CONFORME ESPECIFICA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Lei Ordinária Nº 4300",
+        "data": "05/03/2018",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DENOMINA VIA PÃšBLICA DO RESIDENCIAL DOM BOSCO EM PIRAPOZINHO, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Lei Ordinária Nº 4280",
+        "data": "09/11/2017",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DÃ� NOVA DENOMINAÃ‡ÃƒO A VIA PÃšBLICA URBANA MUNICIPAL E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      }
+    ],
     "indicacao": [
       {
         "titulo": "Indicação Nº 124-2025",
@@ -11267,69 +11311,9 @@
         "autor": "Odilo Antônio da Silva",
         "ementa": "INDICAMOS Ã Mesa, que se oficie o Prefeito Municipal, solicitando que seja incluído no cronograma de obras dessa Prefeitura a realização dos serviços de interligação asfáltica da rua SedeciasMenossi, localizada no Jardim Canaã, com a rua Izaltino Pinaffi, no Residencial Santa Edwirges, numa extensão de cerca de 100 metros."
       }
-    ],
-    "leis": [
-      {
-        "titulo": "Lei Ordinária Nº 4763",
-        "data": "15/09/2025",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: DENOMINA DISPOSITIVO LOCALIZADO NA ESTRADA MUNICIPAL, PZH-159, NO MUNICÃ�PIO DE PIRAPOZINHO-SP, E DÃ� OUTRAS PROVIDÃŠNCIAS. (AUTORIA: VER. ODILO ANTONIO DA SILVA)."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 005 - 2024",
-        "data": "19/03/2024",
-        "situacao": "",
-        "autor": "",
-        "ementa": "CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO ILUSTRÃ�SSIMO SENHOR MARLEI CRISTÃ“VAM DE ALMEIDA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 002 - 2024",
-        "data": "05/03/2024",
-        "situacao": "",
-        "autor": "",
-        "ementa": "CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO ILUSTRÃ�SSIMO SENHOR ANTÃ”NIO ADOLFO DA SILVA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Decreto Legislativo Nº 2 - 2021",
-        "data": "07/04/2021",
-        "situacao": "",
-        "autor": "",
-        "ementa": "CONCEDE HONRARIA MUNICIPAL CONFORME ESPECIFICA, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Lei Ordinária Nº 4300",
-        "data": "05/03/2018",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DENOMINA VIA PÃšBLICA DO RESIDENCIAL DOM BOSCO EM PIRAPOZINHO, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Lei Ordinária Nº 4280",
-        "data": "09/11/2017",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DÃ� NOVA DENOMINAÃ‡ÃƒO A VIA PÃšBLICA URBANA MUNICIPAL E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      }
     ]
   },
   "Regina Alves da Silva Caetano": {
-    "requerimento": [
-      {
-        "titulo": "Requerimento Nº 109-2026",
-        "data": "08/09/2026",
-        "situacao": "APROVADO",
-        "autor": "Regina Alves da Silva Caetano",
-        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, que se oficie ao Escritório Regional do Departamento de Estradas de Rodagem â€” DER, em Presidente Prudente, solicitando que seja viabilizada a implantação de um redutor de velocidade na alça do dispositivo Luiz Carlos Brambilla, de acesso Ã zona urbana de nossa cidade, localizado na altura do km-474/Sul, da rodovia Assis Chateaubriand-SP-425 (trevo da Charqueada/Conjunto Habitacional Jorge Assef), conforme imagem anexa."
-      },
-      {
-        "titulo": "Requerimento Nº 030-2026",
-        "data": "23/03/2026",
-        "situacao": "APROVADO",
-        "autor": "Regina Alves da Silva Caetano",
-        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que seja oficiado ao Senhor Prefeito Municipal para que determine Ã Secretaria Municipal de Educação (SEDUC) o encaminhamento das seguintes informações:"
-      }
-    ],
     "indicacao": [
       {
         "titulo": "Indicação Nº 125-2026",
@@ -11458,6 +11442,22 @@
         "situacao": "",
         "autor": "",
         "ementa": "A RESERVA DE 10% DAS UNIDADES HABITACIONAIS DE PROGRAMAS DE HABITAÃ‡ÃƒO POPULAR DO MUNICÃ�PIO PARA MÃƒES ATÃ�PICAS E MULHERES VÃ�TIMAS DE VIOLÃŠNCIA DOMÃ‰STICA E FAMILIAR, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      }
+    ],
+    "requerimento": [
+      {
+        "titulo": "Requerimento Nº 109-2026",
+        "data": "08/09/2026",
+        "situacao": "APROVADO",
+        "autor": "Regina Alves da Silva Caetano",
+        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, que se oficie ao Escritório Regional do Departamento de Estradas de Rodagem â€” DER, em Presidente Prudente, solicitando que seja viabilizada a implantação de um redutor de velocidade na alça do dispositivo Luiz Carlos Brambilla, de acesso Ã zona urbana de nossa cidade, localizado na altura do km-474/Sul, da rodovia Assis Chateaubriand-SP-425 (trevo da Charqueada/Conjunto Habitacional Jorge Assef), conforme imagem anexa."
+      },
+      {
+        "titulo": "Requerimento Nº 030-2026",
+        "data": "23/03/2026",
+        "situacao": "APROVADO",
+        "autor": "Regina Alves da Silva Caetano",
+        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que seja oficiado ao Senhor Prefeito Municipal para que determine Ã Secretaria Municipal de Educação (SEDUC) o encaminhamento das seguintes informações:"
       }
     ]
   },

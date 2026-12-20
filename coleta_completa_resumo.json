@@ -8,19 +8,19 @@
       "indicacao": 45
     },
     "Claudinei Dinello": {
-      "indicacao": 188,
       "leis": 81,
+      "indicacao": 188,
       "requerimento": 448
     },
     "Cristiano Oikawa Gregório dos Santos": {
+      "indicacao": 43,
       "requerimento": 13,
-      "leis": 2,
-      "indicacao": 43
+      "leis": 2
     },
     "Dulcemara Lúcio": {
       "indicacao": 93,
-      "requerimento": 115,
-      "leis": 22
+      "leis": 22,
+      "requerimento": 115
     },
     "Erika Carolina Dias": {
       "requerimento": 41,
@@ -34,27 +34,27 @@
     },
     "Lucas Fernando Vitale": {
       "indicacao": 15,
-      "requerimento": 13,
-      "leis": 5
+      "leis": 5,
+      "requerimento": 13
     },
     "Marlon Campos De Souza": {
-      "requerimento": 13,
       "leis": 15,
-      "indicacao": 103
+      "indicacao": 103,
+      "requerimento": 13
     },
     "Odilo Antônio Da Silva": {
-      "requerimento": 16,
+      "indicacao": 21,
       "leis": 7,
-      "indicacao": 21
+      "requerimento": 16
     },
     "Regina Alves da Silva Caetano": {
       "indicacao": 16,
-      "leis": 2,
-      "requerimento": 2
+      "requerimento": 2,
+      "leis": 2
     },
     "Tatiana Rosa Bernardo": {
-      "indicacao": 32,
       "leis": 9,
+      "indicacao": 32,
       "requerimento": 50
     }
   },
@@ -127,10 +127,10 @@
     }
   },
   "projetos_tramitados": {
-    "projetos_lei_tramitados_2026": 0,
-    "projetos_decreto_tramitados_2026": 1,
     "projetos_lei_tramitados_2025": 16,
-    "projetos_decreto_tramitados_2025": 11
+    "projetos_lei_tramitados_2026": 0,
+    "projetos_decreto_tramitados_2025": 11,
+    "projetos_decreto_tramitados_2026": 1
   },
   "frequencia": {
     "2026": {

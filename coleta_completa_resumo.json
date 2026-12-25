@@ -13,19 +13,19 @@
       "requerimento": 448
     },
     "Cristiano Oikawa Gregório dos Santos": {
+      "indicacao": 43,
       "requerimento": 13,
-      "leis": 2,
-      "indicacao": 43
+      "leis": 2
     },
     "Dulcemara Lúcio": {
-      "requerimento": 115,
       "indicacao": 93,
-      "leis": 22
+      "leis": 22,
+      "requerimento": 115
     },
     "Erika Carolina Dias": {
+      "requerimento": 41,
       "indicacao": 98,
-      "leis": 12,
-      "requerimento": 41
+      "leis": 12
     },
     "Fábio Del Monte Sobrinho": {
       "indicacao": 42,
@@ -48,14 +48,14 @@
       "indicacao": 21
     },
     "Regina Alves da Silva Caetano": {
-      "requerimento": 2,
       "indicacao": 16,
+      "requerimento": 2,
       "leis": 2
     },
     "Tatiana Rosa Bernardo": {
-      "requerimento": 50,
       "leis": 9,
-      "indicacao": 32
+      "indicacao": 32,
+      "requerimento": 50
     }
   },
   "listas_gerais": {
@@ -128,8 +128,8 @@
   },
   "projetos_tramitados": {
     "projetos_lei_tramitados_2026": 0,
-    "projetos_lei_tramitados_2025": 16,
     "projetos_decreto_tramitados_2026": 1,
+    "projetos_lei_tramitados_2025": 16,
     "projetos_decreto_tramitados_2025": 11
   },
   "frequencia": {

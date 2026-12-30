@@ -1,5 +1,35 @@
 {
   "Antonio Aparecido Escola junior": {
+    "requerimento": [
+      {
+        "titulo": "Requerimento Nº 106-2026",
+        "data": "08/09/2026",
+        "situacao": "APROVADO",
+        "autor": "Antonio Aparecido Escola junior",
+        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, que se oficie ao Escritório Regional do Departamento de Estradas de Rodagem â€” DER, em Presidente Prudente, solicitando que seja viabilizada a implantação de um redutor de velocidade na alça do dispositivo Luiz Carlos Brambilla, de acesso Ã zona urbana de nossa cidade, localizado na altura do km-474/Sul, da rodovia Assis Chateaubriand-SP-425 (trevo da Charqueada/Conjunto Habitacional Jorge Assef), conforme imagem anexa."
+      },
+      {
+        "titulo": "Requerimento Nº 72-2026",
+        "data": "18/05/2026",
+        "situacao": "APROVADO",
+        "autor": "Antonio Aparecido Escola junior",
+        "ementa": "Q EREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se consigne em Ata dos trabalhos da presente Sessão Legislativa, VOTO DE APLAUSO ao Ilustríssimo Senhor 1 0 Sargento PM Vandré Banheti da Silva, Comandante da Estação de Bombeiros de Pirapozinho, pelos relevantes serviços prestados Ã nossa comunidade ao longo de sua brilhante trajetória profissional."
+      },
+      {
+        "titulo": "Requerimento Nº 063-2026",
+        "data": "04/05/2026",
+        "situacao": "APROVADO",
+        "autor": "Antonio Aparecido Escola junior",
+        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, após ouvido o Douto Plenário, que seja consignado na Ata dos trabalhos destÃ Sessão, VOTO DE APLAUSO ao empresário do ramo farmacêutico WILLIANS CEZAR AKIRA KANEKO, em reconhecimento Ã sua expressiva atuação no setor, contribuindo de forma significativa para o desenvolvimento comercial do Município de Pirapozinho."
+      },
+      {
+        "titulo": "Requerimento Nº 001-2026",
+        "data": "02/02/2026",
+        "situacao": "APROVADO",
+        "autor": "Antonio Aparecido Escola junior",
+        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regim tais, após ouvido o Douto Plenário, que se oficie ao Chefe do Poder Exec tivo Municipal, solicitando informações acerca da data prevista para a conc são das obras de reforma do Ginásio de Esportes do Município."
+      }
+    ],
     "leis": [
       {
         "titulo": "Decreto Legislativo Nº 003/26",
@@ -100,36 +130,6 @@
         "situacao": "APROVADO",
         "autor": "Antonio Aparecido Escola junior",
         "ementa": "INDICO Ã Mesa, que se oficie ao Executivo Municipal, solicitando a realização de urgentes serviços de reforma na Quadra de Esportes \"Manoel Cardoso Filho\", localizada na Ã�rea de Lazer do Residencial Santa Edwirges, implantada na confluência da Rua Izaltino Pinaffi com a Rua Ã‚ngelo Trevisan."
-      }
-    ],
-    "requerimento": [
-      {
-        "titulo": "Requerimento Nº 106-2026",
-        "data": "08/09/2026",
-        "situacao": "APROVADO",
-        "autor": "Antonio Aparecido Escola junior",
-        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, que se oficie ao Escritório Regional do Departamento de Estradas de Rodagem â€” DER, em Presidente Prudente, solicitando que seja viabilizada a implantação de um redutor de velocidade na alça do dispositivo Luiz Carlos Brambilla, de acesso Ã zona urbana de nossa cidade, localizado na altura do km-474/Sul, da rodovia Assis Chateaubriand-SP-425 (trevo da Charqueada/Conjunto Habitacional Jorge Assef), conforme imagem anexa."
-      },
-      {
-        "titulo": "Requerimento Nº 72-2026",
-        "data": "18/05/2026",
-        "situacao": "APROVADO",
-        "autor": "Antonio Aparecido Escola junior",
-        "ementa": "Q EREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que se consigne em Ata dos trabalhos da presente Sessão Legislativa, VOTO DE APLAUSO ao Ilustríssimo Senhor 1 0 Sargento PM Vandré Banheti da Silva, Comandante da Estação de Bombeiros de Pirapozinho, pelos relevantes serviços prestados Ã nossa comunidade ao longo de sua brilhante trajetória profissional."
-      },
-      {
-        "titulo": "Requerimento Nº 063-2026",
-        "data": "04/05/2026",
-        "situacao": "APROVADO",
-        "autor": "Antonio Aparecido Escola junior",
-        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, após ouvido o Douto Plenário, que seja consignado na Ata dos trabalhos destÃ Sessão, VOTO DE APLAUSO ao empresário do ramo farmacêutico WILLIANS CEZAR AKIRA KANEKO, em reconhecimento Ã sua expressiva atuação no setor, contribuindo de forma significativa para o desenvolvimento comercial do Município de Pirapozinho."
-      },
-      {
-        "titulo": "Requerimento Nº 001-2026",
-        "data": "02/02/2026",
-        "situacao": "APROVADO",
-        "autor": "Antonio Aparecido Escola junior",
-        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regim tais, após ouvido o Douto Plenário, que se oficie ao Chefe do Poder Exec tivo Municipal, solicitando informações acerca da data prevista para a conc são das obras de reforma do Ginásio de Esportes do Município."
       }
     ]
   },
@@ -1178,15 +1178,6 @@
     ]
   },
   "Marlon Campos De Souza": {
-    "leis": [
-      {
-        "titulo": "Lei Ordinária Nº 4827",
-        "data": "08/07/2026",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: A CRIAÃ‡ÃƒO DA CARTEIRA DE IDENTIFICAÃ‡ÃƒO DA PESSOA COM FIBROMIALGIA NO MUNICÃ�PIO DE PIRAPOZINHO/SP, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      }
-    ],
     "requerimento": [
       {
         "titulo": "Requerimento Nº 080-2026",
@@ -1201,6 +1192,15 @@
         "situacao": "APROVADO",
         "autor": "Marlon Campos De Souza",
         "ementa": "REQUEREMOS A MESA, NOS TERMOS REGIMENTAIS, QUE SEJA ENCAMINHADO EXPEDIENTE AO EXECUTIVO MUNICIPAL E Ã� SECRETARIA MUNICIPAL DE SAÃšDE, SOLICITANDO INFORMAÃ‡Ã•ES E ESTUDOS PARA A AMPLIAÃ‡ÃƒO DO ATENDIMENTO MÃ‰DICO ESPECIALIZADO NAS Ã�REAS DE ORTOPEDIA E OFTALMOLOGIA NO MUNICÃ�PIO DE PIRAPOZINHO-SP."
+      }
+    ],
+    "leis": [
+      {
+        "titulo": "Lei Ordinária Nº 4827",
+        "data": "08/07/2026",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: A CRIAÃ‡ÃƒO DA CARTEIRA DE IDENTIFICAÃ‡ÃƒO DA PESSOA COM FIBROMIALGIA NO MUNICÃ�PIO DE PIRAPOZINHO/SP, E DÃ� OUTRAS PROVIDÃŠNCIAS."
       }
     ],
     "indicacao": [
@@ -1256,8 +1256,8 @@
     ]
   },
   "Odilo Antônio Da Silva": {
-    "requerimento": [],
     "indicacao": [],
+    "requerimento": [],
     "leis": [
       {
         "titulo": "Decreto Legislativo Nº 005/26",
@@ -1417,7 +1417,6 @@
     ]
   },
   "Tatiana Rosa Bernardo": {
-    "leis": [],
     "indicacao": [
       {
         "titulo": "Indicação Nº 133-2026",
@@ -1532,6 +1531,7 @@
         "ementa": "INDICO Ã Mesa, que se oficie ao Senhor Prefeito Municipal, que determine ao setor competente a implantação de uma Praça Sensorial no Município, destinada Ã estimulação dos cinco sentidos â€” visão, audição, tato, olfato e paladar â€” com foco na inclusão social, acessibilidade universal e promoção do bem-estar da população."
       }
     ],
+    "leis": [],
     "requerimento": [
       {
         "titulo": "Requerimento Nº 111-2026",

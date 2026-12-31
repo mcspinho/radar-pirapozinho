@@ -3,8 +3,8 @@
   "vereadores": 11,
   "proposicoes_por_vereador": {
     "Antonio Aparecido Escola junior": {
-      "requerimento": 12,
       "leis": 6,
+      "requerimento": 12,
       "indicacao": 45
     },
     "Claudinei Dinello": {
@@ -14,13 +14,13 @@
     },
     "Cristiano Oikawa Gregório dos Santos": {
       "indicacao": 43,
-      "requerimento": 13,
-      "leis": 2
+      "leis": 2,
+      "requerimento": 13
     },
     "Dulcemara Lúcio": {
       "indicacao": 93,
-      "requerimento": 115,
-      "leis": 22
+      "leis": 22,
+      "requerimento": 115
     },
     "Erika Carolina Dias": {
       "requerimento": 41,
@@ -44,17 +44,17 @@
     },
     "Odilo Antônio Da Silva": {
       "indicacao": 21,
-      "requerimento": 16,
-      "leis": 7
+      "leis": 7,
+      "requerimento": 16
     },
     "Regina Alves da Silva Caetano": {
       "requerimento": 2,
-      "indicacao": 16,
-      "leis": 2
+      "leis": 2,
+      "indicacao": 16
     },
     "Tatiana Rosa Bernardo": {
-      "indicacao": 32,
       "leis": 9,
+      "indicacao": 32,
       "requerimento": 50
     }
   },
@@ -63,8 +63,8 @@
     "mocoes_2026": 0,
     "indicacoes_2026": 119,
     "indicacoes_2025": 143,
-    "requerimentos_2025": 189,
-    "requerimentos_2026": 103
+    "requerimentos_2026": 103,
+    "requerimentos_2025": 189
   },
   "listas_gerais_por_autor": {
     "mocoes_2025": {},
@@ -96,6 +96,19 @@
       "Claudinei Dinello": 4,
       "Marlon Campos De Souza": 4
     },
+    "requerimentos_2026": {
+      "Tatiana Rosa Bernardo": 19,
+      "Regina Alves da Silva Caetano": 2,
+      "Fábio Del Monte Sobrinho": 37,
+      "Antonio Aparecido Escola junior": 4,
+      "Cristiano Oikawa Gregório dos Santos": 4,
+      "Claudinei Dinello": 22,
+      "Dulcemara Lúcio": 4,
+      "Fábio Del Monte Sobrinho, Tatiana Rosa Bernardo": 1,
+      "Marlon Campos De Souza": 2,
+      "-": 5,
+      "Erika Carolina Dias": 3
+    },
     "requerimentos_2025": {
       "Tatiana Rosa Bernardo": 27,
       "Fábio Del Monte Sobrinho": 79,
@@ -111,19 +124,6 @@
       "Odilo Antônio Da Silva": 1,
       "Lucas Fernando Vitale": 1,
       "Marlon Campos De Souza": 1
-    },
-    "requerimentos_2026": {
-      "Tatiana Rosa Bernardo": 19,
-      "Regina Alves da Silva Caetano": 2,
-      "Fábio Del Monte Sobrinho": 37,
-      "Antonio Aparecido Escola junior": 4,
-      "Cristiano Oikawa Gregório dos Santos": 4,
-      "Claudinei Dinello": 22,
-      "Dulcemara Lúcio": 4,
-      "Fábio Del Monte Sobrinho, Tatiana Rosa Bernardo": 1,
-      "Marlon Campos De Souza": 2,
-      "-": 5,
-      "Erika Carolina Dias": 3
     }
   },
   "projetos_tramitados": {

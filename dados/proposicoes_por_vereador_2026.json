@@ -1166,7 +1166,6 @@
   },
   "Lucas Fernando Vitale": {
     "indicacao": [],
-    "requerimento": [],
     "leis": [
       {
         "titulo": "Decreto Legislativo Nº 004/26",
@@ -1175,9 +1174,19 @@
         "autor": "",
         "ementa": "DISPÃ•E SOBRE: CONCEDE O TÃ�TULO DE CIDADÃƒO PIRAPOZENSE AO ILUSTRÃ�SSIMO SENHOR â€œJORGE BEZERRA GUEDESâ€�, E DÃ� OUTRAS PROVIDÃŠNCIAS."
       }
-    ]
+    ],
+    "requerimento": []
   },
   "Marlon Campos De Souza": {
+    "leis": [
+      {
+        "titulo": "Lei Ordinária Nº 4827",
+        "data": "08/07/2026",
+        "situacao": "",
+        "autor": "",
+        "ementa": "DISPÃ•E SOBRE: A CRIAÃ‡ÃƒO DA CARTEIRA DE IDENTIFICAÃ‡ÃƒO DA PESSOA COM FIBROMIALGIA NO MUNICÃ�PIO DE PIRAPOZINHO/SP, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      }
+    ],
     "requerimento": [
       {
         "titulo": "Requerimento Nº 080-2026",
@@ -1192,15 +1201,6 @@
         "situacao": "APROVADO",
         "autor": "Marlon Campos De Souza",
         "ementa": "REQUEREMOS A MESA, NOS TERMOS REGIMENTAIS, QUE SEJA ENCAMINHADO EXPEDIENTE AO EXECUTIVO MUNICIPAL E Ã� SECRETARIA MUNICIPAL DE SAÃšDE, SOLICITANDO INFORMAÃ‡Ã•ES E ESTUDOS PARA A AMPLIAÃ‡ÃƒO DO ATENDIMENTO MÃ‰DICO ESPECIALIZADO NAS Ã�REAS DE ORTOPEDIA E OFTALMOLOGIA NO MUNICÃ�PIO DE PIRAPOZINHO-SP."
-      }
-    ],
-    "leis": [
-      {
-        "titulo": "Lei Ordinária Nº 4827",
-        "data": "08/07/2026",
-        "situacao": "",
-        "autor": "",
-        "ementa": "DISPÃ•E SOBRE: A CRIAÃ‡ÃƒO DA CARTEIRA DE IDENTIFICAÃ‡ÃƒO DA PESSOA COM FIBROMIALGIA NO MUNICÃ�PIO DE PIRAPOZINHO/SP, E DÃ� OUTRAS PROVIDÃŠNCIAS."
       }
     ],
     "indicacao": [
@@ -1257,6 +1257,7 @@
   },
   "Odilo Antônio Da Silva": {
     "indicacao": [],
+    "requerimento": [],
     "leis": [
       {
         "titulo": "Decreto Legislativo Nº 005/26",
@@ -1265,42 +1266,9 @@
         "autor": "",
         "ementa": "DECRETA A CASSAÃ‡ÃƒO DO MANDATO DO SENHOR FÃ�BIO DEL MONTE SOBRINHO, VEREADOR DA CÃ‚MARA MUNICIPAL DE PIRAPOZINHO."
       }
-    ],
-    "requerimento": []
+    ]
   },
   "Regina Alves da Silva Caetano": {
-    "requerimento": [
-      {
-        "titulo": "Requerimento Nº 109-2026",
-        "data": "08/09/2026",
-        "situacao": "APROVADO",
-        "autor": "Regina Alves da Silva Caetano",
-        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, que se oficie ao Escritório Regional do Departamento de Estradas de Rodagem â€” DER, em Presidente Prudente, solicitando que seja viabilizada a implantação de um redutor de velocidade na alça do dispositivo Luiz Carlos Brambilla, de acesso Ã zona urbana de nossa cidade, localizado na altura do km-474/Sul, da rodovia Assis Chateaubriand-SP-425 (trevo da Charqueada/Conjunto Habitacional Jorge Assef), conforme imagem anexa."
-      },
-      {
-        "titulo": "Requerimento Nº 030-2026",
-        "data": "23/03/2026",
-        "situacao": "APROVADO",
-        "autor": "Regina Alves da Silva Caetano",
-        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que seja oficiado ao Senhor Prefeito Municipal para que determine Ã Secretaria Municipal de Educação (SEDUC) o encaminhamento das seguintes informações:"
-      }
-    ],
-    "leis": [
-      {
-        "titulo": "Lei Ordinária Nº 4826",
-        "data": "20/07/2026",
-        "situacao": "",
-        "autor": "",
-        "ementa": "A CRIAÃ‡ÃƒO DO PROGRAMA VARAL SOLIDÃ�RIO NO Ã‚MBITO DO MUNICÃ�PIO DE PIRAPOZINHO, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      },
-      {
-        "titulo": "Lei Ordinária Nº 4825",
-        "data": "20/07/2026",
-        "situacao": "",
-        "autor": "",
-        "ementa": "A RESERVA DE 10% DAS UNIDADES HABITACIONAIS DE PROGRAMAS DE HABITAÃ‡ÃƒO POPULAR DO MUNICÃ�PIO PARA MÃƒES ATÃ�PICAS E MULHERES VÃ�TIMAS DE VIOLÃŠNCIA DOMÃ‰STICA E FAMILIAR, E DÃ� OUTRAS PROVIDÃŠNCIAS."
-      }
-    ],
     "indicacao": [
       {
         "titulo": "Indicação Nº 125-2026",
@@ -1414,10 +1382,41 @@
         "autor": "Regina Alves da Silva Caetano",
         "ementa": "INDICO Ã Mesa, que se oficie ao Prefeito Municipal, solicitando que sejam envidados esforços administrativos e técnicos para a implantação de sistema de avaliação em tempo real dos serviços públicos municipais, permitindo o acompanhamento das demandas pelas Secretarias e pelos setores responsáveis, bem como a avaliação do atendimento pelos munícipes."
       }
+    ],
+    "leis": [
+      {
+        "titulo": "Lei Ordinária Nº 4826",
+        "data": "20/07/2026",
+        "situacao": "",
+        "autor": "",
+        "ementa": "A CRIAÃ‡ÃƒO DO PROGRAMA VARAL SOLIDÃ�RIO NO Ã‚MBITO DO MUNICÃ�PIO DE PIRAPOZINHO, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      },
+      {
+        "titulo": "Lei Ordinária Nº 4825",
+        "data": "20/07/2026",
+        "situacao": "",
+        "autor": "",
+        "ementa": "A RESERVA DE 10% DAS UNIDADES HABITACIONAIS DE PROGRAMAS DE HABITAÃ‡ÃƒO POPULAR DO MUNICÃ�PIO PARA MÃƒES ATÃ�PICAS E MULHERES VÃ�TIMAS DE VIOLÃŠNCIA DOMÃ‰STICA E FAMILIAR, E DÃ� OUTRAS PROVIDÃŠNCIAS."
+      }
+    ],
+    "requerimento": [
+      {
+        "titulo": "Requerimento Nº 109-2026",
+        "data": "08/09/2026",
+        "situacao": "APROVADO",
+        "autor": "Regina Alves da Silva Caetano",
+        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, que se oficie ao Escritório Regional do Departamento de Estradas de Rodagem â€” DER, em Presidente Prudente, solicitando que seja viabilizada a implantação de um redutor de velocidade na alça do dispositivo Luiz Carlos Brambilla, de acesso Ã zona urbana de nossa cidade, localizado na altura do km-474/Sul, da rodovia Assis Chateaubriand-SP-425 (trevo da Charqueada/Conjunto Habitacional Jorge Assef), conforme imagem anexa."
+      },
+      {
+        "titulo": "Requerimento Nº 030-2026",
+        "data": "23/03/2026",
+        "situacao": "APROVADO",
+        "autor": "Regina Alves da Silva Caetano",
+        "ementa": "REQUEREMOS Ã Mesa, satisfeitas as formalidades regimentais, em caráter de urgência, que seja oficiado ao Senhor Prefeito Municipal para que determine Ã Secretaria Municipal de Educação (SEDUC) o encaminhamento das seguintes informações:"
+      }
     ]
   },
   "Tatiana Rosa Bernardo": {
-    "leis": [],
     "indicacao": [
       {
         "titulo": "Indicação Nº 133-2026",
@@ -1532,6 +1531,7 @@
         "ementa": "INDICO Ã Mesa, que se oficie ao Senhor Prefeito Municipal, que determine ao setor competente a implantação de uma Praça Sensorial no Município, destinada Ã estimulação dos cinco sentidos â€” visão, audição, tato, olfato e paladar â€” com foco na inclusão social, acessibilidade universal e promoção do bem-estar da população."
       }
     ],
+    "leis": [],
     "requerimento": [
       {
         "titulo": "Requerimento Nº 111-2026",
